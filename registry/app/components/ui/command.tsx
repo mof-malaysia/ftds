@@ -72,7 +72,7 @@ const CommandInput = forwardRef<
   ComponentRef<typeof CommandInputPrimitive>,
   CommandInputProps
 >(({ className, ...props }, ref) => (
-  <div className="flex items-center gap-2 px-4 in-data-[density=compact]:px-3">
+  <div className="has-[input:focus-visible]:outline-fr-primary flex items-center gap-2 px-4 in-data-[density=compact]:px-3 has-[input:focus-visible]:outline-3 has-[input:focus-visible]:-outline-offset-3 has-[input:focus-visible]:outline-solid">
     <SearchIcon
       aria-hidden
       className="text-txt-black-700 size-5 shrink-0 in-data-[density=compact]:size-4"

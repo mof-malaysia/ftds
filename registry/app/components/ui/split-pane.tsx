@@ -121,6 +121,7 @@ const SplitPane = forwardRef<HTMLDivElement, SplitPaneProps>(
             "before:absolute before:inset-y-0 before:-right-1 before:-left-1 before:content-['']",
             "after:absolute after:inset-y-0 after:-left-px after:w-[3px] after:transition-colors after:duration-150 after:content-['']",
             "hover:after:bg-otl-primary-300 data-[dragging]:after:bg-txt-primary focus-visible:after:bg-txt-primary",
+            "focus-visible:after:outline-fr-primary focus-visible:after:outline-3 focus-visible:after:outline-solid",
           )}
           onPointerDown={(event) => {
             event.currentTarget.setPointerCapture(event.pointerId);
