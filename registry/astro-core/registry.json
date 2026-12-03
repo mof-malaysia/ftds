@@ -211,6 +211,27 @@
       ]
     },
     {
+      "name": "astro-hem",
+      "title": "Hem (Astro)",
+      "description": "The guilloché border strip: 12px Emas under the public header, 10px Biru Nota above a bill's total, 8px along the top of a notice. Decorative.",
+      "categories": [
+        "astro",
+        "core"
+      ],
+      "type": "registry:ui",
+      "dependencies": [],
+      "registryDependencies": [
+        "mof-malaysia/ftds/utils",
+        "mof-malaysia/ftds/variants-guilloche"
+      ],
+      "files": [
+        {
+          "path": "components/ui/hem.astro",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
       "name": "astro-inset-text",
       "title": "Inset Text (Astro)",
       "description": "Sets a passage apart from the text around it, such as a deadline, a requirement or a quote, on a grey Well with no icon.",
@@ -277,6 +298,27 @@
       ]
     },
     {
+      "name": "astro-mark",
+      "title": "Mark (Astro)",
+      "description": "The FTDS mark, a bunga raya on a coin face: solid at small sizes and engraved at 96px and above. Decorative unless given a title.",
+      "categories": [
+        "astro",
+        "core"
+      ],
+      "type": "registry:ui",
+      "dependencies": [],
+      "registryDependencies": [
+        "mof-malaysia/ftds/utils",
+        "mof-malaysia/ftds/variants-guilloche"
+      ],
+      "files": [
+        {
+          "path": "components/ui/mark.astro",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
       "name": "astro-masthead",
       "title": "Masthead (Astro)",
       "description": "The \"Official Malaysia Government Website\" bar at the very top of every government site, with a panel that explains how to tell the site is genuine.",
@@ -302,6 +344,27 @@
       ]
     },
     {
+      "name": "astro-microtext",
+      "title": "Microtext (Astro)",
+      "description": "A tiny repeated line of capitals between two hairlines, as on a banknote. The only brand ornament on officer screens. Decorative.",
+      "categories": [
+        "astro",
+        "core"
+      ],
+      "type": "registry:ui",
+      "dependencies": [],
+      "registryDependencies": [
+        "mof-malaysia/ftds/utils",
+        "mof-malaysia/ftds/variants-guilloche"
+      ],
+      "files": [
+        {
+          "path": "components/ui/microtext.astro",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
       "name": "astro-phase-banner",
       "title": "Phase Banner (Astro)",
       "description": "A slim bar under the masthead that says a service is in Alpha or Beta (or under maintenance) and asks for feedback.",
@@ -319,6 +382,27 @@
       "files": [
         {
           "path": "components/ui/phase-banner.astro",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "astro-rosette",
+      "title": "Rosette (Astro)",
+      "description": "A round guilloché ornament, large or small, drawn in hairlines in the current colour. For the front door and the success seal. Decorative.",
+      "categories": [
+        "astro",
+        "core"
+      ],
+      "type": "registry:ui",
+      "dependencies": [],
+      "registryDependencies": [
+        "mof-malaysia/ftds/utils",
+        "mof-malaysia/ftds/variants-guilloche"
+      ],
+      "files": [
+        {
+          "path": "components/ui/rosette.astro",
           "type": "registry:ui"
         }
       ]
@@ -366,6 +450,28 @@
       ]
     },
     {
+      "name": "astro-success-seal",
+      "title": "Success Seal (Astro)",
+      "description": "The stamp on a completed payment or submission: a green guilloché rosette around a disc with a white tick, settling in once. Decorative.",
+      "categories": [
+        "astro",
+        "core"
+      ],
+      "type": "registry:ui",
+      "dependencies": [],
+      "registryDependencies": [
+        "mof-malaysia/ftds/astro-icon-check",
+        "mof-malaysia/ftds/astro-rosette",
+        "mof-malaysia/ftds/utils"
+      ],
+      "files": [
+        {
+          "path": "components/ui/success-seal.astro",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
       "name": "astro-tabs",
       "title": "Tabs (Astro)",
       "description": "Switches between views of the same subject on one page, such as a case's details, documents and history. One underline style, with optional icons and counts.",
@@ -408,6 +514,27 @@
       "files": [
         {
           "path": "components/ui/tag.astro",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "astro-watermark",
+      "title": "Watermark (Astro)",
+      "description": "The banknote's watermark window: a feathered oval holding a pale bunga raya, for the front door and title plates. Decorative.",
+      "categories": [
+        "astro",
+        "core"
+      ],
+      "type": "registry:ui",
+      "dependencies": [],
+      "registryDependencies": [
+        "mof-malaysia/ftds/utils",
+        "mof-malaysia/ftds/variants-guilloche"
+      ],
+      "files": [
+        {
+          "path": "components/ui/watermark.astro",
           "type": "registry:ui"
         }
       ]

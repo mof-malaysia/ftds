@@ -105,6 +105,11 @@
       "import": "./src/components/core/form.tsx",
       "require": "./src/components/core/form.tsx"
     },
+    "./hem": {
+      "type": "./src/components/core/hem.tsx",
+      "import": "./src/components/core/hem.tsx",
+      "require": "./src/components/core/hem.tsx"
+    },
     "./input": {
       "type": "./src/components/core/input.tsx",
       "import": "./src/components/core/input.tsx",
@@ -130,6 +135,11 @@
       "import": "./src/components/core/link.tsx",
       "require": "./src/components/core/link.tsx"
     },
+    "./mark": {
+      "type": "./src/components/core/mark.tsx",
+      "import": "./src/components/core/mark.tsx",
+      "require": "./src/components/core/mark.tsx"
+    },
     "./masthead": {
       "type": "./src/components/core/masthead.tsx",
       "import": "./src/components/core/masthead.tsx",
@@ -139,6 +149,11 @@
       "type": "./src/components/core/menu.tsx",
       "import": "./src/components/core/menu.tsx",
       "require": "./src/components/core/menu.tsx"
+    },
+    "./microtext": {
+      "type": "./src/components/core/microtext.tsx",
+      "import": "./src/components/core/microtext.tsx",
+      "require": "./src/components/core/microtext.tsx"
     },
     "./phase-banner": {
       "type": "./src/components/core/phase-banner.tsx",
@@ -159,6 +174,11 @@
       "type": "./src/components/core/radio.tsx",
       "import": "./src/components/core/radio.tsx",
       "require": "./src/components/core/radio.tsx"
+    },
+    "./rosette": {
+      "type": "./src/components/core/rosette.tsx",
+      "import": "./src/components/core/rosette.tsx",
+      "require": "./src/components/core/rosette.tsx"
     },
     "./scroll-area": {
       "type": "./src/components/core/scroll-area.tsx",
@@ -189,6 +209,11 @@
       "type": "./src/components/core/spinner.tsx",
       "import": "./src/components/core/spinner.tsx",
       "require": "./src/components/core/spinner.tsx"
+    },
+    "./success-seal": {
+      "type": "./src/components/core/success-seal.tsx",
+      "import": "./src/components/core/success-seal.tsx",
+      "require": "./src/components/core/success-seal.tsx"
     },
     "./switch": {
       "type": "./src/components/core/switch.tsx",
@@ -229,6 +254,11 @@
       "type": "./src/components/core/tooltip.tsx",
       "import": "./src/components/core/tooltip.tsx",
       "require": "./src/components/core/tooltip.tsx"
+    },
+    "./watermark": {
+      "type": "./src/components/core/watermark.tsx",
+      "import": "./src/components/core/watermark.tsx",
+      "require": "./src/components/core/watermark.tsx"
     },
     "./activity-timeline": {
       "type": "./src/components/app/activity-timeline.tsx",

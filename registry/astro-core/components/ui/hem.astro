@@ -1,0 +1,35 @@
+---
+import type { HTMLAttributes } from "astro/types";
+import { cn } from "@/lib/ftds/utils";
+import { guilloche_class, hemPath } from "@/components/ui/guilloche.variants";
+
+/**
+ * Hem is the five-strand guilloché border: 12px in Emas under the public
+ * header, 10px in Biru Nota above a bill's total, 8px along the top of a
+ * notice. It is decorative and takes its colour from the text colour.
+ *
+ * @example
+ * <Hem class="text-brand-gold" />
+ * <Hem height={10} class="text-brand-line" />
+ */
+type Props = Omit<HTMLAttributes<"svg">, "class" | "height"> & {
+  /** Height in px. @default 12 */
+  height?: 8 | 10 | 12;
+  class?: string;
+};
+
+const { height = 12, class: className, ...props } = Astro.props;
+---
+
+<svg
+  width="100%"
+  height={height}
+  viewBox="0 0 1440 12"
+  preserveAspectRatio="xMinYMid slice"
+  aria-hidden="true"
+  focusable="false"
+  class={cn(guilloche_class, "block w-full shrink-0", className)}
+  {...props}
+>
+  <path d={hemPath()} />
+</svg>

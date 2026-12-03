@@ -1,0 +1,34 @@
+---
+import type { HTMLAttributes } from "astro/types";
+import { cn } from "@/lib/ftds/utils";
+import { watermarkPaths } from "@mof-malaysia/ftds-style/variants/guilloche";
+
+/**
+ * Watermark is the note's watermark window: a 230 × 300 oval with a feathered
+ * edge holding a pale bunga raya. It belongs to the front door and title
+ * plates only, and never sits behind text. It is decorative.
+ *
+ * @example
+ * <Watermark class="absolute top-1/2 right-24 -translate-y-1/2" />
+ */
+type Props = Omit<HTMLAttributes<"div">, "class"> & { class?: string };
+
+const { class: className, ...props } = Astro.props;
+const art = watermarkPaths();
+---
+
+<div
+  aria-hidden="true"
+  class={cn(
+    "bg-bg-white grid h-[300px] w-[230px] shrink-0 place-items-center rounded-[50%]",
+    "[mask-image:radial-gradient(closest-side,#000_88%,transparent_100%)]",
+    className,
+  )}
+  {...props}
+>
+  <svg viewBox="-120 -120 240 240" class="size-4/5" focusable="false">
+    <path d={art.flower} class="fill-bg-washed-active" />
+    <path d={art.veins} stroke-width="2.2" class="stroke-bg-white fill-none" />
+    <circle r="9" class="fill-bg-white" />
+  </svg>
+</div>

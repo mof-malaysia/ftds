@@ -234,6 +234,25 @@
       ]
     },
     {
+      "name": "variants-guilloche",
+      "title": "Guilloche variants",
+      "description": "The cva classes the React and Astro guilloche components share, installed to components/ui/guilloche.variants.ts.",
+      "categories": [
+        "utilities"
+      ],
+      "type": "registry:ui",
+      "dependencies": [
+        "class-variance-authority@^0.7.1"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/guilloche.variants.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
       "name": "variants-hero",
       "title": "Hero variants",
       "description": "The cva classes the React and Astro hero components share, installed to components/ui/hero.variants.ts.",

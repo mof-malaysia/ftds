@@ -1,0 +1,81 @@
+---
+import type { HTMLAttributes } from "astro/types";
+import { cn } from "@/lib/ftds/utils";
+import {
+  guilloche_class,
+  mark_petals_path,
+  medallion,
+} from "@mof-malaysia/ftds-style/variants/guilloche";
+
+/**
+ * Mark is the FTDS mark: a bunga raya on a coin face, five Merah Nota petals in
+ * a Biru Nota ring with an Emas core. At 96px and above it is engraved; below
+ * that the solid mark takes over. It is decorative unless given a `title`,
+ * which names it as an image. Never set it in a shield or crest, recolour its
+ * petals or add a gradient.
+ *
+ * @example
+ * <Mark />
+ * <Mark size={160} title="FTDS" />
+ */
+type Props = Omit<HTMLAttributes<"svg">, "class"> & {
+  /** Width and height in px. @default 36 */
+  size?: number;
+  /** @default "engraved" at 96px and above, otherwise "solid" */
+  variant?: "solid" | "engraved";
+  /** Accessible name. Leave out when the name is written beside the mark. */
+  title?: string;
+  class?: string;
+};
+
+const { size = 36, variant, title, class: className, ...props } = Astro.props;
+const engraved = (variant ?? (size >= 96 ? "engraved" : "solid")) !== "solid";
+const art = engraved ? medallion() : undefined;
+---
+
+<svg
+  width={size}
+  height={size}
+  viewBox={engraved ? "-500 -500 1000 1000" : "0 0 100 100"}
+  role={title ? "img" : undefined}
+  aria-label={title}
+  aria-hidden={title ? undefined : "true"}
+  focusable="false"
+  class={cn("shrink-0", className)}
+  {...props}
+>
+  {
+    art ? (
+      <>
+        <circle r={490} class="fill-txt-on-brand" />
+        <g class={cn(guilloche_class, "text-brand-line")}>
+          <path d={art.ring} />
+          {art.rings.map((r) => <circle r={r} />)}
+          <path d={art.inner} class="opacity-55" />
+        </g>
+        {art.petals.map((part) => (
+          <g class={cn(guilloche_class, "text-brand-red")}>
+            <path d={part.outline} class="fill-txt-on-brand" />
+            <path d={part.contours} />
+          </g>
+        ))}
+        <g class="fill-brand-gold stroke-brand-line" stroke-width="2">
+          <circle r={46} />
+          {art.stigmas.map(({ cx, cy }) => <circle cx={cx} cy={cy} r={12} />)}
+        </g>
+        <circle r={18} class="fill-brand-line" />
+      </>
+    ) : (
+      <>
+        <circle cx="50" cy="50" r="46" stroke-width="7" class="fill-txt-on-brand stroke-brand-line" />
+        <path
+          d={mark_petals_path}
+          stroke-width="2.5"
+          stroke-linejoin="round"
+          class="fill-brand-red stroke-txt-on-brand"
+        />
+        <circle cx="50" cy="50" r="7" stroke-width="2" class="fill-brand-gold stroke-txt-on-brand" />
+      </>
+    )
+  }
+</svg>

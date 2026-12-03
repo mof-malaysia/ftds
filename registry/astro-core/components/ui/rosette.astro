@@ -1,0 +1,38 @@
+---
+import type { HTMLAttributes } from "astro/types";
+import { cn } from "@/lib/ftds/utils";
+import { guilloche_class, rosettePaths } from "@/components/ui/guilloche.variants";
+
+/**
+ * Rosette is a round guilloché ornament in the text colour: `a`, the large one
+ * on a homepage plate, or `s`, a small one. It is decorative. Use at most one
+ * per screen, and never behind body text, a form or a table.
+ *
+ * @example
+ * <Rosette size={480} class="text-brand-line opacity-45" />
+ */
+type Props = Omit<HTMLAttributes<"svg">, "class"> & {
+  /** @default "a" */
+  kind?: "a" | "s";
+  /** Width and height in px. @default 320 (`a`), 96 (`s`) */
+  size?: number;
+  class?: string;
+};
+
+const { kind = "a", size, class: className, ...props } = Astro.props;
+const art = rosettePaths(kind);
+const width = size ?? (kind === "a" ? 320 : 96);
+---
+
+<svg
+  width={width}
+  height={width}
+  viewBox={art.viewBox}
+  aria-hidden="true"
+  focusable="false"
+  class={cn(guilloche_class, "shrink-0", className)}
+  {...props}
+>
+  <path d={art.d} />
+  {art.rings.map((r) => <circle r={r} />)}
+</svg>

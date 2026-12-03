@@ -431,6 +431,26 @@
       ]
     },
     {
+      "name": "hem",
+      "title": "Hem",
+      "description": "The guilloché border strip: 12px Emas under the public header, 10px Biru Nota above a bill's total, 8px along the top of a notice. Decorative.",
+      "categories": [
+        "brand"
+      ],
+      "type": "registry:ui",
+      "dependencies": [],
+      "registryDependencies": [
+        "mof-malaysia/ftds/utils",
+        "mof-malaysia/ftds/variants-guilloche"
+      ],
+      "files": [
+        {
+          "path": "components/ui/hem.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
       "name": "input",
       "title": "Input",
       "description": "A single-line text field, with optional icons inside it and add-ons (such as \"https://\") joined to its edges. Always place it in a Field.",
@@ -538,6 +558,26 @@
       ]
     },
     {
+      "name": "mark",
+      "title": "Mark",
+      "description": "The FTDS mark, a bunga raya on a coin face: solid at small sizes and engraved at 96px and above. Decorative unless given a title.",
+      "categories": [
+        "brand"
+      ],
+      "type": "registry:ui",
+      "dependencies": [],
+      "registryDependencies": [
+        "mof-malaysia/ftds/utils",
+        "mof-malaysia/ftds/variants-guilloche"
+      ],
+      "files": [
+        {
+          "path": "components/ui/mark.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
       "name": "masthead",
       "title": "Masthead",
       "description": "The \"Official Malaysia Government Website\" bar at the very top of every government site, with a panel that explains how to tell the site is genuine.",
@@ -580,6 +620,26 @@
       "files": [
         {
           "path": "components/ui/menu.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "microtext",
+      "title": "Microtext",
+      "description": "A tiny repeated line of capitals between two hairlines, as on a banknote. The only brand ornament on officer screens. Decorative.",
+      "categories": [
+        "brand"
+      ],
+      "type": "registry:ui",
+      "dependencies": [],
+      "registryDependencies": [
+        "mof-malaysia/ftds/utils",
+        "mof-malaysia/ftds/variants-guilloche"
+      ],
+      "files": [
+        {
+          "path": "components/ui/microtext.tsx",
           "type": "registry:ui"
         }
       ]
@@ -668,6 +728,26 @@
       "files": [
         {
           "path": "components/ui/radio.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "rosette",
+      "title": "Rosette",
+      "description": "A round guilloché ornament, large or small, drawn in hairlines in the current colour. For the front door and the success seal. Decorative.",
+      "categories": [
+        "brand"
+      ],
+      "type": "registry:ui",
+      "dependencies": [],
+      "registryDependencies": [
+        "mof-malaysia/ftds/utils",
+        "mof-malaysia/ftds/variants-guilloche"
+      ],
+      "files": [
+        {
+          "path": "components/ui/rosette.tsx",
           "type": "registry:ui"
         }
       ]
@@ -799,6 +879,27 @@
       "files": [
         {
           "path": "components/ui/spinner.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "success-seal",
+      "title": "Success Seal",
+      "description": "The stamp on a completed payment or submission: a green guilloché rosette around a disc with a white tick, settling in once. Decorative.",
+      "categories": [
+        "brand"
+      ],
+      "type": "registry:ui",
+      "dependencies": [],
+      "registryDependencies": [
+        "mof-malaysia/ftds/icon-check",
+        "mof-malaysia/ftds/rosette",
+        "mof-malaysia/ftds/utils"
+      ],
+      "files": [
+        {
+          "path": "components/ui/success-seal.tsx",
           "type": "registry:ui"
         }
       ]
@@ -984,6 +1085,26 @@
       "files": [
         {
           "path": "components/ui/tooltip.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "watermark",
+      "title": "Watermark",
+      "description": "The banknote's watermark window: a feathered oval holding a pale bunga raya, for the front door and title plates. Decorative.",
+      "categories": [
+        "brand"
+      ],
+      "type": "registry:ui",
+      "dependencies": [],
+      "registryDependencies": [
+        "mof-malaysia/ftds/utils",
+        "mof-malaysia/ftds/variants-guilloche"
+      ],
+      "files": [
+        {
+          "path": "components/ui/watermark.tsx",
           "type": "registry:ui"
         }
       ]

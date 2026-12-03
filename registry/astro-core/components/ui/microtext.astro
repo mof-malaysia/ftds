@@ -1,0 +1,29 @@
+---
+import type { HTMLAttributes } from "astro/types";
+import { cn } from "@/lib/ftds/utils";
+import { microtext_class } from "@/components/ui/guilloche.variants";
+
+/**
+ * Microtext is a 4.6px line of repeated capitals between two hairlines, as on a
+ * banknote. It is decoration: hidden from screen readers and not selectable.
+ * Never put anything people need to read in it.
+ *
+ * @example
+ * <Microtext class="text-brand-line" />
+ */
+type Props = Omit<HTMLAttributes<"div">, "class"> & {
+  /** Repeated to fill the line. */
+  text?: string;
+  class?: string;
+};
+
+const {
+  text = "KEMENTERIAN KEWANGAN MALAYSIA · FTDS · ",
+  class: className,
+  ...props
+} = Astro.props;
+---
+
+<div aria-hidden="true" class={cn(microtext_class, className)} {...props}>
+  {text.repeat(40)}
+</div>

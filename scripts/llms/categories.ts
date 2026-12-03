@@ -9,6 +9,7 @@ export const CATEGORIES = [
   "Layout",
   "Official site elements",
   "Marketing",
+  "Brand",
   "Utilities",
 ] as const;
 export type Category = (typeof CATEGORIES)[number];
