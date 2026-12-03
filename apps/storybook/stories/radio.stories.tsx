@@ -141,22 +141,6 @@ export const Disabled: Story = createStory({
   disabled: true,
 });
 
-export const Dark: Story = createStory(
-  {
-    className: "dark",
-  },
-  "dark",
-);
-
-export const DisabledDark: Story = createStory(
-  {
-    value: "phone_call",
-    disabled: true,
-    className: "dark",
-  },
-  "dark",
-);
-
 /** `size` steps the button and text; `medium` text follows the density toolbar. */
 export const Sizes: Story = {
   render: () => (

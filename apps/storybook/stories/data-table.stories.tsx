@@ -337,14 +337,3 @@ export const PinnedColumns: Story = {
     ),
   ],
 };
-
-export const DarkSelection: Story = createStory(
-  {
-    className: "dark",
-    selection: {
-      id_by: "ref",
-      mode: "checkbox",
-    },
-  },
-  "dark",
-);

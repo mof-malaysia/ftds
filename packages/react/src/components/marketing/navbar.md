@@ -25,7 +25,6 @@ import {
   NavbarMenuItem,
 } from "@/components/ui/navbar";
 import { SearchIcon } from "@/components/ui/icons/search";
-import { ThemeSwitch } from "@/components/ui/theme-switch";
 
 export function SiteNavbar() {
   return (
@@ -62,7 +61,6 @@ export function SiteNavbar() {
             <SearchIcon />
           </ButtonIcon>
         </Button>
-        <ThemeSwitch as="toggle" />
       </NavbarAction>
     </Navbar>
   );

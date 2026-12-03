@@ -210,11 +210,6 @@
       "import": "./src/components/core/textarea.tsx",
       "require": "./src/components/core/textarea.tsx"
     },
-    "./theme-switch": {
-      "type": "./src/components/core/theme-switch.tsx",
-      "import": "./src/components/core/theme-switch.tsx",
-      "require": "./src/components/core/theme-switch.tsx"
-    },
     "./toast": {
       "type": "./src/components/core/toast.tsx",
       "import": "./src/components/core/toast.tsx",

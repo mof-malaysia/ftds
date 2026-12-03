@@ -146,7 +146,7 @@ export function Classes() {
             <Button className="w-full">Continue</Button>
           </Live>
         </Side>
-        <Side good={false} label="Recolouring loses dark mode and consistency.">
+        <Side good={false} label="Recolouring loses consistency.">
           <Live>
             <Button className="w-full rounded-none bg-emerald-700 hover:bg-emerald-800">
               Continue

@@ -84,7 +84,7 @@ function landingPage(origin: string): Response {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FTDS Playground</title>
 <style>
-  :root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+  :root { color-scheme: light; font-family: system-ui, sans-serif; }
   body { max-width: 40rem; margin: 4rem auto; padding: 0 1rem; line-height: 1.6; }
   code { background: rgb(127 127 127 / 0.15); padding: 0.15rem 0.35rem; border-radius: 0.25rem; }
 </style>

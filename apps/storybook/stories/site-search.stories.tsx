@@ -103,8 +103,3 @@ export const BahasaMelayu: Story = createStory({
   showLabel: true,
   labels: { label: "Cari dalam laman ini", submit: "Cari" },
 });
-
-export const Dark: Story = createStory(
-  { className: "dark", shortcut: true },
-  "dark",
-);

@@ -40,10 +40,3 @@ const Example = () => (
   </div>
 );
 export const Default = createRender(Example);
-
-const Dark = () => (
-  <div className="dark bg-bg-white p-4">
-    <Example />
-  </div>
-);
-export const DarkTheme = createRender(Dark, "dark");

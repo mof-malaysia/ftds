@@ -4,7 +4,8 @@
  * This file contains all theme customizations converted from tailwind.config.js
  *
  * `inline` makes utilities use the token's value (e.g. rgb(var(--bg-white)))
- * instead of var(--color-bg-white), so `.dark` on any element switches colors.
+ * instead of var(--color-bg-white), so a token redefined on any element
+ * applies inside it.
  */
 
 @theme inline {
@@ -244,7 +245,7 @@
   --color-fr-danger: rgb(var(--fr-danger));
 
   /* Scrim behind dialogs, sheets and drawers: Ink, used at 40% (DESIGN.md,
-     Elevation). The grey palette doesn't flip, so it stays dark in both themes. */
+     Elevation). */
   --color-scrim: rgb(var(--_gray-900));
 
   /* === Density-aware spacing (values set per density below) === */
@@ -476,7 +477,7 @@
      focus would fade in from the text colour instead of appearing in Focus Blue */
   outline-color: rgb(var(--fr-primary));
   &:focus-visible {
-    /* rgb(var(--fr-primary)), not --color-fr-primary: resolves per element, so .dark islands switch */
+    /* rgb(var(--fr-primary)), not --color-fr-primary: resolves per element */
     outline: 2px solid rgb(var(--fr-primary));
     outline-offset: 2px;
   }

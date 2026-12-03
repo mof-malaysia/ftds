@@ -84,16 +84,3 @@ const Compact = () => (
   </div>
 );
 export const CompactDensity = createRender(Compact);
-
-const Dark = () => (
-  <div className="dark bg-bg-white flex flex-col gap-4 p-4">
-    <Success />
-    <Panel variant="danger">
-      {/* PanelTitle renders its children into the heading */}
-      {/* eslint-disable-next-line jsx-a11y/heading-has-content */}
-      <PanelTitle render={<h2 />}>Payment failed</PanelTitle>
-      <PanelBody>Your bank declined the payment. No money was taken.</PanelBody>
-    </Panel>
-  </div>
-);
-export const DarkTheme = createRender(Dark, "dark");

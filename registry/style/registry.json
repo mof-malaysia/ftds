@@ -42,26 +42,6 @@
       ]
     },
     {
-      "name": "theme-dark",
-      "title": "Dark theme",
-      "description": "The dark theme semantic tokens, applied under the .dark class. Part of ftds-init.",
-      "categories": [
-        "styles"
-      ],
-      "type": "registry:file",
-      "dependencies": [],
-      "registryDependencies": [
-        "mof-malaysia/ftds/colors"
-      ],
-      "files": [
-        {
-          "path": "styles/ftds/theme-dark.css",
-          "type": "registry:file",
-          "target": "~/styles/ftds/theme-dark.css"
-        }
-      ]
-    },
-    {
       "name": "theme-config",
       "title": "Tailwind theme",
       "description": "The Tailwind CSS v4 @theme: token utilities, type scale, radii, shadows, densities and control utilities. Part of ftds-init.",
@@ -72,8 +52,7 @@
       "dependencies": [],
       "registryDependencies": [
         "mof-malaysia/ftds/colors",
-        "mof-malaysia/ftds/theme-light",
-        "mof-malaysia/ftds/theme-dark"
+        "mof-malaysia/ftds/theme-light"
       ],
       "files": [
         {
@@ -104,7 +83,7 @@
     {
       "name": "ftds-init",
       "title": "FTDS styles",
-      "description": "Everything FTDS needs in one stylesheet (styles/ftds.css): colours, light and dark themes, the Tailwind theme and base styles. Install this first.",
+      "description": "Everything FTDS needs in one stylesheet (styles/ftds.css): colours, the light theme, the Tailwind theme and base styles. Install this first.",
       "categories": [
         "styles"
       ],

@@ -128,11 +128,3 @@ const Compact = () => (
   </div>
 );
 export const CompactDensity = createRender(Compact);
-
-const Dark = () => (
-  <div className="dark bg-bg-white flex flex-col gap-6 p-4">
-    <Basic />
-    <SelectAll />
-  </div>
-);
-export const DarkTheme = createRender(Dark, "dark");

@@ -127,7 +127,6 @@ type Story = StoryObj<typeof meta>;
  *
  * @example
  * export const Default: Story = createStory({ ... });
- * export const DarkDefault: Story = createStory({ ... , className="dark"}, "dark");
  */
 
 export const Default: Story = createStory({
@@ -173,11 +172,3 @@ export const AppendInput: Story = createStory({
   placeholder: "Type something here",
   append: <InputAddon>Copy</InputAddon>,
 });
-
-export const DefaultDark: Story = createStory(
-  {
-    placeholder: "Type something here",
-    className: "dark",
-  },
-  "dark",
-);

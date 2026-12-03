@@ -1,6 +1,6 @@
 import { fn } from "storybook/test";
 import type { Meta, StoryObj } from "@storybook/react-vite";
-import { createStory, createRender } from "../utils";
+import { createStory } from "../utils";
 import { Label } from "@mof-malaysia/ftds-react/label";
 import { Checkbox } from "@mof-malaysia/ftds-react/checkbox";
 import { Switch } from "@mof-malaysia/ftds-react/switch";
@@ -71,23 +71,3 @@ export default meta;
 type Story = StoryObj<typeof meta>;
 
 export const Default: Story = createStory({});
-
-export const DefaultDark: Story = createRender(
-  ({ size = "medium" as const }) => (
-    <div className="dark min-w-[360px] space-y-3">
-      <div className="flex justify-between">
-        <Label htmlFor="checkbox-dark" size={size}>
-          Auto-delete notifications
-        </Label>
-        <Checkbox id="checkbox-dark" size={size}></Checkbox>
-      </div>
-      <div className="group flex justify-between">
-        <Label htmlFor="switch-dark" size={size}>
-          Enable 2FA security?
-        </Label>
-        <Switch id="switch-dark" size={size ?? undefined} />
-      </div>
-    </div>
-  ),
-  "dark",
-);

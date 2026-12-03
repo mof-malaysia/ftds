@@ -176,7 +176,7 @@ const NavbarMenu: FunctionComponent<NavigationMenuProps> = ({
         >
           <NavigationMenuPrimitive.Popup
             className={cn(
-              // Floating layer: dialog surface + hairline edge, which still separates in dark mode
+              // Floating layer: dialog surface + hairline edge
               "bg-bg-dialog border-otl-gray-200 shadow-context-menu relative rounded-lg border outline-none",
               "h-[var(--popup-height)] w-[var(--popup-width)] origin-[var(--transform-origin)]",
               "ease-standard transition-[width,height,opacity,scale] duration-200 motion-reduce:transition-none",

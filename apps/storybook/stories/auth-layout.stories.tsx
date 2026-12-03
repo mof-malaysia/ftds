@@ -83,12 +83,3 @@ export const WithEyebrow = createRender(() => (
     </div>
   </AuthLayout>
 ));
-
-export const DarkTheme = createRender(
-  () => (
-    <div className="dark bg-bg-white">
-      <Example />
-    </div>
-  ),
-  "dark",
-);

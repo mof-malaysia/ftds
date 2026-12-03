@@ -58,13 +58,3 @@ export const Compact = createRender(() => (
     <Well />
   </div>
 ));
-
-export const DarkTheme = createRender(
-  () => (
-    <div className="dark bg-bg-white">
-      <Well />
-      <Wash />
-    </div>
-  ),
-  "dark",
-);

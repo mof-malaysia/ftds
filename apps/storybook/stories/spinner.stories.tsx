@@ -64,52 +64,18 @@ type Story = StoryObj<typeof meta>;
 export const Default: Story = createStory({});
 
 /**
- * Default spinner with small size and default color
- */
-export const DefaultDark: Story = createStory(
-  {
-    className: "dark",
-  },
-  "dark",
-);
-
-/**
  * Small size spinner variation
  */
 export const Small: Story = createStory({
   size: "small",
 });
 
-export const SmallDark: Story = createStory(
-  {
-    size: "small",
-    className: "dark",
-  },
-  "dark",
-);
-
 export const Medium: Story = createStory({
   size: "medium",
 });
-
-export const MediumDark: Story = createStory(
-  {
-    size: "medium",
-    className: "dark",
-  },
-  "dark",
-);
 export const Large: Story = createStory({
   size: "large",
 });
-
-export const LargeDark: Story = createStory(
-  {
-    size: "large",
-    className: "dark",
-  },
-  "dark",
-);
 
 export const WithButton: Story = {
   ...createStory({}),

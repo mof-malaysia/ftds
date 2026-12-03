@@ -22,8 +22,6 @@ import {
   RadioItem,
   RadioLabel,
 } from "@mof-malaysia/ftds-react/radio";
-import { ToggleGroup } from "@mof-malaysia/ftds-react/toggle-group";
-import { Toggle } from "@mof-malaysia/ftds-react/toggle";
 import { Button } from "@mof-malaysia/ftds-react/button";
 import { Tag } from "@mof-malaysia/ftds-react/tag";
 import { DesktopIcon, MobileIcon } from "@mof-malaysia/ftds-react/icon";
@@ -267,7 +265,6 @@ export const SecurityPage = () => {
 
 export const PreferencesPage = () => {
   const [language, setLanguage] = React.useState("ms");
-  const [theme, setTheme] = React.useState("system");
   const [prefs, setPrefs] = React.useState({
     deadlines: true,
     payments: true,
@@ -297,28 +294,6 @@ export const PreferencesPage = () => {
             <RadioLabel htmlFor="lang-en">English</RadioLabel>
           </RadioItem>
         </Radio>
-      </SettingsSection>
-
-      <SettingsSection
-        title="Appearance"
-        description="Dark mode can be easier on the eyes in low light."
-      >
-        <SettingsRow
-          as="div"
-          title="Theme"
-          description="System follows your device setting."
-          control={
-            <ToggleGroup
-              aria-label="Theme"
-              value={[theme]}
-              onValueChange={(value) => value[0] && setTheme(value[0])}
-            >
-              <Toggle value="light">Light</Toggle>
-              <Toggle value="dark">Dark</Toggle>
-              <Toggle value="system">System</Toggle>
-            </ToggleGroup>
-          }
-        />
       </SettingsSection>
 
       <SettingsSection

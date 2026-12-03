@@ -244,12 +244,7 @@ export default meta;
 type Story = StoryObj<typeof meta>;
 
 /**
- * This story represents the implementation of CookieBanner for desktop viewport in light mode.
+ * This story represents the implementation of CookieBanner for desktop viewport.
  */
 
 export const DesktopLight: Story = createStory({});
-
-/**
- * This story represents the implementation of CookieBanner for desktop viewport in dark mode.
- */
-export const DesktopDark: Story = createStory({ className: "dark" }, "dark");

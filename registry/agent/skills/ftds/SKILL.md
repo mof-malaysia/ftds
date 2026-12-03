@@ -37,11 +37,10 @@ FTDS components are not an npm package: the shadcn CLI copies their source into 
 - **Use FTDS components before writing your own.** Check the FTDS component list first: FTDS covers government chrome, forms, tables, overlays, service screens and officer workstations. Only build a custom component when nothing in FTDS fits, and then build it from FTDS tokens and parts.
 - **Built on Base UI, not Radix.** Compose with the `render` prop (`<Button render={<a href="/apply" />}>Apply</Button>`), never `asChild`. State props follow Base UI: `value`/`defaultValue` with `onValueChange`, `open`/`defaultOpen` with `onOpenChange`.
 - **Merge classes with `cn` from `@/lib/ftds/utils`**, not shadcn's `@/lib/utils` (only FTDS's `cn` merges FTDS tokens like `text-title` correctly). Pass `className` to adjust layout; don't restyle a component's colours.
-- **Style with tokens, not raw Tailwind colours.** Where the project sets its own colour tokens (such as an agency's primary), they take precedence; otherwise use FTDS's. Backgrounds `bg-bg-*`, text `text-txt-*`, borders `border-otl-*`, focus `focus-ring`; for example `bg-bg-primary-600`, `text-txt-black-900`, `bg-bg-washed`. Never `bg-blue-600` or `text-gray-500`: tokens switch with dark mode and raw colours don't.
+- **Style with tokens, not raw Tailwind colours.** Where the project sets its own colour tokens (such as an agency's primary), they take precedence; otherwise use FTDS's. Backgrounds `bg-bg-*`, text `text-txt-*`, borders `border-otl-*`, focus `focus-ring`; for example `bg-bg-primary-600`, `text-txt-black-900`, `bg-bg-washed`. Never `bg-blue-600` or `text-gray-500`: raw colours drift from the theme.
 - **Wrap every form control in `Field`** with a `FieldLabel`, and put the message in `FieldError`. Never place a bare `Input`, `Select` or `Checkbox` without a visible label. After a failed submit, show an `ErrorSummary` at the top of the form.
 - **Follow the design rules.** One primary (blue) action per screen; secondary actions use `variant="default-outline"`, which is a tonal fill, not an outline. Don't add borders, shadows or outlines to group content: use spacing and the `bg-bg-washed` tone. Status is a wash `Tag` plus text, never colour alone. Amounts use tabular figures (`tabular-nums`) and right-align in tables.
 - **Two densities.** Citizen services use the default comfortable density. Officer tools set `data-density="compact"` on a container (`DeskShell` does it for you). Never resize controls by hand; their `size` prop is relative to the density.
-- **Dark mode is the `dark` class** on `<html>` (or on any container, to make a dark island). `ThemeProvider` from `@/lib/ftds/hooks` restores the saved theme and, with a `ThemeSwitch`, toggles it and saves the choice in `localStorage` (see the setup guide to avoid a flash on load). Don't write `dark:` colour overrides for FTDS tokens; they already switch.
 - **Accessible by default; keep it that way.** Every icon-only button needs an `aria-label`. Each page has one `h1` (`PageHeaderTitle` or the block's title). Don't remove focus rings. React components write their built-in text in English; translate it with the component's `labels` prop where it has one.
 - **Plain language.** Error messages say what to do ("Enter your IC number in the format 900101-14-5678"), destructive confirmations name the consequence, and the primary button repeats the verb ("Delete records").
 - **Say less.** Let clear labels do the work: a heading, a field label, a button verb. Add a description or hint only where people would otherwise get it wrong, in one short sentence. No paragraph under every heading, no callout repeating what the screen already shows, no hint restating its label.
@@ -70,7 +69,7 @@ grep -nE '<(button|input|select|textarea|table)[ >/]' <files>
 
 Then check the result the way FTDS does, in the browser if you can:
 
-- Light and dark mode (if the project has dark mode), and phone width.
+- Phone width.
 - Keyboard: every control is reachable with Tab, in order, with a visible focus ring.
 - Read every description, hint and callout, and delete each one the screen works without.
 - Squint at it. If you still see a grid of grey rectangles, there are too many lines and boxes.

@@ -221,7 +221,7 @@ const RULES: { rule: string; pattern: RegExp; message: string }[] = [
       `(?<![\\w-])(?:[\\w-]+:)*(?:${COLOUR_UTILITY})-(?:${PALETTE})-\\d{2,3}(?![\\w-])`,
     ),
     message:
-      "Raw palette colour. Use FTDS tokens, which switch with dark mode: bg-bg-*, text-txt-*, border-otl-* (e.g. bg-bg-primary-600, text-txt-black-700, bg-bg-washed).",
+      "Raw palette colour. Use FTDS tokens: bg-bg-*, text-txt-*, border-otl-* (e.g. bg-bg-primary-600, text-txt-black-700, bg-bg-washed).",
   },
   {
     rule: "tokens",

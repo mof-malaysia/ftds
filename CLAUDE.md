@@ -44,7 +44,7 @@ Dev servers are in `.claude/launch.json`: `astro-preview` (4330), `storybook-ast
 
 ## Verifying UI changes
 
-Start `storybook-astro` or `astro-preview` (or `storybook` for React) with the preview tools. Check the component in light and dark mode and at phone width, and test it with the keyboard. Look at it before calling a visual change done.
+Start `storybook-astro` or `astro-preview` (or `storybook` for React) with the preview tools. Check the component in light mode and at phone width, and test it with the keyboard. Look at it before calling a visual change done.
 
 ## Git
 

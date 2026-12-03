@@ -21,17 +21,10 @@ import { DesktopIcon } from "@/components/ui/icons/desktop";
 import { ExpandIcon } from "@/components/ui/icons/expand";
 import { LinkIcon } from "@/components/ui/icons/link";
 import { MobileIcon } from "@/components/ui/icons/mobile";
-import { MoonIcon } from "@/components/ui/icons/moon";
-import { SunIcon } from "@/components/ui/icons/sun";
 import { TabletIcon } from "@/components/ui/icons/tablet";
 import { WarningIcon } from "@/components/ui/icons/warning";
 import type { Problem } from "../shared/check";
-import {
-  VIEWPORT_WIDTH,
-  type Screen,
-  type Theme,
-  type Viewport,
-} from "../shared/screen";
+import { VIEWPORT_WIDTH, type Screen, type Viewport } from "../shared/screen";
 import {
   emulateFrameWidth,
   followMovedPortals,
@@ -76,25 +69,17 @@ followMovedPortals();
 export function Preview({ store, host }: { store: Store; host?: Host }) {
   const state = useSyncExternalStore(store.subscribe, store.get);
   const { screen } = state;
-  const [theme, setTheme] = useState<Theme>(screen?.theme ?? "light");
   const [viewport, setViewport] = useState<Viewport>(
     screen?.viewport ?? "desktop",
   );
   const [showWarnings, setShowWarnings] = useState(false);
 
-  // A new screen brings its own theme and width, from its first render
+  // A new screen brings its own width, from its first render
   const [shown, setShown] = useState(screen);
   if (screen !== shown) {
     setShown(screen);
-    if (screen) {
-      setTheme(screen.theme);
-      setViewport(screen.viewport);
-    }
+    if (screen) setViewport(screen.viewport);
   }
-
-  useEffect(() => {
-    document.documentElement.classList.toggle("dark", theme === "dark");
-  }, [theme]);
 
   const reportError = useCallback(
     (message: string) => {
@@ -115,11 +100,9 @@ export function Preview({ store, host }: { store: Store; host?: Host }) {
       <Toolbar
         state={state}
         host={host}
-        theme={theme}
         viewport={viewport}
         warnings={warnings.length}
         showWarnings={showWarnings}
-        onTheme={setTheme}
         onViewport={setViewport}
         onShowWarnings={setShowWarnings}
       />
@@ -142,12 +125,7 @@ export function Preview({ store, host }: { store: Store; host?: Host }) {
       ) : errors.length ? (
         <Errors messages={errors.map(problemText)} />
       ) : (
-        <Stage
-          code={screen.code}
-          viewport={viewport}
-          theme={theme}
-          onError={reportError}
-        />
+        <Stage code={screen.code} viewport={viewport} onError={reportError} />
       )}
     </div>
   );
@@ -167,21 +145,17 @@ const WIDTHS: [Viewport, string, ComponentType<{ className?: string }>][] = [
 function Toolbar({
   state,
   host,
-  theme,
   viewport,
   warnings,
   showWarnings,
-  onTheme,
   onViewport,
   onShowWarnings,
 }: {
   state: PreviewState;
   host?: Host;
-  theme: Theme;
   viewport: Viewport;
   warnings: number;
   showWarnings: boolean;
-  onTheme(theme: Theme): void;
   onViewport(viewport: Viewport): void;
   onShowWarnings(show: boolean): void;
 }) {
@@ -189,7 +163,6 @@ function Toolbar({
   const url = state.shareUrl;
   const fullscreen = state.displayMode === "fullscreen";
   const canFullscreen = state.displayModes.includes("fullscreen");
-  const dark = theme === "dark";
 
   const copy = async () => {
     if (!url) return;
@@ -238,13 +211,6 @@ function Toolbar({
           {warnings}
         </Button>
       )}
-
-      <IconButton
-        label={dark ? "Switch to light theme" : "Switch to dark theme"}
-        onClick={() => onTheme(dark ? "light" : "dark")}
-      >
-        {dark ? <MoonIcon /> : <SunIcon />}
-      </IconButton>
 
       <ToggleGroup
         aria-label="Width"
@@ -336,12 +302,10 @@ function IconButton({
 const Stage = memo(function Stage({
   code,
   viewport,
-  theme,
   onError,
 }: {
   code: string;
   viewport: Viewport;
-  theme: Theme;
   onError(message: string): void;
 }) {
   const area = useRef<HTMLDivElement>(null);
@@ -396,14 +360,11 @@ const Stage = memo(function Stage({
   // Resizes only restyle the frame; the screen itself doesn't re-render
   const content = useMemo(
     () => (
-      <ScreenBoundary
-        key={`${code}\u0000${target}\u0000${theme}`}
-        onError={onError}
-      >
+      <ScreenBoundary key={`${code}\u0000${target}`} onError={onError}>
         {rendered.Screen && <rendered.Screen />}
       </ScreenBoundary>
     ),
-    [rendered, code, target, theme, onError],
+    [rendered, code, target, onError],
   );
 
   const scale = size ? Math.min(1, size.width / target) : 1;

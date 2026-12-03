@@ -134,18 +134,3 @@ const Receipt = () => (
 
 /** PaymentReceipt: the page after a successful payment. */
 export const ReceiptPage = createRender(Receipt);
-
-export const DarkTheme = createRender(
-  () => (
-    <div className="dark bg-bg-white flex flex-col gap-12 p-6">
-      <PaymentSummary
-        payee="Jabatan Akauntan Negara Malaysia"
-        reference="BIL-2026-008812"
-        items={ITEMS}
-        defaultMethod="fpx"
-      />
-      <Receipt />
-    </div>
-  ),
-  "dark",
-);

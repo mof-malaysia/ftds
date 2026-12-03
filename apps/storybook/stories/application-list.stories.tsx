@@ -132,14 +132,3 @@ export const Malay = createRender(() => (
     />
   </div>
 ));
-
-export const DarkTheme = createRender(
-  () => (
-    <div className="dark bg-bg-white p-6">
-      <div className="max-w-3xl">
-        <ApplicationList items={ITEMS} />
-      </div>
-    </div>
-  ),
-  "dark",
-);

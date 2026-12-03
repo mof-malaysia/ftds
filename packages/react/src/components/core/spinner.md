@@ -58,5 +58,5 @@ export function CheckingStatus() {
 - By itself the spinner is announced as `label` (default "Loading"). When visible text beside it already says what is happening, or it sits inside a button, pass `label={null}` to hide it from screen readers.
 - `show={false}` renders nothing, so you can leave it in place and toggle it.
 - `size` is `small` (16px, default), `medium` (20px) or `large` (24px). `color` is `gray` (default) or `white`.
-- `color="white"` is plain white in both themes. In dark mode, filled buttons have dark text, so check the contrast there.
+- `color="white"` is plain white, for spinners inside filled buttons.
 - Ignore repeated clicks while the action runs (as `aria-disabled` and your handler do above) rather than disabling the button, which would drop keyboard focus.

@@ -100,12 +100,3 @@ export const Compact = createRender(() => (
     <WithMedia />
   </div>
 ));
-
-export const DarkTheme = createRender(
-  () => (
-    <div className="dark bg-bg-white">
-      <WithMedia />
-    </div>
-  ),
-  "dark",
-);

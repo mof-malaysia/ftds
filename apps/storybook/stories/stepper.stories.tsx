@@ -79,13 +79,3 @@ const Compact = () => (
   </div>
 );
 export const CompactDensity = createRender(Compact);
-
-const Dark = () => (
-  <div className="dark bg-bg-white flex flex-col gap-6 p-4">
-    <Basic />
-    <div className="max-w-xs">
-      <Steps current={2} label="Narrow progress" />
-    </div>
-  </div>
-);
-export const DarkTheme = createRender(Dark, "dark");

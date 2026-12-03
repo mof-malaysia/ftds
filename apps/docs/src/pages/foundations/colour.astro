@@ -14,7 +14,7 @@ const roles = [
   { token: "--bg-danger-600", name: "Danger", use: "Destructive actions, errors, overdue amounts." },
   { token: "--txt-success", name: "Success", use: "Completed payments, approved status." },
   { token: "--txt-warning", name: "Warning", use: "Upcoming deadlines, incomplete information." },
-].map((role) => ({ ...role, ...resolveColor(role.token) }));
+].map((role) => ({ ...role, color: resolveColor(role.token) }));
 
 const ramp = ["50", "100", "200", "300", "400", "500", "600", "700", "800", "900", "950"];
 ---
@@ -27,7 +27,6 @@ const ramp = ["50", "100", "200", "300", "400", "500", "600", "700", "800", "900
   toc={[
     { id: "roles", label: "Roles" },
     { id: "rules", label: "Rules" },
-    { id: "dark", label: "Dark theme" },
   ]}
 >
   <div slot="specimen" class="sheet sheet--pad">
@@ -42,13 +41,12 @@ const ramp = ["50", "100", "200", "300", "400", "500", "600", "700", "800", "900
 
   <h2 id="roles">Roles</h2>
   <table>
-    <thead><tr><th>Role</th><th>Light</th><th>Dark</th><th>Used for</th></tr></thead>
+    <thead><tr><th>Role</th><th>Value</th><th>Used for</th></tr></thead>
     <tbody>
       {roles.map((r) => (
         <tr>
           <td>{r.name}</td>
-          <td><span class="swatch" style={`background:${r.light?.hex}`}></span><code>{r.light?.hex}</code></td>
-          <td><span class="swatch" style={`background:${r.dark?.hex}`}></span><code>{r.dark?.hex}</code></td>
+          <td><span class="swatch" style={`background:${r.color?.hex}`}></span><code>{r.color?.hex}</code></td>
           <td>{r.use}</td>
         </tr>
       ))}
@@ -64,11 +62,4 @@ const ramp = ["50", "100", "200", "300", "400", "500", "600", "700", "800", "900
     <li><strong>Pair colour with words or an icon,</strong> so the meaning reaches everyone.</li>
   </ul>
   <p>These rules are for the services you build. This documentation site uses blue more freely.</p>
-
-  <h2 id="dark">Dark theme</h2>
-  <ul>
-    <li>Dark is a full theme for officers in long sessions.</li>
-    <li>It has its own Graphite neutrals instead of reversing the light greys.</li>
-    <li>Text stops short of pure white, because white on near-black glares over a working day.</li>
-  </ul>
 </Reading>

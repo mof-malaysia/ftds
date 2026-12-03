@@ -88,12 +88,3 @@ export const DisabledDays: Story = createStory({
 });
 
 export const BahasaMelayu: Story = createStory({ locale: "ms", presets: true });
-
-export const DarkWithPresets: Story = createStory(
-  {
-    presets: true,
-    className: "dark",
-    defaultValue: { from: new Date(2025, 2, 12), to: new Date(2025, 3, 18) },
-  },
-  "dark",
-);

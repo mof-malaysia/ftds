@@ -65,12 +65,3 @@ export const Compact = createRender(() => (
     <Grid />
   </div>
 ));
-
-export const DarkTheme = createRender(
-  () => (
-    <div className="dark bg-bg-white">
-      <Grid />
-    </div>
-  ),
-  "dark",
-);

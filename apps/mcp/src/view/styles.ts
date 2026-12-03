@@ -3,7 +3,6 @@ import tailwindCss from "tailwindcss/index.css?raw";
 import animateCss from "../../node_modules/tw-animate-css/dist/tw-animate.css?raw";
 import colorCss from "@mof-malaysia/ftds-style/color.css?raw";
 import lightCss from "@mof-malaysia/ftds-style/light.css?raw";
-import darkCss from "@mof-malaysia/ftds-style/dark.css?raw";
 import themeCss from "@mof-malaysia/ftds-style/theme.css?raw";
 
 /**
@@ -11,7 +10,7 @@ import themeCss from "@mof-malaysia/ftds-style/theme.css?raw";
  * classes can't be known at build time: like Tailwind's browser build, this
  * watches every class attribute in the document and builds CSS for new ones.
  *
- * The input is the docs site's stylesheet (FTDS colours, both themes,
+ * The input is the docs site's stylesheet (FTDS colours,
  * Tailwind, tw-animate-css, the FTDS theme), with one change: breakpoints are
  * container queries on the preview frame, so `md:` responds to the frame's
  * width (mobile, tablet, desktop) rather than the chat's.
@@ -20,7 +19,6 @@ import themeCss from "@mof-malaysia/ftds-style/theme.css?raw";
 const SHEETS: Record<string, string> = {
   "ftds/color.css": colorCss,
   "ftds/light.css": lightCss,
-  "ftds/dark.css": darkCss,
   "ftds/theme.css": themeCss,
   tailwindcss: tailwindCss,
   "tw-animate-css": animateCss,
@@ -40,12 +38,10 @@ const BREAKPOINTS = {
 const INPUT = `
 @import "ftds/color.css";
 @import "ftds/light.css";
-@import "ftds/dark.css";
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "ftds/theme.css";
 
-@custom-variant dark (&:where(.dark, .dark *));
 ${Object.entries(BREAKPOINTS)
   .map(
     ([name, width]) =>

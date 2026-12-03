@@ -70,10 +70,3 @@ const Invalid = () => (
   </Field>
 );
 export const WithError = createRender(Invalid);
-
-const Dark = () => (
-  <div className="dark bg-bg-white p-4">
-    <Basic />
-  </div>
-);
-export const DarkTheme = createRender(Dark, "dark");

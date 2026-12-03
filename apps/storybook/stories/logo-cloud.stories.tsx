@@ -62,12 +62,3 @@ export const WithoutTitle = createRender(() => (
 export const FullColour = createRender(() => (
   <LogoCloud title="Agencies using this service" logos={logos} muted={false} />
 ));
-
-export const DarkTheme = createRender(
-  () => (
-    <div className="dark bg-bg-white">
-      <Standard />
-    </div>
-  ),
-  "dark",
-);

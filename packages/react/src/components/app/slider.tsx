@@ -84,7 +84,6 @@ function SliderInner<Value extends number | readonly number[]>(
       )}
       {children}
       <SliderPrimitive.Control className="flex h-6 w-full items-center data-[disabled]:cursor-not-allowed">
-        {/* Well track: washed-active keeps it visible on the dark Sheet */}
         <SliderPrimitive.Track className="bg-bg-track relative h-1.5 w-full rounded-full">
           <SliderPrimitive.Indicator className="bg-bg-primary-600 data-[disabled]:bg-bg-primary-disabled rounded-full" />
           {Array.from({ length: thumbCount }, (_, i) => (

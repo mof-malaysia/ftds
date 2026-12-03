@@ -85,35 +85,6 @@ function generateThemeLightComponent(): RegistryComponent {
 }
 
 /**
- * Generate theme-dark component - dark mode semantic tokens
- */
-function generateThemeDarkComponent(): RegistryComponent {
-  log("Generating theme-dark component...");
-
-  const content = readFileContent(
-    path.join(STYLE_SOURCE_DIR, "theme/dark.css"),
-  );
-
-  return {
-    name: "theme-dark",
-    title: "Dark theme",
-    description:
-      "The dark theme semantic tokens, applied under the .dark class. Part of ftds-init.",
-    categories: ["styles"],
-    type: "components:style",
-    dependencies: [],
-    registryDependencies: ["colors"],
-    files: [
-      {
-        path: "app/globals.css",
-        content: `/* FTDS Dark Theme */\n${content}`,
-        type: "components:style",
-      },
-    ],
-  };
-}
-
-/**
  * Generate theme-config component - Tailwind v4 @theme configuration
  */
 function generateThemeConfigComponent(): RegistryComponent {
@@ -131,7 +102,7 @@ function generateThemeConfigComponent(): RegistryComponent {
     categories: ["styles"],
     type: "components:style",
     dependencies: [],
-    registryDependencies: ["colors", "theme-light", "theme-dark"],
+    registryDependencies: ["colors", "theme-light"],
     files: [
       {
         path: "app/globals.css",
@@ -204,7 +175,6 @@ ${layerUtilities}`;
 function generateFTDSInitComponent(
   colors: RegistryComponent,
   themeLight: RegistryComponent,
-  themeDark: RegistryComponent,
   themeConfig: RegistryComponent,
   baseStyles: RegistryComponent,
 ): RegistryComponent {
@@ -212,13 +182,7 @@ function generateFTDSInitComponent(
 
   // Combine all content in the correct order
   // Imported from the project's global CSS, after @import "tailwindcss"
-  const combinedContent = [
-    colors,
-    themeLight,
-    themeDark,
-    themeConfig,
-    baseStyles,
-  ]
+  const combinedContent = [colors, themeLight, themeConfig, baseStyles]
     .map((component) => component.files[0]!.content)
     .join("\n\n");
 
@@ -226,7 +190,7 @@ function generateFTDSInitComponent(
     name: "ftds-init",
     title: "FTDS styles",
     description:
-      "Everything FTDS needs in one stylesheet (styles/ftds.css): colours, light and dark themes, the Tailwind theme and base styles. Install this first.",
+      "Everything FTDS needs in one stylesheet (styles/ftds.css): colours, the light theme, the Tailwind theme and base styles. Install this first.",
     categories: ["styles"],
     type: "components:style",
     // Components use tw-animate-css classes (animate-in, fade-in-0, ...)
@@ -318,26 +282,17 @@ async function main() {
   // Generate individual components
   const colors = generateColorsComponent();
   const themeLight = generateThemeLightComponent();
-  const themeDark = generateThemeDarkComponent();
   const themeConfig = generateThemeConfigComponent();
   const baseStyles = generateBaseStylesComponent();
   const ftdsInit = generateFTDSInitComponent(
     colors,
     themeLight,
-    themeDark,
     themeConfig,
     baseStyles,
   );
 
   // Write all components to registry
-  const components = [
-    colors,
-    themeLight,
-    themeDark,
-    themeConfig,
-    baseStyles,
-    ftdsInit,
-  ];
+  const components = [colors, themeLight, themeConfig, baseStyles, ftdsInit];
 
   for (const component of components) {
     toRegistryFileItem(component);

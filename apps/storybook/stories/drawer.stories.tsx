@@ -145,12 +145,3 @@ export const Compact = createRender(() => (
     <Filters side="right" label="Open compact drawer" />
   </div>
 ));
-
-export const DarkTheme = createRender(
-  () => (
-    <div className="dark bg-bg-white p-4">
-      <Filters label="Open drawer" />
-    </div>
-  ),
-  "dark",
-);

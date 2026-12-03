@@ -26,7 +26,7 @@
     {
       "name": "hooks",
       "title": "Hooks",
-      "description": "React hooks shared by FTDS components: toasts, the theme, media queries, copy to clipboard, countdowns, pagination and state helpers. Imported from @/lib/ftds/hooks.",
+      "description": "React hooks shared by FTDS components: toasts, media queries, copy to clipboard, countdowns, pagination and state helpers. Imported from @/lib/ftds/hooks.",
       "categories": [
         "utilities"
       ],
@@ -68,10 +68,6 @@
         },
         {
           "path": "lib/ftds/hooks/use-pagination.ts",
-          "type": "registry:lib"
-        },
-        {
-          "path": "lib/ftds/hooks/use-theme.tsx",
           "type": "registry:lib"
         },
         {
@@ -887,31 +883,6 @@
       "files": [
         {
           "path": "components/ui/textarea.tsx",
-          "type": "registry:ui"
-        }
-      ]
-    },
-    {
-      "name": "theme-switch",
-      "title": "Theme Switch",
-      "description": "A button or select that switches between light and dark themes through ThemeProvider. Put it in the top bar or a settings page.",
-      "categories": [
-        "actions"
-      ],
-      "type": "registry:ui",
-      "dependencies": [
-        "@base-ui/react@^1.9.0"
-      ],
-      "registryDependencies": [
-        "mof-malaysia/ftds/button",
-        "mof-malaysia/ftds/hooks",
-        "mof-malaysia/ftds/icon-moon",
-        "mof-malaysia/ftds/icon-sun",
-        "mof-malaysia/ftds/select"
-      ],
-      "files": [
-        {
-          "path": "components/ui/theme-switch.tsx",
           "type": "registry:ui"
         }
       ]

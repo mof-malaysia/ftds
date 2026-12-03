@@ -94,16 +94,3 @@ export const Compact = createRender(() => (
     <Three />
   </div>
 ));
-
-export const DarkTheme = createRender(
-  () => (
-    <div className="dark bg-bg-white">
-      <FeatureGrid
-        title="Everything in one account"
-        surface="sheet"
-        features={features}
-      />
-    </div>
-  ),
-  "dark",
-);

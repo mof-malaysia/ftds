@@ -36,7 +36,6 @@ import {
   UserGroupIcon,
 } from "@mof-malaysia/ftds-react/icon";
 import { Button, ButtonIcon } from "@mof-malaysia/ftds-react/button";
-import { ThemeSwitch } from "@mof-malaysia/ftds-react/theme-switch";
 
 /**
  * ### Overview
@@ -98,14 +97,6 @@ import { ThemeSwitch } from "@mof-malaysia/ftds-react/theme-switch";
  *             <SearchIcon></SearchIcon>
  *         </Button>
  *
- *         <Button
- *             variant="default-ghost"
- *             className="p-2"
- *             onClick={handleToggle}
- *         >
- *             {isDarkMode ? <SunIcon /> : <MoonIcon />}
- *         </Button>
- *
  *         <Select
  *             value={value}
  *             onValueChange={setValue}
@@ -157,154 +148,139 @@ const meta = {
 
 export default meta;
 
-export const NavbarCustomFtds = createStory(
-  {
-    children: (
-      <>
-        <NavbarLogo
-          src="https://d2391uizq0pg2.cloudfront.net/common/logo.svg"
-          alt="FiscalTech Design System"
+export const NavbarCustomFtds = createStory({
+  children: (
+    <>
+      <NavbarLogo
+        src="https://d2391uizq0pg2.cloudfront.net/common/logo.svg"
+        alt="FiscalTech Design System"
+      >
+        FTDS
+      </NavbarLogo>
+
+      <NavbarMenu>
+        <NavbarMenuItem href="/menu1">Menu 1</NavbarMenuItem>
+        <NavbarMenuItem href="/menu2">Menu 2</NavbarMenuItem>
+        <NavbarMenuDropdown title="Menu Dropdown">
+          <NavbarMenuItem href="/submenu1">Submenu 1</NavbarMenuItem>
+          <NavbarMenuItem href="/submenu2">Submenu 2</NavbarMenuItem>
+          <NavbarMenuItem href="/submenu3">Submenu 3</NavbarMenuItem>
+          <NavbarMenuItem href="/submenu1">Submenu 4</NavbarMenuItem>
+          <NavbarMenuItem href="/submenu2">Submenu 5</NavbarMenuItem>
+          <NavbarMenuItem href="/submenu3">Submenu 6</NavbarMenuItem>
+          <NavbarMenuItem href="/submenu3">Submenu 7</NavbarMenuItem>
+        </NavbarMenuDropdown>
+        <NavbarMenuItem href="/menu3">Menu 3</NavbarMenuItem>
+      </NavbarMenu>
+
+      <NavbarAction>
+        {/* Button Search  : mobile hide if needed  */}
+        <Button
+          variant="default-ghost"
+          iconOnly
+          aria-label="search-button"
+          size={"small"}
         >
-          FTDS
-        </NavbarLogo>
+          <ButtonIcon>
+            <SearchIcon />
+          </ButtonIcon>
+        </Button>
 
-        <NavbarMenu>
-          <NavbarMenuItem href="/menu1">Menu 1</NavbarMenuItem>
-          <NavbarMenuItem href="/menu2">Menu 2</NavbarMenuItem>
-          <NavbarMenuDropdown title="Menu Dropdown">
-            <NavbarMenuItem href="/submenu1">Submenu 1</NavbarMenuItem>
-            <NavbarMenuItem href="/submenu2">Submenu 2</NavbarMenuItem>
-            <NavbarMenuItem href="/submenu3">Submenu 3</NavbarMenuItem>
-            <NavbarMenuItem href="/submenu1">Submenu 4</NavbarMenuItem>
-            <NavbarMenuItem href="/submenu2">Submenu 5</NavbarMenuItem>
-            <NavbarMenuItem href="/submenu3">Submenu 6</NavbarMenuItem>
-            <NavbarMenuItem href="/submenu3">Submenu 7</NavbarMenuItem>
-          </NavbarMenuDropdown>
-          <NavbarMenuItem href="/menu3">Menu 3</NavbarMenuItem>
-        </NavbarMenu>
+        {/* Select Language Toggle  : mobile hide if needed  */}
+        <div className="hidden sm:block">
+          <Select defaultValue="EN" variant="ghost" size="small">
+            <SelectTrigger
+              aria-label="Language"
+              className="w-fit"
+              icon={<GlobeIcon />}
+            >
+              <SelectValue />
+            </SelectTrigger>
+            <SelectContent align="end" className="font-body rounded-[4px] py-1">
+              <SelectItem value="EN">EN</SelectItem>
+              <SelectItem value="BM">BM</SelectItem>
+            </SelectContent>
+          </Select>
+        </div>
+      </NavbarAction>
+    </>
+  ),
+});
 
-        <NavbarAction>
-          {/* Button Search  : mobile hide if needed  */}
-          <Button
-            variant="default-ghost"
-            iconOnly
-            aria-label="search-button"
-            size={"small"}
-          >
-            <ButtonIcon>
-              <SearchIcon />
-            </ButtonIcon>
-          </Button>
+export const NavbarAgencySite = createStory({
+  children: (
+    <>
+      <NavbarLogo
+        src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Coat_of_arms_of_Malaysia.svg/500px-Coat_of_arms_of_Malaysia.svg.png"
+        alt="Kementerian Kewangan Malaysia"
+      >
+        Ministry of Finance
+      </NavbarLogo>
+      <NavbarMenu>
+        <NavbarMenuItem href="/menu1">Ministry Profile</NavbarMenuItem>
+        <NavbarMenuItem href="/menu2">Budget</NavbarMenuItem>
+        <NavbarMenuItem href="/menu3">Tax</NavbarMenuItem>
+        <NavbarMenuItem href="/menu4">Media</NavbarMenuItem>
+        <NavbarMenuItem href="/menu5">Directory</NavbarMenuItem>
+        <NavbarMenuItem href="/menu6">Contact Us</NavbarMenuItem>
 
-          {/* Button Light Mode Toggle  : mobile hide if needed  */}
-          <ThemeSwitch as="toggle" />
-
-          {/* Select Language Toggle  : mobile hide if needed  */}
-          <div className="hidden sm:block">
-            <Select defaultValue="EN" variant="ghost" size="small">
-              <SelectTrigger
-                aria-label="Language"
-                className="w-fit"
-                icon={<GlobeIcon />}
-              >
-                <SelectValue />
-              </SelectTrigger>
-              <SelectContent
-                align="end"
-                className="font-body rounded-[4px] py-1"
-              >
-                <SelectItem value="EN">EN</SelectItem>
-                <SelectItem value="BM">BM</SelectItem>
-              </SelectContent>
-            </Select>
-          </div>
-        </NavbarAction>
-      </>
-    ),
-  },
-  "light",
-);
-
-export const NavbarAgencySite = createStory(
-  {
-    children: (
-      <>
-        <NavbarLogo
-          src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Coat_of_arms_of_Malaysia.svg/500px-Coat_of_arms_of_Malaysia.svg.png"
-          alt="Kementerian Kewangan Malaysia"
+        <NavbarMenuDropdown title="Departments & Agencies">
+          <NavbarMenuItem href="/submenu1">
+            Inland Revenue Board of Malaysia
+          </NavbarMenuItem>
+          <NavbarMenuItem href="/submenu2">
+            Royal Malaysian Customs Department
+          </NavbarMenuItem>
+          <NavbarMenuItem href="/submenu3">
+            Accountant General's Department
+          </NavbarMenuItem>
+          <NavbarMenuItem href="/submenu4">
+            Public Private Partnership Unit
+          </NavbarMenuItem>
+          <NavbarMenuItem href="/submenu5">
+            Securities Commission Malaysia
+          </NavbarMenuItem>
+          <NavbarMenuItem href="/submenu6">
+            Bank Simpanan Nasional
+          </NavbarMenuItem>
+          <NavbarMenuItem href="/submenu6">
+            Retirement Fund Incorporated (KWAP)
+          </NavbarMenuItem>
+        </NavbarMenuDropdown>
+      </NavbarMenu>
+      <NavbarAction>
+        {/* Button Search  : mobile hide if needed  */}
+        <Button
+          variant="default-ghost"
+          iconOnly
+          aria-label="search-button"
+          size={"small"}
         >
-          Ministry of Finance
-        </NavbarLogo>
-        <NavbarMenu>
-          <NavbarMenuItem href="/menu1">Ministry Profile</NavbarMenuItem>
-          <NavbarMenuItem href="/menu2">Budget</NavbarMenuItem>
-          <NavbarMenuItem href="/menu3">Tax</NavbarMenuItem>
-          <NavbarMenuItem href="/menu4">Media</NavbarMenuItem>
-          <NavbarMenuItem href="/menu5">Directory</NavbarMenuItem>
-          <NavbarMenuItem href="/menu6">Contact Us</NavbarMenuItem>
+          <ButtonIcon>
+            <SearchIcon />
+          </ButtonIcon>
+        </Button>
 
-          <NavbarMenuDropdown title="Departments & Agencies">
-            <NavbarMenuItem href="/submenu1">
-              Inland Revenue Board of Malaysia
-            </NavbarMenuItem>
-            <NavbarMenuItem href="/submenu2">
-              Royal Malaysian Customs Department
-            </NavbarMenuItem>
-            <NavbarMenuItem href="/submenu3">
-              Accountant General's Department
-            </NavbarMenuItem>
-            <NavbarMenuItem href="/submenu4">
-              Public Private Partnership Unit
-            </NavbarMenuItem>
-            <NavbarMenuItem href="/submenu5">
-              Securities Commission Malaysia
-            </NavbarMenuItem>
-            <NavbarMenuItem href="/submenu6">
-              Bank Simpanan Nasional
-            </NavbarMenuItem>
-            <NavbarMenuItem href="/submenu6">
-              Retirement Fund Incorporated (KWAP)
-            </NavbarMenuItem>
-          </NavbarMenuDropdown>
-        </NavbarMenu>
-        <NavbarAction>
-          {/* Button Search  : mobile hide if needed  */}
-          <Button
-            variant="default-ghost"
-            iconOnly
-            aria-label="search-button"
-            size={"small"}
-          >
-            <ButtonIcon>
-              <SearchIcon />
-            </ButtonIcon>
-          </Button>
-
-          {/* Button Light Mode Toggle : mobile hide if needed  */}
-          <ThemeSwitch as="toggle" />
-
-          {/* Select Language Toggle : mobile hide if needed */}
-          <div className="hidden sm:block">
-            <Select defaultValue="EN" variant="ghost" size="medium">
-              <SelectTrigger
-                aria-label="Language"
-                className="w-fit"
-                icon={<GlobeIcon />}
-              >
-                <SelectValue>{(value) => value || "EN"}</SelectValue>
-              </SelectTrigger>
-              <SelectContent className="font-body rounded-[4px] py-1">
-                <SelectItem value="EN">EN</SelectItem>
-                <SelectItem value="BM">BM</SelectItem>
-              </SelectContent>
-            </Select>
-          </div>
-        </NavbarAction>
-      </>
-    ),
-  },
-  "light",
-);
+        {/* Select Language Toggle : mobile hide if needed */}
+        <div className="hidden sm:block">
+          <Select defaultValue="EN" variant="ghost" size="medium">
+            <SelectTrigger
+              aria-label="Language"
+              className="w-fit"
+              icon={<GlobeIcon />}
+            >
+              <SelectValue>{(value) => value || "EN"}</SelectValue>
+            </SelectTrigger>
+            <SelectContent className="font-body rounded-[4px] py-1">
+              <SelectItem value="EN">EN</SelectItem>
+              <SelectItem value="BM">BM</SelectItem>
+            </SelectContent>
+          </Select>
+        </div>
+      </NavbarAction>
+    </>
+  ),
+});
 
 /*========================================================================================================================*/
 /* Expressive submenus: described items, groups, one feature, a footer link, and one shared panel that resizes. */
@@ -319,7 +295,6 @@ const Actions = () => (
         <SearchIcon />
       </ButtonIcon>
     </Button>
-    <ThemeSwitch as="toggle" />
   </NavbarAction>
 );
 
@@ -572,25 +547,6 @@ export const MobileMenu = {
     </Shell>
   )),
   globals: { viewport: { value: "mobile2", isRotated: false } },
-  parameters: {
-    layout: "fullscreen",
-  },
-};
-
-export const AgencySiteDark = {
-  ...createRender(
-    () => (
-      <div className="dark bg-bg-white">
-        <Shell>
-          <ServicesGrouped />
-          <PublicationsWithFeature />
-          <Events />
-          <NavbarMenuItem href="#contact">Contact</NavbarMenuItem>
-        </Shell>
-      </div>
-    ),
-    "dark",
-  ),
   parameters: {
     layout: "fullscreen",
   },

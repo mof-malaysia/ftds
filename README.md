@@ -99,7 +99,7 @@ Read the full [Astro setup guide](https://mof-malaysia.github.io/ftds/start/astr
 | React  | `button`, `sign-in-form`     | Over 100 components and blocks, from form fields to officer workstations |
 | Astro  | `astro-button`, `astro-hero` | Around 50 components and blocks, plus whole page templates to copy       |
 | Icons  | `icon-chevron-down`          | 220 icons, for React and Astro, installed one at a time                  |
-| Styles | `ftds-init`                  | Tailwind v4 tokens, light and dark themes, and both densities            |
+| Styles | `ftds-init`                  | Tailwind v4 tokens, the light theme and both densities                   |
 
 Browse them in the [component catalogue](https://mof-malaysia.github.io/ftds/components), or see [REGISTRY.md](./REGISTRY.md) for how the registry works.
 

@@ -28,22 +28,6 @@ colors:
   ditolak-latar: "#F7E1E0"
   maklumat: "#12355B"
   maklumat-latar: "#E1E8F1"
-  malam-kanvas: "#0E1520"
-  malam-kad: "#161F2C"
-  malam-telaga: "#1E2938"
-  malam-garis: "#2A3546"
-  malam-tepi-kawalan: "#7A8598"
-  malam-dakwat: "#ECE7DA"
-  malam-dakwat-kedua: "#B5BDC9"
-  malam-biru: "#8FB4E6"
-  malam-biru-tekan: "#A9C6EC"
-  malam-pilihan: "#172840"
-  malam-berjaya: "#7ED1A4"
-  malam-berjaya-latar: "#13291F"
-  malam-menunggu: "#EDB95E"
-  malam-menunggu-latar: "#2B2212"
-  malam-ditolak: "#F29B9B"
-  malam-ditolak-latar: "#2E1619"
 typography:
   display:
     fontFamily: "Spectral, Georgia, serif"
@@ -321,18 +305,6 @@ Each status pairs a dark ink with its pale tint, and always shows an icon and a 
 - **Ditolak** (#9A1C24 on #F7E1E0, 6.55:1): an error, a rejection, or a destructive action. This is Merah Saga, deeper than Merah Nota, and carries a cross. As a button fill it takes white text (8.19:1).
 - **Maklumat** (#12355B on #E1E8F1, 10.09:1): information, or "needs your input".
 
-### Dark theme
-
-Dark mode is the intaglio plate at night, for officers in long sessions. It uses its own ramp, not the light theme inverted.
-
-- **Surfaces:** Malam Kanvas (#0E1520) for the canvas, Malam Kad (#161F2C) for raised content, Malam Telaga (#1E2938) for grouped areas and hover, Malam Garis (#2A3546) for dividers, and Malam Pilihan (#172840) for selection.
-- **Text:** Malam Dakwat (#ECE7DA) is paper-toned, not pure white, and reads 13.43:1 on Malam Kad. Malam Dakwat Kedua (#B5BDC9) reads 8.75:1 on Malam Kad and 7.84:1 on selection.
-- **Action:** Malam Biru (#8FB4E6) is used for links and for the primary button fill with Biru Dalam text (7.40:1). Malam Biru Tekan (#A9C6EC) is its hover.
-- **Focus** stays Emas (9.08:1 on Malam Kad). On a dark ground the ring's inner edge is Malam Kanvas rather than Dakwat.
-- **Status:** Malam Berjaya (#7ED1A4 on #13291F, 8.46:1), Malam Menunggu (#EDB95E on #2B2212, 8.73:1) and Malam Ditolak (#F29B9B on #2E1619, 7.98:1). Info uses Malam Biru on Malam Pilihan (8.47:1).
-- **Control stroke:** Malam Tepi Kawalan (#7A8598), at 4.45:1 on Malam Kad.
-- **Guilloché** and the category keys keep their light-theme hues. The header hem stays Emas.
-
 ### Named Rules
 
 **The Flag Is Not a Status Rule.** Merah Nota and Emas appear only as shape: petals, keys, the focus ring and the hem. An error is Ditolak, a warning is Menunggu, and both always come with an icon and a word. If a red or yellow on screen could be read as either the flag or an alert, it is wrong.
@@ -390,8 +362,6 @@ Flat, like print. Depth comes from paper tones (Kertas, Kad, Putih) and fine rul
 - **Float** (`box-shadow: 0 1px 2px rgba(12, 35, 64, 0.08), 0 8px 24px rgba(12, 35, 64, 0.12)`): menus, popovers, select lists, tooltips and toasts.
 - **Lift** (`box-shadow: 0 24px 48px -12px rgba(12, 35, 64, 0.35)`): dialogs and sheets, over a scrim of Biru Dalam at 50%.
 
-In the dark theme, floating layers use Malam Kad with a 1px Malam Garis edge instead of a heavier shadow.
-
 ### Layers
 
 Anything that sits above the page uses a named layer, never a raw number. Each layer is a Tailwind `z-*` utility backed by a `--z-index-*` variable, lowest to highest:
@@ -427,7 +397,7 @@ Component names are the ones in this repo's registry (`Button`, `Input`, `Tag`, 
 
 ### Mark and header lockup
 
-- **The mark** is a bunga raya on a coin face: five Merah Nota petals cut in contour lines, a guilloché ring in Biru Nota (Emas on dark), and an Emas core, on a Kertas face. It draws on the four Jalur Gemilang colours without copying the flag. At 96px and above it is engraved. Below 48px the engraving drops away and the solid mark takes over (`docs/brand/ringgit/mark.svg`, which is also the favicon).
+- **The mark** is a bunga raya on a coin face: five Merah Nota petals cut in contour lines, a guilloché ring in Biru Nota, and an Emas core, on a Kertas face. It draws on the four Jalur Gemilang colours without copying the flag. At 96px and above it is engraved. Below 48px the engraving drops away and the solid mark takes over (`docs/brand/ringgit/mark.svg`, which is also the favicon).
 - **Lockup:** a 36px mark, 12px gap, then `ftds` in Spectral SC 600 at 26px, tracked +0.2em, lowercase. An optional service name follows after a 1px rule in Source Sans 3 at 13px.
 - **Never:** set the mark inside a shield, crest or supporters (FTDS is not the Jata Negara and must never read as one), recolour the petals by category, add a gradient, or redraw the engraving at small sizes.
 
@@ -498,7 +468,7 @@ The officer's all-day screen, where the brand goes quiet.
 
 - **Do** set the page on Kertas (#F4F1E8), with text in Dakwat (#15171C) or Dakwat Kedua (#4D5561).
 - **Do** keep guilloché to its three strengths: full on the front door (a line field plus one rosette), one hem above the total in a transaction, and microtext only in operate screens.
-- **Do** use the Emas focus ring with its Dakwat edge on every focusable element, in both themes.
+- **Do** use the Emas focus ring with its Dakwat edge on every focusable element.
 - **Do** write Bahasa Melayu first. Set English beneath in Dakwat Kedua, one step smaller (Spectral italic under headings).
 - **Do** key each service category to one denomination colour with a small square or chip, and keep the mapping the same across services.
 - **Do** set every amount in tabular lining figures, right-aligned. Repeat the amount on the final payment button.

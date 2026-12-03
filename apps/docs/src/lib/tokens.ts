@@ -2,9 +2,8 @@ import { readFileSync } from "node:fs";
 import { createRequire } from "node:module";
 
 /**
- * Resolves MYDS colour tokens (`--bg-primary-600`) to hex for the light and
- * dark themes, read from the style package at build time so the docs can't
- * drift from the CSS.
+ * Resolves MYDS colour tokens (`--bg-primary-600`) to hex, read from the style
+ * package at build time so the docs can't drift from the CSS.
  */
 const require = createRequire(import.meta.url);
 const read = (name: string) =>
@@ -19,25 +18,15 @@ function declarations(css: string): Map<string, string> {
 }
 
 let cache:
-  | {
-      primitives: Map<string, string>;
-      light: Map<string, string>;
-      dark: Map<string, string>;
-    }
+  | { primitives: Map<string, string>; light: Map<string, string> }
   | undefined;
 
 function load() {
   cache ??= {
     primitives: declarations(read("color.css")),
     light: declarations(read("light.css")),
-    dark: declarations(read("dark.css")),
   };
   return cache;
-}
-
-/** The light theme as CSS declarations, for a light panel on a dark page. */
-export function lightTokens() {
-  return [...load().light].map(([name, value]) => `${name}:${value}`).join(";");
 }
 
 function toHex(rgb: string): string | undefined {
@@ -63,13 +52,7 @@ export interface ResolvedColor {
   alpha: number;
 }
 
-export function resolveColor(token: string): {
-  light?: ResolvedColor;
-  dark?: ResolvedColor;
-} {
-  const { primitives, light, dark } = load();
-  return {
-    light: resolve(light.get(token), primitives),
-    dark: resolve(dark.get(token) ?? light.get(token), primitives),
-  };
+export function resolveColor(token: string): ResolvedColor | undefined {
+  const { primitives, light } = load();
+  return resolve(light.get(token), primitives);
 }

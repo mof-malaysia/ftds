@@ -407,49 +407,6 @@
           "type": "registry:ui"
         }
       ]
-    },
-    {
-      "name": "astro-theme-script",
-      "title": "Theme Script (Astro)",
-      "description": "ThemeScript applies the saved theme, or the system's when none is saved, before the page paints, so a dark-theme visitor never sees a flash of the light one.",
-      "categories": [
-        "astro",
-        "core"
-      ],
-      "type": "registry:ui",
-      "dependencies": [],
-      "registryDependencies": [],
-      "files": [
-        {
-          "path": "components/ui/theme-script.astro",
-          "type": "registry:ui"
-        }
-      ]
-    },
-    {
-      "name": "astro-theme-switch",
-      "title": "Theme Switch (Astro)",
-      "description": "A button or select that switches between light and dark themes through ThemeProvider. Put it in the top bar or a settings page.",
-      "categories": [
-        "astro",
-        "core"
-      ],
-      "type": "registry:ui",
-      "dependencies": [],
-      "registryDependencies": [
-        "mof-malaysia/ftds/astro-button",
-        "mof-malaysia/ftds/astro-i18n",
-        "mof-malaysia/ftds/astro-icon-moon",
-        "mof-malaysia/ftds/astro-icon-sun",
-        "mof-malaysia/ftds/astro-scripts",
-        "mof-malaysia/ftds/utils"
-      ],
-      "files": [
-        {
-          "path": "components/ui/theme-switch.astro",
-          "type": "registry:ui"
-        }
-      ]
     }
   ]
 }

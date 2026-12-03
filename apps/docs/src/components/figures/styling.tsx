@@ -261,7 +261,7 @@ export function Custom() {
   return (
     <Fig
       tone="well"
-      caption="The code below, rendered. It uses tokens only, so it follows dark mode and density."
+      caption="The code below, rendered. It uses tokens only, so it follows the theme and density."
     >
       <Live className="custom-fig">
         <section className="gap-stack-sm bg-bg-white p-surface flex flex-col rounded-lg">

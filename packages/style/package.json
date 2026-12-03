@@ -23,9 +23,6 @@
     "./light.css": {
       "default": "./styles/theme/light.css"
     },
-    "./dark.css": {
-      "default": "./styles/theme/dark.css"
-    },
     "./theme.css": {
       "default": "./styles/tailwind.config.css"
     },

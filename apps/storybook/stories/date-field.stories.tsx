@@ -76,24 +76,6 @@ export const DisabledLight: Story = createStory({ disabled: true });
 
 export const ErrorLight: Story = createStory({ invalid: true });
 
-export const Dark: Story = createStory(
-  {
-    className: "dark",
-    defaultValue: "1957-08-31",
-  },
-  "dark",
-);
-
-export const DisabledDark: Story = createStory(
-  { disabled: true, className: "dark" },
-  "dark",
-);
-
-export const ErrorDark: Story = createStory(
-  { invalid: true, className: "dark" },
-  "dark",
-);
-
 /** In a `Field`: the label, hint and error are linked to the input, and an invalid Field turns its border red. */
 export const InField: Story = {
   render: () => (

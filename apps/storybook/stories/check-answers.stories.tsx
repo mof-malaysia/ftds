@@ -120,16 +120,3 @@ export const WithNotice = createRender(() => (
 export const Pending = createRender(() => (
   <CheckAnswers sections={SECTIONS} declaration={DECLARATION} pending />
 ));
-
-export const DarkTheme = createRender(
-  () => (
-    <div className="dark bg-bg-white p-6">
-      <CheckAnswers
-        sections={SECTIONS}
-        declaration={DECLARATION}
-        declarationError="Confirm the declaration to submit your application"
-      />
-    </div>
-  ),
-  "dark",
-);

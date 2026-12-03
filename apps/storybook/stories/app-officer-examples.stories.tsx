@@ -62,12 +62,3 @@ export const Dashboard = { render: () => <OfficerApp initial="dashboard" /> };
 export const Queue = { render: () => <OfficerApp initial="queue" /> };
 
 export const CaseDetail = { render: () => <OfficerApp initial="case" /> };
-
-export const DarkTheme = {
-  render: () => (
-    <div className="dark bg-bg-white">
-      <OfficerApp initial="case" />
-    </div>
-  ),
-  globals: { backgrounds: { value: "dark" } },
-};

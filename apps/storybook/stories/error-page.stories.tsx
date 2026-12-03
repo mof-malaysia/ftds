@@ -72,17 +72,3 @@ export const Compact = createRender(() => (
     <ErrorPage kind="access-denied" homeHref="#home" supportHref="#contact" />
   </div>
 ));
-
-export const DarkTheme = createRender(
-  () => (
-    <div className="dark bg-bg-white">
-      <ErrorPage
-        kind="server-error"
-        onRetry={() => {}}
-        homeHref="#home"
-        reference="REQ-8F2A-41C9-7D30"
-      />
-    </div>
-  ),
-  "dark",
-);

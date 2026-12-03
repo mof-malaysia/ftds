@@ -1,6 +1,6 @@
 ---
 title: Setup
-description: Add FTDS to a new or existing React project: connect the registry, install the styles, then set up dark mode and density.
+description: Add FTDS to a new or existing React project: connect the registry, install the styles, then set the density.
 order: 1
 ---
 
@@ -39,7 +39,7 @@ Installing straight from GitHub also works and needs no namespace, but always pi
 
 ## 3. Import the styles
 
-`ftds-init` writes `styles/ftds.css` (colour tokens, light and dark themes, the Tailwind theme and base styles) and installs `tw-animate-css`. Import them in the global CSS file, in this order, and load the Inter font:
+`ftds-init` writes `styles/ftds.css` (colour tokens, the light theme, the Tailwind theme and base styles) and installs `tw-animate-css`. Import them in the global CSS file, in this order, and load the Inter font:
 
 ```css
 @import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
@@ -63,34 +63,7 @@ Adjust the relative path to wherever `styles/ftds.css` was written.
 
 FTDS leaves shadcn's own `lib/utils.ts` alone. FTDS components use their own `cn` from `@/lib/ftds/utils`: same signature as shadcn's, but its tailwind-merge knows FTDS tokens. Use that one wherever you merge classes onto FTDS components.
 
-## 5. Dark mode
-
-The dark theme switches on the `dark` class, on `<html>` for the whole page or on any element for a dark island. `ThemeProvider` holds the current theme, and `ThemeSwitch` lets people change it; the choice is saved in `localStorage` under `theme`.
-
-Wrap the app in `ThemeProvider`. On mount it restores the theme saved under `storageKey` (default `"theme"`), or applies `defaultTheme`; `setTheme` (and `ThemeSwitch`) changes the class and saves the choice.
-
-```tsx
-import type { ReactNode } from "react";
-import { ThemeProvider } from "@/lib/ftds/hooks";
-
-export function Providers({ children }: { children: ReactNode }) {
-  return <ThemeProvider defaultTheme="light">{children}</ThemeProvider>;
-}
-```
-
-The provider reads the saved theme after the page has rendered, so a returning dark-mode visitor briefly sees the light theme. To avoid that flash, also apply the saved class in a blocking script in `<head>`:
-
-```html
-<script>
-  document.documentElement.classList.add(
-    localStorage.getItem("theme") ?? "light",
-  );
-</script>
-```
-
-In a server-rendered app, render the provider in a client component (`"use client"` in Next.js).
-
-## 6. Density
+## 5. Density
 
 Citizen-facing services use the default comfortable density (16px text, 44px controls). Officer tools use compact (14px text, 32px controls): set `data-density="compact"` on the container, or use `DeskShell`, which sets it. Everything inside follows, including control heights, text sizes and spacing.
 
@@ -102,6 +75,6 @@ export function OfficerArea({ children }: { children: ReactNode }) {
 }
 ```
 
-## 7. Check the install
+## 6. Check the install
 
 Install `@ftds/button`, render `<Button>Continue</Button>`, and check it is a blue, 44px tall button with rounded corners in the Inter font. If it is unstyled, the CSS imports are missing or out of order; if imports fail, check the `@/` alias in `tsconfig.json` and `components.json`.

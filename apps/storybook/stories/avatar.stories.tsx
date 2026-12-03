@@ -89,11 +89,3 @@ const Group = () => (
   </AvatarGroup>
 );
 export const Stacked = createRender(Group);
-
-const Dark = () => (
-  <div className="dark bg-bg-gray-50 flex flex-col items-start gap-4 p-4">
-    <Sizes />
-    <Group />
-  </div>
-);
-export const DarkTheme = createRender(Dark, "dark");

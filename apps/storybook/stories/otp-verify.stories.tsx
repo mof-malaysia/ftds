@@ -102,14 +102,3 @@ export const Pending = createRender(() => (
 export const Resend = createRender(() => (
   <ResendButton seconds={10} variant="default-outline" />
 ));
-
-export const DarkTheme = createRender(
-  () => (
-    <div className="dark bg-bg-white">
-      <Frame>
-        <Live />
-      </Frame>
-    </div>
-  ),
-  "dark",
-);

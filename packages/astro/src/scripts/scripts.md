@@ -6,7 +6,7 @@ category: Utilities
 
 ## When to use
 
-- The scripted Astro components (Callout, CookieBanner, Tabs, ThemeSwitch, and the Navbar and Carousel blocks) install `astro-scripts` and import from it in their own `<script>`. You rarely import it yourself.
+- The scripted Astro components (Callout, CookieBanner, Tabs, and the Navbar and Carousel blocks) install `astro-scripts` and import from it in their own `<script>`. You rarely import it yourself.
 - Import it when you write a small script of your own that should follow the same rules: markup works without JavaScript, scripts find elements by `data-*` attributes, and set-up runs again after every Astro view transition.
 
 ## Usage

@@ -54,8 +54,8 @@ const fileName = (path: string) =>
     .pop()!
     .replace(/\.stories\.tsx?$/, "");
 
-/** Stories that only re-show the theme or density: the conditions bar does that now. */
-const CONDITION_STORY = /(Dark|DarkTheme|DarkMode|Compact|CompactDensity)$/;
+/** Stories that only re-show the density: the conditions bar does that now. */
+const CONDITION_STORY = /(Compact|CompactDensity)$/;
 
 function humanise(id: string) {
   const words = id

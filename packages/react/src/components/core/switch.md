@@ -8,7 +8,7 @@ category: Forms and inputs
 
 - Use `Switch` for a setting that takes effect the moment it is flipped: notifications, a preference, showing extra columns.
 - Use `Checkbox` for a choice that is sent with a form and only counts after the person presses Submit or Save.
-- Use `Toggle` for a pressed button in a toolbar (Bold, "Show archived"), and `ThemeSwitch` for light and dark mode.
+- Use `Toggle` for a pressed button in a toolbar (Bold, "Show archived").
 
 ## Usage
 

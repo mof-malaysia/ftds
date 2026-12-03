@@ -1,7 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { createStory } from "../utils";
 import { Skiplink } from "@mof-malaysia/ftds-react/skiplink";
-import { cn } from "@mof-malaysia/ftds-react/utils";
 
 /**
  * ### Overview
@@ -29,12 +28,7 @@ const meta = {
       const contentId = context.args.href?.replace("#", "");
 
       return (
-        <div
-          className={cn(
-            "min-h-[60px]",
-            contentId == "main-dark-content" && "text-white",
-          )}
-        >
+        <div className="min-h-[60px]">
           <Story />
           <nav className="bg-bg-washed h-[200px]">
             <div className="items-center justify-between">
@@ -102,23 +96,10 @@ export default meta;
 type Story = StoryObj<typeof meta>;
 
 /**
- * This story represents a skiplink component with light mode
+ * This story represents a skiplink component
  */
 
 export const LightSkipLink: Story = createStory({
   href: "#main-light-content",
   children: <span>Skip to main content</span>,
 });
-
-/**
- * This story represents a skiplink component with dark mode
- */
-
-export const DarkSkipLink: Story = createStory(
-  {
-    children: <span>Skip to main content</span>,
-    href: "#main-dark-content",
-    className: "dark",
-  },
-  "dark",
-);

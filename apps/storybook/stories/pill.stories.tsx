@@ -112,12 +112,3 @@ export const Disabled: Story = createStory({
   disabled: true,
   onDismiss: fn(),
 });
-
-export const DarkFilters: Story = createRender(
-  () => (
-    <div className="dark">
-      <AppliedFilters />
-    </div>
-  ),
-  "dark",
-);

@@ -1,5 +1,5 @@
 /**
- * Stack, density and theme. They live on <html>, are remembered, and apply to
+ * Stack and density. They live on <html>, are remembered, and apply to
  * every example on the page. The plate re-measures whenever one changes.
  */
 import { remeasureAll, watchFrames } from "./measure";
@@ -16,7 +16,6 @@ const save = (key: string, value: string) => {
 const read: Record<string, () => string> = {
   stack: () => root.dataset.stack ?? "react",
   density: () => root.dataset.demoDensity ?? "comfortable",
-  theme: () => (root.classList.contains("dark") ? "dark" : "light"),
 };
 
 const write: Record<string, (value: string) => void> = {
@@ -28,11 +27,6 @@ const write: Record<string, (value: string) => void> = {
     root.dataset.demoDensity = value;
     save("ftds-docs-density", value);
     applyDensity();
-  },
-  theme: (value) => {
-    root.classList.toggle("dark", value === "dark");
-    root.classList.toggle("light", value === "light");
-    save("theme", value);
   },
 };
 

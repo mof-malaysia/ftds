@@ -239,25 +239,3 @@ export const Overflow: Story = {
     ),
   ],
 };
-
-export const DarkWithCounter: Story = createStory(
-  {
-    className: "dark",
-    children: (
-      <>
-        <TabsList width="full">
-          <TabsTrigger value="details">Details</TabsTrigger>
-          <TabsTrigger value="documents">
-            Documents <TabsCounter>3</TabsCounter>
-          </TabsTrigger>
-          <TabsTrigger value="payments" disabled>
-            Payments
-          </TabsTrigger>
-          <TabsTrigger value="history">History</TabsTrigger>
-        </TabsList>
-        {panels}
-      </>
-    ),
-  },
-  "dark",
-);

@@ -2,7 +2,6 @@
 
 @import "@mof-malaysia/ftds-style/color.css";
 @import "@mof-malaysia/ftds-style/light.css";
-@import "@mof-malaysia/ftds-style/dark.css";
 
 @import "tailwindcss";
 @import "tw-animate-css";
@@ -13,8 +12,6 @@
 @source "../../../../packages/style/variants";
 @source "../../../storybook/stories";
 @source "../../../storybook-astro/stories";
-
-@custom-variant dark (&:where(.dark, .dark *));
 
 @theme inline {
   --font-body: "Inter Variable", "Inter", ui-sans-serif, system-ui, sans-serif;
@@ -49,7 +46,7 @@
   }
 }
 
-/* Code is always set on Ink, in both themes */
+/* Code is always set on Ink */
 .astro-code {
   background-color: transparent !important;
 }
@@ -207,7 +204,7 @@
 }
 
 /* The frame. FTDS primitives only: the rail is Primary 950, the plate Primary
-   700. They stay deep in dark mode, so they read as the same object. */
+   700. */
 :root {
   /* Page gutters: content fills the page, then centres on very wide screens */
   --page-gutter: max(clamp(1.25rem, 3vw, 2.5rem), calc((100% - 84rem) / 2));
@@ -221,14 +218,6 @@
   --code-ground: #18181b;
   --ease-out-quint: cubic-bezier(0.16, 1, 0.3, 1);
 }
-.dark {
-  --plate: rgb(var(--_primary-900));
-  --plate-raised: rgb(var(--_primary-950));
-  --rail: #0f1838;
-  --rail-raised: rgb(var(--_primary-950));
-  --code-ground: #25252a;
-}
-
 @view-transition {
   navigation: auto;
 }

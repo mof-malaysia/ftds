@@ -34,28 +34,3 @@ test("cookie banner: Escape hides it without saving a choice", async ({
     await page.evaluate(() => localStorage.getItem("ftds-cookie-consent-en")),
   ).toBeNull();
 });
-
-test("theme switch: toggles the theme and remembers it", async ({ page }) => {
-  await page.emulateMedia({ colorScheme: "light" });
-  await openStory(page, "core-theme-switch--english");
-  const html = page.locator("html");
-  const toggle = page.getByRole("button", { name: /Theme/ });
-  await expect(toggle).toBeVisible();
-  await expect(html).not.toHaveClass(/\bdark\b/);
-  await toggle.focus();
-  await page.keyboard.press("Enter");
-  await expect(html).toHaveClass(/\bdark\b/);
-  expect(await page.evaluate(() => localStorage.getItem("ftds-theme"))).toBe(
-    "dark",
-  );
-  await openStory(page, "core-theme-switch--english");
-  await expect(html).toHaveClass(/\bdark\b/);
-});
-
-test("theme switch: follows the system until a choice is saved", async ({
-  page,
-}) => {
-  await page.emulateMedia({ colorScheme: "dark" });
-  await openStory(page, "core-theme-switch--default");
-  await expect(page.locator("html")).toHaveClass(/\bdark\b/);
-});

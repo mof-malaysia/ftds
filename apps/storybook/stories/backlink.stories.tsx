@@ -34,10 +34,3 @@ const Compact = () => (
   </div>
 );
 export const CompactDensity = createRender(Compact);
-
-const Dark = () => (
-  <div className="dark bg-bg-white p-4">
-    <Backlink href="#">Back to Payment details</Backlink>
-  </div>
-);
-export const DarkTheme = createRender(Dark, "dark");

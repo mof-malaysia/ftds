@@ -1,20 +1,11 @@
-export const createStory = (args: any, theme: "light" | "dark" = "light") => {
+export const createStory = (args: any) => {
   return {
-    globals: {
-      backgrounds: { value: theme },
-    },
     args: args,
   };
 };
 
-export const createRender = (
-  render: any,
-  theme: "light" | "dark" = "light",
-) => {
+export const createRender = (render: any) => {
   return {
-    globals: {
-      backgrounds: { value: theme },
-    },
     render,
   };
 };

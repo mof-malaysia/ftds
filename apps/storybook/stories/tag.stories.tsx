@@ -126,8 +126,3 @@ export const InSentence: Story = createRender(() => (
     We'll email you when an officer makes a decision.
   </p>
 ));
-
-export const DarkVariants: Story = createRender(
-  () => <div className="dark">{variants}</div>,
-  "dark",
-);

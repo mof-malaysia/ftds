@@ -267,23 +267,3 @@ export const Empty: Story = createStory({
     </>
   ),
 });
-
-export const DarkFooter: Story = createStory(
-  {
-    className: "dark",
-    children: (
-      <>
-        {header}
-        <TableBody>{rows}</TableBody>
-        <TableFooter>
-          <TableRow>
-            <TableCell colSpan={3}>Total</TableCell>
-            <TableCell numeric>4,086.67</TableCell>
-            <TableCell />
-          </TableRow>
-        </TableFooter>
-      </>
-    ),
-  },
-  "dark",
-);

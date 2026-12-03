@@ -54,12 +54,3 @@ const Sizes = () => (
   </div>
 );
 export const AllSizes = createRender(Sizes);
-
-const Dark = () => (
-  <div className="dark bg-bg-white flex items-center gap-4 p-4">
-    <Switch aria-label="Off" />
-    <Switch aria-label="On" defaultChecked />
-    <Switch aria-label="Disabled" disabled defaultChecked />
-  </div>
-);
-export const DarkTheme = createRender(Dark, "dark");

@@ -115,13 +115,3 @@ export const Compact = createRender(() => (
     <BulkActions />
   </div>
 ));
-
-export const DarkTheme = createRender(
-  () => (
-    <div className="dark bg-bg-white flex flex-col items-start gap-4 p-4">
-      <Formatting />
-      <Formatting variant="well" />
-    </div>
-  ),
-  "dark",
-);

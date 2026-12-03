@@ -77,12 +77,3 @@ export const Malay = createRender(() => (
     }}
   />
 ));
-
-export const DarkTheme = createRender(
-  () => (
-    <div className="dark bg-bg-white p-6">
-      <Full />
-    </div>
-  ),
-  "dark",
-);

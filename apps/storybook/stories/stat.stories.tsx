@@ -94,10 +94,3 @@ const Compact = () => (
   </div>
 );
 export const CompactDensity = createRender(Compact);
-
-const Dark = () => (
-  <div className="dark">
-    <Dashboard />
-  </div>
-);
-export const DarkTheme = createRender(Dark, "dark");

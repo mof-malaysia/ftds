@@ -58,7 +58,7 @@ If other services would need it too, propose it in [Discussions](https://github.
 
 ## Before you merge
 
-- Check dark mode, if you have it, and phone width.
+- Check phone width.
 - Use the page with the keyboard alone.
 - Look for outlines and boxes. FTDS separates things with space and tone.
 

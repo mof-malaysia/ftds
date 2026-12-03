@@ -202,24 +202,12 @@ type Story = StoryObj<typeof meta>;
  */
 export const SuccessLight: Story = createStory({});
 
-export const SuccessDark: Story = createStory({ theme: "dark" }, "dark");
-
 /**
  * This story represents the dialog component with warning variant.
  */
 export const WarningLight: Story = createStory({ variant: "warning" });
 
-export const WarningDark: Story = createStory(
-  { variant: "warning", theme: "dark" },
-  "dark",
-);
-
 /**
  * This story represents the dialog component with danger variant.
  */
 export const DangerLight: Story = createStory({ variant: "danger" });
-
-export const DangerDark: Story = createStory(
-  { variant: "danger", theme: "dark" },
-  "dark",
-);

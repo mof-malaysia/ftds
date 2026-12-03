@@ -195,10 +195,8 @@ type Story = StoryObj<typeof meta>;
  *
  * @example
  * export const Default: Story = createStory({ ... });
- * export const DarkDefault: Story = createStory({ ... }, "dark");
  */
 
 export const Default: Story = createStory({
   duration: 5000,
 });
-export const DefaultDark: Story = createStory({ className: "dark" }, "dark");

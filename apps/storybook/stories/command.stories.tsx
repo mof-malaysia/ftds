@@ -141,12 +141,3 @@ export const Compact = createRender(() => (
     <Inline />
   </div>
 ));
-
-export const DarkTheme = createRender(
-  () => (
-    <div className="dark bg-bg-white p-4">
-      <Inline />
-    </div>
-  ),
-  "dark",
-);

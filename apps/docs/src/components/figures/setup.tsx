@@ -1,9 +1,4 @@
 /** Figures for the setup guides. */
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { Tag } from "@/components/ui/tag";
-import { lightTokens } from "~/lib/tokens";
-import { Fig, Live } from "./kit";
 
 function Tree({
   command,
@@ -54,7 +49,7 @@ export function ReactHero() {
         ["components/ui/button.tsx", "The component"],
         ["components/ui/icons/", "Icons it uses"],
         ["lib/ftds/utils/", "Helpers"],
-        ["styles/ftds.css", "Tokens and themes"],
+        ["styles/ftds.css", "Tokens and theme"],
       ]}
     />
   );
@@ -68,40 +63,8 @@ export function AstroHero() {
         ["components/blocks/hero.astro", "The block"],
         ["components/ui/button.astro", "What it depends on"],
         ["lib/ftds/i18n/", "Bahasa Melayu and English"],
-        ["styles/ftds.css", "Tokens and themes"],
+        ["styles/ftds.css", "Tokens and theme"],
       ]}
     />
-  );
-}
-
-function Panel({ dark }: { dark?: boolean }) {
-  return (
-    <div className={dark ? "dark" : "fig-light"}>
-      <Live className="theme-panel bg-bg-gray-50">
-        <div className="bg-bg-white theme-card">
-          <p className="text-title text-txt-black-900 font-semibold">
-            Case 2026-0412
-          </p>
-          <Tag variant="success">Approved</Tag>
-          <Input defaultValue="Nur Aisyah binti Ahmad" />
-          <Button>Continue</Button>
-        </div>
-      </Live>
-    </div>
-  );
-}
-
-export function Theme() {
-  return (
-    <Fig caption="The same components in each theme. Colours switch through the tokens.">
-      {/* Keeps the left panel light when the page itself is in the dark theme */}
-      <style
-        dangerouslySetInnerHTML={{ __html: `.fig-light{${lightTokens()}}` }}
-      />
-      <div className="fig-pair fig-pair--flush">
-        <Panel />
-        <Panel dark />
-      </div>
-    </Fig>
   );
 }

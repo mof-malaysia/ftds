@@ -231,11 +231,3 @@ type Story = StoryObj<typeof meta>;
 export const DefaultLight: Story = createStory({
   dismissible: true,
 });
-
-export const DefaultDark: Story = createStory(
-  {
-    dismissible: true,
-    theme: "dark",
-  },
-  "dark",
-);

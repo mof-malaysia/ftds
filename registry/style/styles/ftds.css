@@ -16,21 +16,6 @@
   --_gray-930: 22 22 25;
   --_gray-950: 9 9 11;
 
-  /* Graphite: the dark theme's neutrals (DESIGN.md, Dark theme). Surfaces step
-     ~1.1:1 apart so tone still separates areas; text stops short of pure white. */
-  --_graphite-100: 237 237 240; /* Ink */
-  --_graphite-300: 180 180 189; /* Ink Secondary */
-  --_graphite-400: 154 154 165; /* Ink Tertiary (>= 4.5:1 on every dark surface), control stroke hover */
-  --_graphite-500: 113 113 124; /* Control Edge */
-  --_graphite-700: 58 58 66; /* Strong line */
-  --_graphite-750: 46 46 52; /* Hairline, hover, raised */
-  --_graphite-800: 37 37 42; /* Well */
-  --_graphite-850: 28 28 32; /* Sheet */
-  --_graphite-900: 19 19 22; /* Paper */
-  --_graphite-950: 11 11 13;
-  /* The dark selection wash: calmer than primary-950 on Graphite surfaces */
-  --_graphite-primary-wash: 29 43 77;
-
   --_primary-50: 239 246 255;
   --_primary-100: 219 234 254;
   --_primary-200: 194 213 255;
@@ -242,178 +227,14 @@
 }
 
 
-/* FTDS Dark Theme */
-.dark {
-  /* bg - White */
-  --bg-white: var(--_graphite-850);
-  --bg-white-hover: var(--_graphite-750);
-  --bg-white-disabled: var(--_graphite-750) / 0.4;
-
-  /* bg - Washed */
-  --bg-washed: var(--_graphite-800);
-  --bg-washed-active: var(--_graphite-750);
-  --bg-contrast: var(--_graphite-900);
-
-  /* bg - Dialog */
-  /* Floating layers are Sheet with a Hairline edge (DESIGN.md, Elevation), so Well
-     controls inside them (secondary buttons, rails, hover) still show */
-  --bg-dialog: var(--_graphite-850);
-  --bg-dialog-active: var(--_graphite-800);
-  /* A surface lifted off a Well (pressed segment, hover on the sidebar) */
-  --bg-raised: var(--_graphite-750);
-  /* Unfilled part of progress, meter, slider and step connectors; visible on Sheet and Well */
-  --bg-track: var(--_graphite-750);
-
-  /* bg - Black */
-  --bg-black-50: var(--_graphite-950);
-  --bg-black-100: var(--_graphite-900);
-  --bg-black-200: var(--_graphite-750);
-  --bg-black-300: var(--_graphite-700);
-  --bg-black-400: var(--_gray-600);
-  --bg-black-500: var(--_gray-500);
-  --bg-black-600: var(--_gray-400);
-  --bg-black-700: var(--_gray-300);
-  --bg-black-800: var(--_gray-200);
-  --bg-black-900: var(--_graphite-100);
-  --bg-black-950: var(--_graphite-100);
-  --bg-black-disabled: var(--_graphite-100) / 0.4;
-
-  /* Background - Gray */
-  --bg-gray-50: var(--_graphite-900);
-
-  /* bg - Primary */
-  --bg-primary-50: var(--_graphite-primary-wash);
-  --bg-primary-100: var(--_primary-900);
-  --bg-primary-200: var(--_primary-800);
-  --bg-primary-300: var(--_primary-700);
-  --bg-primary-400: var(--_primary-600);
-  --bg-primary-500: var(--_primary-500);
-  --bg-primary-600: var(--_primary-400);
-  --bg-primary-700: var(--_primary-300);
-  --bg-primary-800: var(--_primary-200);
-  --bg-primary-900: var(--_primary-100);
-  --bg-primary-950: var(--_primary-50);
-  --bg-primary-disabled: var(--_primary-950);
-
-  /* bg - Danger */
-  --bg-danger-50: var(--_danger-950);
-  --bg-danger-100: var(--_danger-900);
-  --bg-danger-200: var(--_danger-800);
-  --bg-danger-300: var(--_danger-700);
-  --bg-danger-400: var(--_danger-600);
-  --bg-danger-500: var(--_danger-500);
-  --bg-danger-600: var(--_danger-400);
-  --bg-danger-700: var(--_danger-300);
-  --bg-danger-800: var(--_danger-200);
-  --bg-danger-900: var(--_danger-100);
-  --bg-danger-950: var(--_danger-50);
-  --bg-danger-disabled: var(--_danger-950);
-
-  /* bg - Success */
-  --bg-success-50: var(--_success-950);
-  --bg-success-100: var(--_success-900);
-  --bg-success-200: var(--_success-800);
-  --bg-success-300: var(--_success-700);
-  --bg-success-400: var(--_success-600);
-  --bg-success-500: var(--_success-500);
-  --bg-success-600: var(--_success-400);
-  --bg-success-700: var(--_success-300);
-  --bg-success-800: var(--_success-200);
-  --bg-success-900: var(--_success-100);
-  --bg-success-950: var(--_success-50);
-  --bg-success-disabled: var(--_success-950);
-
-  /* bg - Warning */
-  --bg-warning-50: var(--_warning-950);
-  --bg-warning-100: var(--_warning-900);
-  --bg-warning-200: var(--_warning-800);
-  --bg-warning-300: var(--_warning-700);
-  --bg-warning-400: var(--_warning-600);
-  --bg-warning-500: var(--_warning-500);
-  --bg-warning-600: var(--_warning-400);
-  --bg-warning-700: var(--_warning-300);
-  --bg-warning-800: var(--_warning-200);
-  --bg-warning-900: var(--_warning-100);
-  --bg-warning-950: var(--_warning-50);
-  --bg-warning-disabled: var(--_warning-950);
-
-  /* Text - White */
-  /* Text on FTDS Blue and other fills: the Paper tone */
-  --txt-white: var(--_graphite-900);
-  --txt-white-disabled: var(--_graphite-900) / 0.4;
-
-  /* Text - Black */
-  /* Off-white Ink: pure white on near-black glares over long sessions */
-  --txt-black-900: var(--_graphite-100);
-  --txt-black-700: var(--_graphite-300);
-  --txt-black-500: var(--_graphite-400);
-  --txt-black-disabled: var(--_graphite-400) / 0.4;
-
-  /* Text - Primary */
-  --txt-primary: var(--_primary-400);
-  --txt-primary-disabled: var(--_primary-400) / 0.4;
-
-  /* Text - Danger */
-  --txt-danger: var(--_danger-400);
-  --txt-danger-disabled: var(--_danger-400) / 0.4;
-
-  /* Text - Success */
-  --txt-success: var(--_success-500);
-  --txt-success-disabled: var(--_success-500) / 0.4;
-
-  /* Text - Warning */
-  --txt-warning: var(--_warning-500);
-  --txt-warning-disabled: var(--_warning-500) / 0.4;
-
-  /* Outline - Divider */
-  --otl-divider: var(--_graphite-800);
-  --otl-gray-200: var(--_graphite-750);
-  --otl-gray-300: var(--_graphite-700);
-  /* --otl-gray-600-20: var(--_gray-600) / 0.2; */
-
-  /* Outline - Control: the stroke that identifies inputs, checkboxes, radios (WCAG 1.4.11, >= 3:1) */
-  --otl-control: var(--_graphite-500);
-  --otl-control-hover: var(--_graphite-400);
-
-  /* Outline - Primary */
-  --otl-primary-disabled: var(--_primary-800) / 0.4;
-  --otl-primary-200: var(--_primary-800);
-  --otl-primary-300: var(--_primary-700);
-  /* --otl-primary-600-20: var(--_primary-600) / 0.2; */
-
-  /* Outline - Danger */
-  --otl-danger-disabled: var(--_danger-800) / 0.4;
-  --otl-danger-200: var(--_danger-800);
-  --otl-danger-300: var(--_danger-700);
-  /* --otl-danger-600-20: var(--_danger-600) / 0.2; */
-
-  /* Outline - Success */
-  --otl-success-disabled: var(--_success-800) / 0.4;
-  --otl-success-200: var(--_success-800);
-  --otl-success-300: var(--_success-700);
-  /* --otl-success-700-20: var(--_success-700) / 0.2; */
-
-  /* Outline - Warning */
-  --otl-warning-disabled: var(--_warning-800) / 0.4;
-  --otl-warning-200: var(--_warning-800);
-  --otl-warning-300: var(--_danger-700);
-  /* --otl-warning-700-20: var(--_warning-700) / 0.2; */
-
-  /* Ring - Primary: solid so focus stays visible (>= 3:1, WCAG 2.4.11) */
-  --fr-primary: var(--_primary-400);
-
-  /* Ring - Danger */
-  --fr-danger: var(--_danger-400);
-}
-
-
 /* FTDS Theme Configuration */
 /**
  * Tailwind CSS 4.0 Configuration
  * This file contains all theme customizations converted from tailwind.config.js
  *
  * `inline` makes utilities use the token's value (e.g. rgb(var(--bg-white)))
- * instead of var(--color-bg-white), so `.dark` on any element switches colors.
+ * instead of var(--color-bg-white), so a token redefined on any element
+ * applies inside it.
  */
 
 @theme inline {
@@ -653,7 +474,7 @@
   --color-fr-danger: rgb(var(--fr-danger));
 
   /* Scrim behind dialogs, sheets and drawers: Ink, used at 40% (DESIGN.md,
-     Elevation). The grey palette doesn't flip, so it stays dark in both themes. */
+     Elevation). */
   --color-scrim: rgb(var(--_gray-900));
 
   /* === Density-aware spacing (values set per density below) === */
@@ -885,7 +706,7 @@
      focus would fade in from the text colour instead of appearing in Focus Blue */
   outline-color: rgb(var(--fr-primary));
   &:focus-visible {
-    /* rgb(var(--fr-primary)), not --color-fr-primary: resolves per element, so .dark islands switch */
+    /* rgb(var(--fr-primary)), not --color-fr-primary: resolves per element */
     outline: 2px solid rgb(var(--fr-primary));
     outline-offset: 2px;
   }

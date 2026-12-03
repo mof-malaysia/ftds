@@ -1,5 +1,4 @@
 import { Preview } from "@storybook/react-vite";
-import { createElement } from "react";
 import "./global.css";
 
 const preview: Preview = {
@@ -28,36 +27,11 @@ const preview: Preview = {
         context.globals.density ?? "comfortable";
       return Story();
     },
-    // Dark stories set the `backgrounds` global to "dark" (see utils/createStory).
-    (Story, context) => {
-      const isDark = context.globals.backgrounds?.value === "dark";
-
-      // A Docs page renders every story into one document, so a class on <html>
-      // would turn the light stories dark too. Scope dark to this story instead.
-      if (context.viewMode === "docs") {
-        document.documentElement.classList.remove("dark");
-        return isDark
-          ? createElement(
-              "div",
-              {
-                className: "dark bg-bg-white text-txt-black-900 rounded-md p-4",
-              },
-              Story(),
-            )
-          : Story();
-      }
-
-      // On a story page, put `.dark` on <html> so portaled content (dialogs,
-      // menus, tooltips) switches theme too, not just the story root.
-      document.documentElement.classList.toggle("dark", isDark);
-      return Story();
-    },
   ],
   parameters: {
     backgrounds: {
       options: {
         light: { name: "light", value: "#FFFFFF" },
-        dark: { name: "dark", value: "#131316" },
       },
     },
     options: {

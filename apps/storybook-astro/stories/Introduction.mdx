@@ -155,7 +155,7 @@ export const IntroPage = () => (
           components={17}
           stories={75}
           id="core-masthead--default"
-          examples="Masthead, Button, Tabs, Breadcrumb, CookieBanner, ThemeSwitch"
+          examples="Masthead, Button, Tabs, Breadcrumb, CookieBanner"
         >
           Government chrome and the primitives marketing pages need.
         </TierCard>
@@ -237,7 +237,6 @@ export const IntroPage = () => (
       </p>
       <Source
         language="json"
-        dark
         code={`{
   "registries": {
     "@ftds": "https://mof-malaysia.github.io/ftds/r/v0/{name}.json"
@@ -250,7 +249,6 @@ export const IntroPage = () => (
       </p>
       <Source
         language="bash"
-        dark
         code={`# The FTDS styles (creates styles/ftds.css)
 npx shadcn@latest add @ftds/ftds-init
 
@@ -263,15 +261,12 @@ npx shadcn@latest add @ftds/astro-masthead @ftds/astro-navbar @ftds/astro-hero`}
       </p>
       <Source
         language="tsx"
-        dark
         code={`---
 import Masthead from "@/components/ui/masthead.astro";
 import Hero from "@/components/blocks/hero.astro";
-import ThemeScript from "@/components/ui/theme-script.astro";
 ---
 
 <html lang="ms">
-  <head><ThemeScript /></head>
   <body>
     <Masthead />
     <Hero

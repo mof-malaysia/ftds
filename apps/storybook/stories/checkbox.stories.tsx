@@ -13,7 +13,6 @@ import { createRender, createStory } from "../utils";
  * - Support for checked, unchecked, and indeterminate states
  * - Disabled state for read-only scenarios
  * - Two sizes: small and medium
- * - Light and Dark Theme supported
  *
  * ### Uses Base UI's checkbox API.
  * https://base-ui.com/react/components/checkbox
@@ -84,50 +83,25 @@ type Story = StoryObj<typeof Checkbox>;
 
 export const Default: Story = createStory({ "aria-label": "checkbox" });
 
-export const DefaultDark: Story = createStory(
-  { className: "dark", "aria-label": "checkbox" },
-  "dark",
-);
-
 export const Medium: Story = createStory({
   size: "medium",
   "aria-label": "checkbox",
 });
-
-export const MediumDark: Story = createStory(
-  { size: "medium", className: "dark", "aria-label": "checkbox" },
-  "dark",
-);
 
 export const Checked: Story = createStory({
   checked: true,
   "aria-label": "checkbox",
 });
 
-export const CheckedDark: Story = createStory(
-  { checked: true, className: "dark", "aria-label": "checkbox" },
-  "dark",
-);
-
 export const Indeterminate: Story = createStory({
   checked: "indeterminate",
   "aria-label": "checkbox",
 });
 
-export const IndeterminateDark: Story = createStory(
-  { checked: "indeterminate", className: "dark", "aria-label": "checkbox" },
-  "dark",
-);
-
 export const Disabled: Story = createStory({
   disabled: true,
   "aria-label": "checkbox",
 });
-
-export const DisabledDark: Story = createStory(
-  { disabled: true, className: "dark", "aria-label": "checkbox" },
-  "dark",
-);
 
 export const DisabledChecked: Story = createStory({
   disabled: true,
@@ -135,31 +109,11 @@ export const DisabledChecked: Story = createStory({
   "aria-label": "checkbox",
 });
 
-export const DisabledCheckedDark: Story = createStory(
-  {
-    disabled: true,
-    checked: true,
-    className: "dark",
-    "aria-label": "checkbox",
-  },
-  "dark",
-);
-
 export const DisabledIndeterminate: Story = createStory({
   disabled: true,
   checked: "indeterminate",
   "aria-label": "checkbox",
 });
-
-export const DisabledIndeterminateDark: Story = createStory(
-  {
-    disabled: true,
-    checked: "indeterminate",
-    className: "dark",
-    "aria-label": "checkbox",
-  },
-  "dark",
-);
 
 const states = (
   <div className="grid grid-cols-[auto_repeat(4,2rem)] items-center gap-x-4 gap-y-3">
@@ -191,8 +145,3 @@ const states = (
 
 /** Every state side by side. Tab to a box to see the solid focus ring. */
 export const States: Story = createRender(() => states);
-
-export const StatesDark: Story = createRender(
-  () => <div className="dark">{states}</div>,
-  "dark",
-);

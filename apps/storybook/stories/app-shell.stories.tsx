@@ -221,12 +221,3 @@ const ControlledShell = () => {
   );
 };
 export const Controlled = createRender(ControlledShell);
-
-export const DarkTheme = createRender(
-  () => (
-    <div className="dark bg-bg-white">
-      <Frame data-density="compact" />
-    </div>
-  ),
-  "dark",
-);

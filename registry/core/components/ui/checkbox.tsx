@@ -9,9 +9,8 @@ import { forwardRef, ForwardRefExoticComponent, useState } from "react";
 
 /**
  * Checkbox (DESIGN.md, Inputs): a 1.5px Control Edge stroke on Sheet; checked and
- * indeterminate fill FTDS Blue with an On FTDS Blue mark (theme tokens, so dark mode
- * gets Dark FTDS Blue with a dark mark). The focus ring is the shared solid 2px ring,
- * and disabled is a Well box with a Hairline rather than a faded one.
+ * indeterminate fill FTDS Blue with an On FTDS Blue mark. The focus ring is the shared
+ * solid 2px ring, and disabled is a Well box with a Hairline rather than a faded one.
  */
 const checkbox_cva = cva(
   [

@@ -130,17 +130,3 @@ export const ResetErrors = createRender(() => (
     />
   </Frame>
 ));
-
-export const DarkTheme = createRender(
-  () => (
-    <div className="dark bg-bg-white">
-      <Frame>
-        <ForgotPasswordForm sentTo="aminah@example.com" />
-      </Frame>
-      <Frame>
-        <LiveReset />
-      </Frame>
-    </div>
-  ),
-  "dark",
-);

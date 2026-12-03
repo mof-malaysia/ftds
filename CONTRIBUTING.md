@@ -36,7 +36,7 @@ Every component, React or Astro:
 
 - Sits in the lowest tier that every consumer of it belongs to (see [REGISTRY.md](./REGISTRY.md#tiers)), with correct `dependencies` and `registryDependencies`.
 - React: wraps the Base UI primitive where one exists, with no custom focus, keyboard or ARIA logic that Base UI already provides. Astro: uses native elements first (`<details>`, `<dialog>`, the Popover API), with a small script only where the platform has no answer.
-- Follows [DESIGN.md](./DESIGN.md): tokens only, separated by surface rather than outlines, works in comfortable and compact density and in dark mode.
+- Follows [DESIGN.md](./DESIGN.md): tokens only, separated by surface rather than outlines, works in comfortable and compact density.
 - Has a Storybook story with every variant and state, and no violations in the a11y panel. Astro components with interaction also get a Playwright spec in `apps/storybook-astro/tests`.
 - Has a component doc (React, see below), and BM strings fit without cutting off key information.
 

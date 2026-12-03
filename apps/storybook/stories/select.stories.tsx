@@ -327,26 +327,3 @@ export const WithHeaderAndFooter = createRender(() => {
     </Frame>
   );
 });
-
-export const DarkTheme = createRender(
-  () => (
-    <div className="dark bg-bg-white p-6">
-      <Frame>
-        <Field name="state">
-          <FieldLabel>State</FieldLabel>
-          <Select placeholder="Choose a state" items={STATES} />
-        </Field>
-        <Field name="statuses">
-          <FieldLabel>Statuses</FieldLabel>
-          <Select
-            multiple
-            clearable
-            defaultValue={["submitted", "review"]}
-            items={STATUSES}
-          />
-        </Field>
-      </Frame>
-    </div>
-  ),
-  "dark",
-);

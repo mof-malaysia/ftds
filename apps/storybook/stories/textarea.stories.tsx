@@ -1,5 +1,4 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
-import { createStory } from "../utils";
 import { TextArea } from "@mof-malaysia/ftds-react/textarea";
 
 /**
@@ -59,15 +58,6 @@ export const Default: Story = {
   },
 };
 
-export const Dark: Story = createStory(
-  {
-    placeholder: "Enter your message here...",
-    size: "medium",
-    className: "dark",
-  },
-  "dark",
-);
-
 export const DisabledLight: Story = {
   args: {
     placeholder: "Enter your message here...",
@@ -75,13 +65,3 @@ export const DisabledLight: Story = {
     disabled: true,
   },
 };
-
-export const DisabledDark: Story = createStory(
-  {
-    placeholder: "Enter your message here...",
-    size: "medium",
-    disabled: true,
-    className: "dark",
-  },
-  "dark",
-);

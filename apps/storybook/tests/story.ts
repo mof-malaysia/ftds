@@ -14,13 +14,12 @@ export function listStories(): { id: string; title: string; name: string }[] {
 
 /**
  * Open a story on its own, failing if Storybook shows its error box, and wait
- * for its transitions to end (the dark background fades in, dialogs animate
- * open), so axe doesn't read the colours mid-way.
+ * for its transitions to end (dialogs animate open), so axe doesn't read the
+ * colours mid-way.
  */
 export async function openStory(page: Page, id: string, query = "") {
   await page.goto(`/iframe.html?id=${id}&viewMode=story${query}`);
-  // Storybook's render phase ends after the story's effects ran, including
-  // the backgrounds addon setting a dark story's background
+  // Storybook's render phase ends after the story's effects ran
   await page.waitForFunction(
     () =>
       document.body.classList.contains("sb-show-errordisplay") ||

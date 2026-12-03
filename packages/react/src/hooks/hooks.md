@@ -1,13 +1,12 @@
 ---
 title: Hooks
-description: React hooks shared by FTDS components: toasts, the theme, media queries, copy to clipboard, countdowns, pagination and state helpers. Imported from @/lib/ftds/hooks.
+description: React hooks shared by FTDS components: toasts, media queries, copy to clipboard, countdowns, pagination and state helpers. Imported from @/lib/ftds/hooks.
 category: Utilities
 ---
 
 ## When to use
 
 - `useToast` shows a toast from any component; it needs `AutoToast` mounted once.
-- `ThemeProvider` and `useTheme` hold the light or dark theme; `ThemeSwitch` uses them.
 - `useMediaQuery` tells whether a CSS media query matches, for layouts that change in code rather than in CSS.
 - `useCopy` copies text to the clipboard and reports `copied` for a moment, for "Copy reference" buttons.
 - `useCountdown` gives the whole seconds left until a time, for session timeouts and OTP resend timers.
@@ -45,32 +44,6 @@ export function UploadReceipt({ onUpload }: { onUpload: () => Promise<void> }) {
 ```
 
 `useToast` also returns `toasts`, `subscribe` and `unsubscribe`, which keep a local list of toasts sent while subscribed. You rarely need them.
-
-### ThemeProvider and useTheme
-
-`ThemeProvider` holds the theme and keeps the class on `<html>` in step with it. On mount it restores the theme saved in `localStorage` under `storageKey` (default `"theme"`), or applies `defaultTheme`; `setTheme` swaps the class (removing every theme in `themes`, default `["light", "dark"]`) and saves the choice. `useTheme()` returns `{ theme, setTheme, defaultTheme }`. To avoid a flash of the light theme for returning dark-mode visitors, also set the class in a blocking `<head>` script, as in the [setup guide](https://mof-malaysia.github.io/ftds/guides/setup.md) (section 5).
-
-```tsx
-import { Switch } from "@/components/ui/switch";
-import { Field, FieldItem, FieldLabel } from "@/components/ui/field";
-import { useTheme } from "@/lib/ftds/hooks";
-
-export function DarkModeSetting() {
-  const { theme, setTheme } = useTheme();
-
-  return (
-    <Field name="darkMode">
-      <FieldItem>
-        <Switch
-          checked={theme === "dark"}
-          onCheckedChange={(checked) => setTheme(checked ? "dark" : "light")}
-        />
-        <FieldLabel>Dark mode</FieldLabel>
-      </FieldItem>
-    </Field>
-  );
-}
-```
 
 ### useMediaQuery
 
@@ -130,6 +103,4 @@ export function ApplicationReference({ reference }: { reference: string }) {
 
 ## Notes
 
-- `ThemeContext` is exported too; use `useTheme` rather than reading it directly.
-- Outside a `ThemeProvider`, `useTheme` returns the light defaults and `setTheme` does nothing.
 - In Next.js, call these hooks from client components (`"use client"`).

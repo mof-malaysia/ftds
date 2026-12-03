@@ -1,6 +1,6 @@
 # ftds-style (internal)
 
-Source for the FTDS colour tokens, light/dark themes, Tailwind v4 config and base styles, and for the cva variants the React and Astro components share.
+Source for the FTDS colour tokens, light theme, Tailwind v4 config and base styles, and for the cva variants the React and Astro components share.
 
 **This package is not published to npm.** It is `private` and exists only inside this monorepo:
 

@@ -106,14 +106,3 @@ export const Pending = createRender(() => (
     <DecisionPanel defaultDecision="approve" pending onDecide={() => {}} />
   </Frame>
 ));
-
-export const DarkTheme = createRender(
-  () => (
-    <div className="dark bg-bg-white p-4">
-      <Frame>
-        <Demo />
-      </Frame>
-    </div>
-  ),
-  "dark",
-);

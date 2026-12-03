@@ -59,10 +59,3 @@ const Horizontal = () => (
   </ScrollArea>
 );
 export const HorizontalScroll = createRender(Horizontal);
-
-const Dark = () => (
-  <div className="dark bg-bg-gray-50 p-4">
-    <Vertical />
-  </div>
-);
-export const DarkTheme = createRender(Dark, "dark");

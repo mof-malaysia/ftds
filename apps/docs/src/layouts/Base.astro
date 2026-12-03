@@ -22,9 +22,8 @@ const fullTitle = title === "FTDS" ? "FTDS, the FiscalTech Design System" : `${t
     {description && <meta name="description" content={description} />}
     <link rel="icon" href={href("/favicon.svg")} type="image/svg+xml" />
     <link rel="icon" href={href("/favicon.ico")} sizes="32x32" />
-    <meta name="color-scheme" content="light dark" />
-    <!-- Before first paint, so the page never flashes the wrong theme or stack.
-         Same storage key and class as the FTDS ThemeProvider. -->
+    <meta name="color-scheme" content="light" />
+    <!-- Before first paint, so the page never flashes the wrong stack. -->
     <script is:inline>
       (() => {
         const get = (key) => {
@@ -35,11 +34,6 @@ const fullTitle = title === "FTDS" ? "FTDS, the FiscalTech Design System" : `${t
           }
         };
         const root = document.documentElement;
-        let theme = get("theme");
-        if (theme !== "light" && theme !== "dark") {
-          theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-        }
-        root.classList.add(theme);
         root.dataset.stack = get("ftds-docs-stack") === "astro" ? "astro" : "react";
         root.dataset.demoDensity = get("ftds-docs-density") === "compact" ? "compact" : "comfortable";
       })();

@@ -97,14 +97,6 @@ const meta = {
             What does the fox says?
           </TooltipContent>,
         ],
-        basicDark: [
-          <TooltipTrigger aria-label="Tooltip">
-            <QuestionCircleIcon className="text-bg-white" />
-          </TooltipTrigger>,
-          <TooltipContent className="dark" side="right">
-            What does the fox says?
-          </TooltipContent>,
-        ],
       },
     },
   },
@@ -224,10 +216,3 @@ export const EdgeTooltips: Story = {
   },
   render: () => <EdgeTooltipDemo />,
 };
-
-export const BasicDark: Story = createStory(
-  {
-    children: "basicDark",
-  },
-  "dark",
-);

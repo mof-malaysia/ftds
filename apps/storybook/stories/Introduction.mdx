@@ -220,10 +220,6 @@ export const IntroPage = () => (
           Use the Density menu in the toolbar to flip every story between
           Comfortable (citizens) and Compact (officers).
         </Tip>
-        <Tip title="Check dark mode">
-          Stories prefixed with Dark render in the dark theme. Dark mode is a
-          first-class theme, not an afterthought.
-        </Tip>
         <Tip title="Tweak props live">
           The Controls panel edits a story's props in place. Each Docs page
           shows usage notes and copyable source.
@@ -250,7 +246,6 @@ export const IntroPage = () => (
       </p>
       <Source
         language="json"
-        dark
         code={`{
   "registries": {
     "@ftds": "https://mof-malaysia.github.io/ftds/r/v0/{name}.json"
@@ -259,7 +254,6 @@ export const IntroPage = () => (
       />
       <Source
         language="bash"
-        dark
         code={`# 1. Initialise shadcn (Tailwind v4, @/ alias, Base UI)
 npx shadcn@latest init
 
@@ -275,7 +269,6 @@ npx shadcn@latest add @ftds/button --overwrite`}
       </p>
       <Source
         language="css"
-        dark
         code={`@import "tailwindcss";
 @import "tw-animate-css";
 @import "../styles/ftds.css";`}

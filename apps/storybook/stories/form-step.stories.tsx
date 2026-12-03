@@ -145,22 +145,3 @@ export const Malay = createRender(() => (
     <Fields />
   </FormStep>
 ));
-
-export const DarkTheme = createRender(
-  () => (
-    <div className="dark bg-bg-white p-6">
-      <FormStep
-        caption="Apply for an individual tax relief"
-        title="Your income"
-        steps={STEPS}
-        currentStep={1}
-        backHref="#"
-        errors={[{ id: "income", message: "Enter your annual income" }]}
-        onSaveForLater={() => {}}
-      >
-        <Fields invalid />
-      </FormStep>
-    </div>
-  ),
-  "dark",
-);

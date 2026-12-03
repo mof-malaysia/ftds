@@ -142,13 +142,3 @@ export const LongText: Story = createStory({ children: "long-text" });
 
 /** Deep trails keep the first and last two levels and collapse the middle. */
 export const Collapsed: Story = createStory({ children: "collapsed" });
-
-export const DarkDeep: Story = createStory(
-  { children: "deep", className: "dark" },
-  "dark",
-);
-
-export const DarkLongText: Story = createStory(
-  { children: "long-text", className: "dark" },
-  "dark",
-);

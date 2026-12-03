@@ -530,12 +530,3 @@ export const WithSplitPane = createRender(() => (
 export const NarrowScreen = createRender(() => (
   <Demo mobileBreakpoint={100000} />
 ));
-
-export const DarkTheme = createRender(
-  () => (
-    <div className="dark bg-bg-white">
-      <Demo initialSection="cases" />
-    </div>
-  ),
-  "dark",
-);

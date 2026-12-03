@@ -14,7 +14,6 @@ export const tag_cva = cva(
   {
     variants: {
       variant: {
-        // Washed-active: the same grey as Well in light, one step up in dark so it shows
         default: "bg-bg-washed-active text-txt-black-700",
         primary: "bg-bg-primary-50 text-txt-primary",
         success: "bg-bg-success-50 text-txt-success",

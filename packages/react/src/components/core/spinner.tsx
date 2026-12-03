@@ -21,7 +21,7 @@ const spinnerVariants = cva(
       },
       color: {
         gray: "to-txt-black-500",
-        // On filled buttons: the button's own text colour, so dark mode follows
+        // On filled buttons: the button's own text colour
         white: "to-txt-white",
       },
     },

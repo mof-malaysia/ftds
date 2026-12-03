@@ -38,7 +38,10 @@ const RENDER_INPUT = z.object({
     .max(120)
     .describe('What the screen is, e.g. "Grant applications: officer review"'),
   code: SCREEN_CODE.describe("The whole TSX file"),
-  theme: z.enum(THEMES).default("light"),
+  theme: z
+    .enum(THEMES)
+    .default("light")
+    .describe("Ignored: FTDS is light only"),
   viewport: z
     .enum(VIEWPORTS)
     .default("desktop")
@@ -182,7 +185,7 @@ export function createServer(origin: string): McpServer {
       return {
         ...text(
           [
-            `Rendered "${title}" (${theme}, ${viewport}). The user sees it in the chat and can switch theme and width, and copy a share link, from the preview's toolbar.`,
+            `Rendered "${title}" (${viewport}). The user sees it in the chat and can switch width, and copy a share link, from the preview's toolbar.`,
             warnings.length
               ? `Design-rule warnings to fix:\n\n${formatProblems(warnings)}`
               : "No design-rule warnings.",

@@ -29,8 +29,7 @@ export const button_cva = cva(
           "disabled:bg-bg-white-disabled disabled:text-txt-black-disabled disabled:border-transparent",
         ],
         "danger-fill": [
-          // Theme tokens: Danger Fill with white text in light, a lighter red with
-          // Dark Sheet text in dark
+          // Danger Fill with white text
           "bg-bg-danger-600 border border-transparent text-txt-white",
           "hover:bg-bg-danger-700",
           "disabled:bg-bg-danger-disabled disabled:text-txt-white-disabled",
@@ -46,8 +45,7 @@ export const button_cva = cva(
           "disabled:bg-bg-white-disabled disabled:text-txt-danger-disabled disabled:border-transparent",
         ],
         "primary-fill": [
-          // Theme tokens (DESIGN.md, Dark theme): FTDS Blue with white text in light,
-          // Dark FTDS Blue with Dark Sheet text in dark
+          // FTDS Blue with white text
           "bg-bg-primary-600 border border-transparent text-txt-white",
           "hover:bg-bg-primary-700",
           "disabled:bg-bg-primary-disabled disabled:text-txt-white-disabled",
