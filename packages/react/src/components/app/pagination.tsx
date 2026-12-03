@@ -124,7 +124,10 @@ const PaginationContent: ForwardRefExoticComponent<ComponentProps<"ul">> =
   forwardRef(({ className, ...props }, ref) => (
     <ul
       ref={ref}
-      className={cn("flex flex-row items-center gap-4", className)}
+      className={cn(
+        "flex flex-row flex-wrap items-center justify-center gap-4",
+        className,
+      )}
       {...props}
     />
   ));

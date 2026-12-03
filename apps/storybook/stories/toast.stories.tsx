@@ -9,7 +9,7 @@ const DemoToast = (props: any) => {
   const { toast } = useToast();
 
   return (
-    <div className="flex h-screen w-full items-center justify-center gap-1">
+    <div className="flex h-screen w-full flex-wrap content-center items-center justify-center gap-1">
       <Button
         variant={"default-outline"}
         onClick={() => {
