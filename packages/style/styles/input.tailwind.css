@@ -41,8 +41,9 @@
     color: rgb(var(--txt-black-900));
   }
 
-  /* The focus ring for anything without its own (utilities: focus-ring) */
-  :focus-visible {
+  /* The focus ring for anything without its own (utilities: focus-ring). An
+     element that drops its outline (list options, popups) gets neither part */
+  :focus-visible:not(:where([class*="outline-none"], [class*="outline-hidden"])) {
     outline: 3px solid rgb(var(--fr-primary));
     outline-offset: 2px;
     box-shadow: 0 0 0 2px rgb(var(--txt-black-900));
