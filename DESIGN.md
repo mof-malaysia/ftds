@@ -243,7 +243,7 @@ components:
     textColor: "{colors.dakwat}"
 ---
 
-<!-- Adopted December 2026 from the Ringgit direction. The source board is docs/brand/ringgit/stylescape.html. The components and tokens in packages/ are being migrated to it: until a component is migrated, it still renders the previous look (Inter, FTDS Blue), and docs/guides/styling.md describes that previous look. Build new work to this file. CLAUDE.md's styling rules already follow it. -->
+<!-- Adopted December 2026 from the Ringgit direction. The source board is docs/brand/ringgit/stylescape.html. The components and tokens in packages/ are being migrated to it: until a component is migrated, it still renders the previous look (Inter, FTDS Blue), and docs/guides/styling.md describes that previous look. Build new work to this file. CLAUDE.md's styling rules already follow it. The migration plan is docs/brand/ringgit/MIGRATION.md. -->
 
 # Design System: FTDS
 
