@@ -23,20 +23,22 @@ Success looks like: a citizen finishes a payment or application and feels sure i
 
 ## Brand Personality
 
-**Calm, capable, humane.**
+**Proud, clear, welcoming.** Under it, the service still behaves **calm, capable and humane**.
 
-- **Calm:** quiet surfaces, nothing competing for attention, colour used only when it means something. The colours inherited from MYDS stay bright and confident; calm comes from restraint, not from muting them. The interface lowers the stakes of a stressful task.
-- **Capable:** precise and well-made. Alignment, spacing and states are exact, so the system feels like a competent institution handling your money.
-- **Humane:** plain language in BM and English, readable sizes, reassurance at the moments that matter (submitting, paying, deleting). Never cold or bureaucratic.
+- **Proud:** FTDS is made as exactly as the ringgit note, the one object from the Ministry of Finance's world that every Malaysian holds. A recognisable mark, header and line-work tell people this is the real, official service.
+- **Clear:** quiet surfaces, colour used only when it means something, and figures you can trust. The brand is loudest at the front door and quietest at the officer's desk. The interface lowers the stakes of a stressful task.
+- **Welcoming:** plain language in Bahasa Melayu first, with English beside it; readable sizes; reassurance at the moments that matter (submitting, paying, deleting). Never cold or bureaucratic.
+- **Capable** underneath it all: alignment, spacing and states are exact, so the system feels like a competent institution handling your money.
 
-The reference for craft is Linear: restraint, soft surfaces instead of outlines, a confident type hierarchy. That refinement is applied at sizes and contrast that work for older citizens.
+The visual direction is **Ringgit** (see `DESIGN.md` and `docs/brand/`). A second direction, **Jubin**, is kept in `docs/brand/jubin/` for a possible national design system; it is not in use.
 
 ## Anti-references
 
-- **Generic Tailwind starter.** Every element outlined with a 1px grey border, boxes inside boxes, the same weight on everything. FTDS keeps the MYDS palette; the generic look came from the outlines and flat hierarchy, not the colours.
+- **Generic Tailwind starter.** Every element boxed in a 1px grey border, boxes inside boxes, the same weight on everything, Tailwind blue and Inter.
 - **Old government portals.** Dense banners, crests and logos everywhere, gradients, tiny text, 2010-era layouts.
 - **Flashy fintech.** Neon accents, dark gradient heroes, glassmorphism, crypto-app energy.
-- **Stiff corporate banking.** Navy and gold, heavy serif headings, formal and distant.
+- **Heavy, ornate, distant banking.** Gold fills and gold text, bold serif headings, marble, crests, embossing, formal distance. FTDS uses navy, a gold ring and a light serif, so it has to stay on the precise, welcoming side of that line.
+- **Tourism-brochure Malaysia.** Skylines, batik clip-art, posed smiles at a counter.
 
 ## Design Principles
 

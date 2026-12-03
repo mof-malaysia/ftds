@@ -1,0 +1,1208 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FTDS Ringgit</title>
+<meta name="description" content="Stylescape arah jenama FTDS: Ringgit. Guilloché, tera air bunga raya dan satu warna bagi setiap kategori perkhidmatan.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%23F4F1E8' stroke='%2312355B' stroke-width='7'/%3E%3Cpath fill='%23B3263A' stroke='%23F4F1E8' stroke-width='2.5' stroke-linejoin='round' d='M50 50L47.9 47.4L41.5 37.6L39.2 32.0L37.9 27.0L38.2 23.7L39.5 22.2L40.6 19.9L41.8 16.7L43.6 14.8L45.8 15.3L47.9 15.6L50.0 14.0L52.3 12.6L54.4 13.7L56.3 15.7L58.3 16.2L60.5 16.2L62.0 18.3L62.4 22.4L62.5 26.1L62.4 29.4L60.4 34.9L52.4 47.0ZM50 50L51.9 47.2L59.1 38.1L63.7 34.1L68.2 31.4L71.3 30.7L73.2 31.4L75.7 31.8L79.2 31.9L81.5 33.0L81.7 35.3L82.1 37.4L84.2 38.9L86.2 40.6L85.9 43.0L84.6 45.4L84.7 47.5L85.4 49.6L83.8 51.6L80.1 53.3L76.6 54.5L73.4 55.4L67.6 55.2L53.6 51.3ZM50 50L53.2 50.9L64.2 55.0L69.3 58.2L73.3 61.5L75.0 64.3L74.9 66.3L75.3 68.8L76.2 72.2L75.9 74.7L73.8 75.6L71.9 76.6L71.2 79.1L70.1 81.6L67.8 82.0L65.1 81.4L63.1 82.2L61.4 83.5L58.9 82.7L56.2 79.7L53.9 76.7L52.1 73.9L50.5 68.3L49.9 53.8ZM50 50L50.1 53.3L49.6 65.0L48.2 70.9L46.2 75.7L44.1 78.2L42.2 78.7L39.9 79.8L37.0 81.8L34.5 82.2L33.0 80.6L31.4 79.1L28.8 79.1L26.2 78.9L25.1 76.8L24.8 74.1L23.4 72.4L21.6 71.2L21.7 68.6L23.7 65.1L25.8 62.0L27.9 59.3L32.7 56.1L46.3 51.1ZM50 50L46.9 51.1L35.6 54.3L29.6 54.8L24.4 54.4L21.4 53.1L20.3 51.4L18.5 49.6L15.8 47.5L14.6 45.2L15.7 43.3L16.6 41.3L15.8 38.9L15.2 36.3L16.8 34.6L19.3 33.4L20.4 31.7L21.1 29.6L23.6 28.8L27.6 29.7L31.1 30.7L34.3 31.9L38.9 35.5L47.8 46.8Z'/%3E%3Ccircle cx='50' cy='50' r='7' fill='%23E9B949' stroke='%23F4F1E8' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Spectral+SC:wght@500;600;700&family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Kertas & dakwat */
+  --paper:#F4F1E8; --paper-2:#EBE6D8; --card:#FBF9F3;
+  --ink:#15171C; --ink-2:#4D5561; --rule:#CFC8B5; --edge:#6B7180;
+  /* Warna nota */
+  --biru:#12355B; --deep:#0C2340; --merah:#B3263A; --emas:#E9B949;
+  --hijau:#2E7D5B; --ungu:#5A3D7A; --nila:#146B7A;
+  --link:#1B4F8A;
+  /* Status */
+  --ok:#1E5C42; --ok-bg:#E2EFE6; --warn:#7A4C00; --warn-bg:#F7EACB;
+  --bad:#9A1C24; --bad-bg:#F7E1E0; --info:#12355B; --info-bg:#E1E8F1;
+  --sel:#E6ECF3;
+  --serif:"Spectral", Georgia, serif;
+  --sc:"Spectral SC", "Spectral", Georgia, serif;
+  --sans:"Source Sans 3", system-ui, sans-serif;
+  color-scheme: light;
+}
+*{box-sizing:border-box}
+html{scrollbar-color:var(--biru) var(--paper-2);-webkit-text-size-adjust:100%}
+::-webkit-scrollbar{width:12px;height:12px}
+::-webkit-scrollbar-track{background:var(--paper-2)}
+::-webkit-scrollbar-thumb{background:var(--biru);border:3px solid var(--paper-2);border-radius:8px}
+::selection{background:#F5DE9E;color:var(--ink)}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.5 var(--sans);caret-color:var(--merah);overflow-x:hidden}
+a{color:var(--link);text-underline-offset:.22em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+img{display:block;max-width:100%}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:500;margin:0;text-wrap:balance;letter-spacing:-.01em}
+p{margin:0}
+.ico{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.tnum{font-variant-numeric:tabular-nums lining-nums}
+:focus-visible{outline:3px solid var(--emas);outline-offset:2px;box-shadow:0 0 0 2px var(--ink);border-radius:2px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- Guilloché plumbing ---------- */
+.g{display:block;fill:none;stroke:currentColor;stroke-width:.6px}
+.g use, .g path{vector-effect:non-scaling-stroke}
+.micro{display:block;overflow:hidden;white-space:nowrap;font:600 4.6px/1 var(--sans);letter-spacing:.28em;text-transform:uppercase;color:currentColor;user-select:none}
+.micro-rule{border-block:.5px solid currentColor;padding:1.5px 0;opacity:.9}
+
+/* ---------- Board ---------- */
+.board{max-width:1360px;margin:0 auto;padding:40px 40px 0}
+.sec{padding:120px 0 0}
+.sec-head{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:32px 64px;align-items:end;margin-bottom:48px}
+.sec-head h2{font-size:clamp(2.25rem,4.4vw,3.75rem);line-height:1.02;font-weight:500;letter-spacing:-.02em}
+.sec-head h2 .en{display:block;font-style:italic;font-weight:400;color:var(--ink-2);font-size:.5em;letter-spacing:0;margin-top:.35em}
+.sec-head p{max-width:62ch;color:var(--ink-2);font-size:17px}
+.sec-head p + p{margin-top:.6em}
+.bm-en .en{display:block;color:var(--ink-2);font-style:italic}
+.rule-micro{color:var(--biru);margin:0 0 0}
+
+/* ---------- 1. Title plate ---------- */
+.plate{position:relative;background:var(--deep);color:var(--paper);border-radius:10px;overflow:hidden;aspect-ratio:2.15/1;isolation:isolate}
+.plate .field{position:absolute;inset:0;width:100%;height:100%;color:#6F86AB;opacity:.55;z-index:-2}
+.plate .rose{position:absolute;width:900px;height:900px;right:-170px;top:50%;translate:0 -50%;color:var(--emas);opacity:.5;z-index:-1}
+.plate-frame{position:absolute;inset:14px;border:.5px solid rgba(233,185,73,.55);border-radius:6px;pointer-events:none}
+.plate-frame .micro{position:absolute;left:18px;right:18px;color:rgba(233,185,73,.8)}
+.plate-frame .micro.t{top:6px}.plate-frame .micro.b{bottom:6px}
+.plate-inner{position:absolute;inset:0;display:grid;grid-template-columns:240px minmax(0,1fr) 400px;gap:48px;align-items:center;padding:56px 72px}
+.window{position:relative;width:240px;height:330px;border-radius:50%;background:#EFEADC;-webkit-mask-image:radial-gradient(closest-side,#000 88%,transparent 100%);mask-image:radial-gradient(closest-side,#000 88%,transparent 100%);display:grid;place-items:center}
+.window svg{width:78%;height:78%;color:#D8D0BC}
+.plate-text h1{font-family:var(--serif);font-weight:500;font-size:clamp(4rem,8.4vw,7.25rem);line-height:.9;letter-spacing:-.035em}
+.plate-text .thesis{font-family:var(--serif);font-size:clamp(1.2rem,1.7vw,1.5rem);line-height:1.35;margin-top:28px;max-width:30ch}
+.plate-text .thesis .en{display:block;font-style:italic;color:#B9C4D6;font-size:.82em;margin-top:8px}
+.persona{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:34px;font:600 13px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--emas)}
+.persona span{display:inline-flex;align-items:center;gap:18px}
+.persona span + span::before{content:"";width:5px;height:5px;border:1px solid currentColor;transform:rotate(45deg)}
+.persona-en{font:400 15px/1.3 var(--sans);color:#B9C4D6;margin-top:8px;letter-spacing:.02em}
+.medal-lockup{display:grid;justify-items:center;gap:14px}
+.medal-lockup svg.medal{width:360px;height:360px}
+.wordmark{font-family:var(--sc);font-weight:600;letter-spacing:.2em;text-transform:lowercase;line-height:1}
+.medal-lockup .wordmark{font-size:44px;padding-left:.2em;color:var(--paper)}
+.plate-denoms{position:absolute;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(6,1fr);height:12px}
+.plate-denoms i{display:block}
+
+/* ---------- 2. Mark ---------- */
+.mark-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px}
+.tile{background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:32px;position:relative}
+.tile.dark{background:var(--deep);border-color:var(--deep);color:var(--paper)}
+.tile .cap{font:400 14px/1.45 var(--sans);color:var(--ink-2);margin-top:20px;max-width:54ch}
+.tile.dark .cap{color:#B9C4D6}
+.mark-hero{display:grid;place-items:center;min-height:560px}
+.mark-hero svg.medal{width:440px;height:440px;max-width:100%}
+.mark-hero .wordmark{font-size:64px;margin-top:18px;padding-left:.2em;color:var(--biru)}
+.mark-side{display:grid;gap:24px;grid-template-rows:auto auto 1fr}
+.lockup{display:inline-flex;align-items:center;gap:12px;color:inherit;text-decoration:none}
+.lockup svg{width:36px;height:36px}
+.lockup .wordmark{font-size:26px;padding-top:2px}
+.lockup .sub{font:400 13px/1.2 var(--sans);letter-spacing:.02em;opacity:.85;border-left:1px solid currentColor;padding-left:12px;margin-left:2px}
+.sizes{display:flex;align-items:end;gap:28px;flex-wrap:wrap}
+.sizes figure{margin:0;display:grid;justify-items:center;gap:10px;font:400 13px/1 var(--sans);color:var(--ink-2)}
+.tile.dark .sizes figure{color:#B9C4D6}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:8px;overflow:hidden;border:1px solid var(--rule)}
+.pair > div{padding:28px;display:grid;place-items:center;min-height:150px}
+.misuse{display:grid;grid-template-columns:120px 1fr;gap:20px;align-items:center}
+.misuse .x{position:relative}
+.misuse .x svg{width:120px;height:136px}
+
+/* mark symbol colours (via custom props into <use>) */
+.m-light{--face:#F4F1E8;--ring:#12355B;--petal:#B3263A;--core:#E9B949;--gap:#F4F1E8}
+.m-dark{--face:#F4F1E8;--ring:#E9B949;--petal:#B3263A;--core:#E9B949;--gap:#F4F1E8}
+.m-mono{--face:transparent;--ring:currentColor;--petal:currentColor;--core:currentColor;--gap:var(--deep)}
+
+/* ---------- 3. Colour ---------- */
+.notes{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+.note{position:relative;border-radius:8px;overflow:hidden;padding:22px 22px 20px;min-height:230px;display:flex;flex-direction:column;justify-content:space-between;isolation:isolate}
+.note .rs{position:absolute;width:240px;height:240px;right:-124px;top:-124px;opacity:.34;z-index:-1}
+.note h3,.note .hex,.note .role{max-width:calc(100% - 96px)}
+.note.n-wide h3,.note.n-wide .hex,.note.n-wide .role{max-width:calc(100% - 110px)}
+.note .lf{position:absolute;inset:auto 0 0 0;height:56%;width:100%;opacity:.22;z-index:-1}
+.note h3{font-family:var(--sc);font-weight:600;font-size:26px;letter-spacing:.04em;line-height:1.05}
+.note .hex{font:600 15px/1 var(--sans);letter-spacing:.06em;margin-top:6px}
+.note .role{font:400 15px/1.35 var(--sans);margin-top:10px;max-width:30ch}
+.note dl{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;margin:16px 0 0;font:400 13px/1.35 var(--sans)}
+.note dt{font-weight:600}.note dd{margin:0}
+.n-wide{grid-column:span 4}.n-mid{grid-column:span 4}.n-sm{grid-column:span 3}
+.statuses{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:16px}
+.st-sw{border-radius:8px;padding:18px;border:1px solid}
+.st-sw .tag{margin-bottom:12px}
+.st-sw p{font:400 13px/1.4 var(--sans)}
+.st-sw b{font-weight:600}
+.collide{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.collide .tile{padding:24px}
+.collide h3{font-size:22px;line-height:1.2}
+.collide .row{display:flex;gap:14px;align-items:center;margin-top:16px;flex-wrap:wrap}
+.chip{display:inline-grid;place-items:center;width:56px;height:56px;border-radius:6px}
+.neq{font:500 28px/1 var(--serif);color:var(--ink-2)}
+.collide p.cap{margin-top:14px}
+.neutrals{display:flex;gap:16px;margin-top:16px;flex-wrap:wrap}
+.neutral{flex:1 1 200px;border:1px solid var(--rule);border-radius:8px;padding:16px 18px;display:flex;gap:14px;align-items:center}
+.neutral i{width:40px;height:40px;border-radius:50%;border:1px solid var(--rule);flex:none}
+.neutral b{display:block;font:600 14px/1.2 var(--sans)}
+.neutral span{font:400 13px/1.35 var(--sans);color:var(--ink-2)}
+
+/* ---------- 4. Type ---------- */
+.type-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px}
+.specimen{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.spec-face{padding:32px;min-height:330px;display:flex;flex-direction:column;justify-content:space-between}
+.spec-face .big{font-size:210px;line-height:.85;letter-spacing:-.03em}
+.spec-face .name{font:600 15px/1.2 var(--sans)}
+.spec-face .name span{display:block;font-weight:400;color:var(--ink-2);font-size:14px;margin-top:4px}
+.tile.dark .spec-face .name span, .spec-face.dark .name span{color:#B9C4D6}
+.scale{list-style:none;margin:0;padding:0}
+.scale li{display:grid;grid-template-columns:96px 1fr;gap:16px;align-items:baseline;padding:14px 0;border-top:1px solid var(--rule)}
+.scale li:first-child{border-top:0}
+.scale .k{font:600 13px/1.3 var(--sans);color:var(--ink-2)}
+.scale .k span{display:block;font-weight:400}
+.pairing{padding:36px}
+.pairing .bm{font:500 40px/1.12 var(--serif);letter-spacing:-.015em;max-width:20ch}
+.pairing .en{font:italic 400 24px/1.3 var(--serif);color:var(--ink-2);margin-top:10px;max-width:30ch}
+.pairing .body{margin-top:24px;font-size:17px;max-width:58ch}
+.pairing .body + .body{color:var(--ink-2);margin-top:8px;font-size:16px}
+.money{padding:28px 32px}
+.money h3{font-size:22px}
+.money table{width:100%;border-collapse:collapse;margin-top:12px;font-variant-numeric:tabular-nums lining-nums}
+.money td{padding:9px 0;border-bottom:1px solid var(--rule);font-size:16px}
+.money td:last-child{text-align:right;font-weight:600}
+.money tr.total td{border-bottom:0;border-top:2px solid var(--ink);font:600 20px/1.3 var(--sans);padding-top:12px}
+.money .hem{height:10px;margin-top:2px;color:var(--biru)}
+.money .display-amt{font:500 64px/1 var(--serif);letter-spacing:-.02em;font-variant-numeric:tabular-nums lining-nums;margin-top:20px}
+.money .display-amt small{font-size:.42em;letter-spacing:.04em;margin-right:.25em;vertical-align:.55em}
+
+/* ---------- 5. Signature ---------- */
+.hdr{position:relative;background:var(--deep);color:var(--paper)}
+.hdr-row{display:flex;align-items:center;gap:32px;height:72px;padding:0 32px}
+.hdr .lockup svg{width:36px;height:36px}
+.hdr nav{display:flex;gap:4px;margin-left:auto}
+.hdr nav a{color:var(--paper);text-decoration:none;font:600 16px/1 var(--sans);padding:12px 14px;border-radius:4px}
+.hdr nav a:hover{text-decoration:underline;text-decoration-color:var(--emas);text-underline-offset:.4em}
+.hdr nav a[aria-current]{box-shadow:inset 0 -3px 0 var(--emas);border-radius:0}
+.hdr .lang{display:flex;align-items:center;gap:6px;font:600 15px/1 var(--sans);color:#B9C4D6}
+.hdr .lang b{color:var(--paper)}
+.hdr .btn-hdr{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 18px;border:1px solid rgba(244,241,232,.6);border-radius:4px;color:var(--paper);font:600 16px/1 var(--sans);text-decoration:none}
+.hem-bar{height:12px;display:block;width:100%}
+.hdr .hem-bar{color:var(--emas)}
+.hdr .micro-under{color:#7F93B3;padding:3px 32px 4px;background:var(--deep)}
+.hdr.quiet .hdr-row{height:56px}
+.hdr.quiet .lockup svg{width:28px;height:28px}
+.hdr.quiet .lockup .wordmark{font-size:20px}
+.sig-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;margin-top:24px}
+.sig-grid .tile{grid-column:span 6}
+.focus-demo{display:flex;flex-wrap:wrap;gap:20px 28px;align-items:center;margin-top:8px}
+.motif-rules{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--rule);border-radius:8px;overflow:hidden;margin-top:8px}
+.motif-rules > div{padding:20px;border-left:1px solid var(--rule);background:var(--card)}
+.motif-rules > div:first-child{border-left:0}
+.motif-rules .demo{height:96px;border-radius:4px;overflow:hidden;position:relative;margin-bottom:14px;background:var(--paper)}
+.motif-rules h4{font:600 15px/1.3 var(--sans)}
+.motif-rules p{font-size:14px;color:var(--ink-2);margin-top:4px}
+.never{display:flex;gap:12px;align-items:flex-start;margin-top:18px;font-size:15px}
+.never svg{color:var(--bad);margin-top:2px}
+
+/* ---------- Components (shared by layouts + focus shots) ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:44px;padding:0 22px;border-radius:4px;border:2px solid var(--biru);background:var(--biru);color:var(--paper);font:600 17px/1 var(--sans);text-decoration:none;cursor:pointer;white-space:nowrap}
+.btn:hover{background:var(--deep);border-color:var(--deep)}
+.btn.sec{background:transparent;color:var(--biru)}
+.btn.sec:hover{background:var(--info-bg)}
+.btn.block{width:100%}
+.btn.is-focus,.is-focus{outline:3px solid var(--emas);outline-offset:2px;box-shadow:0 0 0 2px var(--ink)}
+.btn[disabled]{background:var(--paper-2);border-color:var(--paper-2);color:var(--ink-2);cursor:not-allowed}
+.field-l{display:grid;gap:6px}
+.field-l label{font:600 16px/1.3 var(--sans)}
+.field-l .hint{font-size:14px;color:var(--ink-2)}
+.input{height:44px;border:2px solid var(--edge);border-radius:4px;background:#fff;padding:0 12px;font:400 17px/1 var(--sans);color:var(--ink);width:100%}
+.input::placeholder{color:#5E6573}
+.input:focus-visible,.input.is-focus{outline:3px solid var(--emas);outline-offset:0;border-color:var(--ink);box-shadow:none}
+.tag{display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 10px 0 8px;border-radius:3px;font:600 13px/1 var(--sans);border:1px solid;white-space:nowrap}
+.tag .ico{width:15px;height:15px;stroke-width:2}
+.tag.ok{color:var(--ok);background:var(--ok-bg);border-color:#9CC3AA}
+.tag.warn{color:var(--warn);background:var(--warn-bg);border-color:#DDB86A}
+.tag.bad{color:var(--bad);background:var(--bad-bg);border-color:#DDA0A3}
+.tag.info{color:var(--info);background:var(--info-bg);border-color:#A5B8D0}
+.key{display:inline-block;width:10px;height:10px;border-radius:2px;flex:none}
+
+/* ---------- 6. Imagery ---------- */
+.img-grid{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:88px;gap:16px}
+.ph{position:relative;margin:0;border-radius:6px;overflow:hidden;background:var(--paper-2);isolation:isolate}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph figcaption{position:absolute;left:0;right:0;bottom:0;padding:10px 14px;background:rgba(12,35,64,.86);color:var(--paper);font:400 13px/1.35 var(--sans)}
+.ph figcaption b{font-weight:600}
+.ph.engraved{padding:8px;background:var(--card);border:1px solid var(--rule)}
+.ph.engraved .inner{position:relative;width:100%;height:100%;overflow:hidden;border-radius:3px}
+.ph.engraved .frame-g{position:absolute;inset:0;width:100%;height:100%;color:var(--biru);opacity:.5;pointer-events:none;z-index:-1}
+.duo .inner::after{content:"";position:absolute;inset:0;background:var(--hue);mix-blend-mode:screen}
+.duo .inner::before{content:"";position:absolute;inset:0;z-index:2;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='4'%3E%3Cpath d='M0 3.5h4' stroke='%23F4F1E8' stroke-width='.7' opacity='.55'/%3E%3C/svg%3E");mix-blend-mode:normal;pointer-events:none}
+.duo img{filter:grayscale(1) contrast(1.15) brightness(1.04)}
+.notes-ad{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:28px}
+.notes-ad div{border-top:2px solid var(--ink);padding-top:14px}
+.notes-ad p{font-size:16px}
+.notes-ad p .en{display:block;color:var(--ink-2);font-size:15px;margin-top:4px}
+
+/* ---------- 7. Layout frames ---------- */
+.frame{border:1px solid #BDB5A0;border-radius:10px;background:#E4DECD;overflow:hidden}
+.frame-bar{display:flex;align-items:center;gap:12px;height:40px;padding:0 16px;font:400 13px/1 var(--sans);color:var(--ink-2)}
+.frame-bar .url{flex:1;max-width:460px;height:26px;border-radius:13px;background:var(--card);display:flex;align-items:center;gap:8px;padding:0 12px}
+.frame-bar .url .ico{width:14px;height:14px}
+.screen-wrap{overflow-x:auto;background:var(--card)}
+.screen{width:1440px;zoom:var(--z,.86)}
+.layout-cap{display:flex;justify-content:space-between;gap:24px;margin-top:14px;font-size:15px;color:var(--ink-2);flex-wrap:wrap}
+.layout-cap b{color:var(--ink);font-weight:600}
+.sample{display:inline-flex;align-items:center;gap:6px;font:600 13px/1 var(--sans);color:var(--ink-2);border:1px dashed var(--edge);border-radius:3px;padding:5px 8px;background:var(--card)}
+
+/* Homepage */
+.hp{background:var(--paper)}
+.hp-hero{position:relative;margin:28px 32px 0;border-radius:8px;overflow:hidden;aspect-ratio:2.4/1;background:var(--paper);border:1px solid var(--rule);isolation:isolate}
+.hp-hero .field{position:absolute;inset:0;width:100%;height:100%;color:var(--biru);opacity:.38;z-index:-2;-webkit-mask-image:linear-gradient(90deg,transparent 0 30%,#000 62%);mask-image:linear-gradient(90deg,transparent 0 30%,#000 62%)}
+.hp-hero .rose{position:absolute;width:760px;height:760px;right:-120px;top:50%;translate:0 -50%;color:var(--biru);opacity:.45;z-index:-1}
+.hp-hero .window{position:absolute;right:145px;top:50%;translate:0 -50%;width:230px;height:300px;background:#F7F4EC;z-index:0}
+.hp-hero .window svg{color:#DED6C2}
+.hp-hero .corner{position:absolute;right:28px;top:22px;font:600 22px/1 var(--sc);letter-spacing:.16em;color:var(--biru)}
+.hp-hero .micro-wrap{position:absolute;left:24px;right:24px;bottom:14px;color:var(--biru)}
+.hp-hero-txt{position:relative;padding:64px 0 0 64px;max-width:720px}
+.hp-hero-txt h1{font:500 64px/1.02 var(--serif);letter-spacing:-.025em;color:var(--ink)}
+.hp-hero-txt .en{font:italic 400 24px/1.3 var(--serif);color:var(--ink-2);margin-top:12px}
+.search{margin-top:36px;max-width:640px}
+.search label{display:block;font:600 17px/1.3 var(--sans);margin-bottom:8px}
+.search label span{font-weight:400;color:var(--ink-2)}
+.search-row{display:flex;gap:0}
+.search-row .input{height:56px;font-size:19px;border-radius:4px 0 0 4px;border-color:var(--ink);padding-left:16px}
+.search-row .btn{height:56px;border-radius:0 4px 4px 0;padding:0 26px;font-size:18px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;align-items:center;font-size:16px;color:var(--ink-2)}
+.chips a{display:inline-flex;align-items:center;height:36px;padding:0 14px;border:1px solid var(--edge);border-radius:18px;color:var(--ink);text-decoration:none;background:var(--card);font-size:16px}
+.hp-body{display:grid;grid-template-columns:340px 1fr 380px;gap:48px;padding:56px 64px 64px}
+.hp-body h2{font:500 30px/1.15 var(--serif);margin-bottom:6px}
+.hp-body h2 + .en{font:italic 400 17px/1.3 var(--serif);color:var(--ink-2);margin-bottom:18px}
+.cats{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.cats li a{display:flex;align-items:center;gap:14px;padding:13px 0;border-bottom:1px solid var(--rule);color:var(--ink);text-decoration:none;font-size:17px}
+.cats li a:hover .nm{text-decoration:underline}
+.denom{position:relative;width:44px;height:28px;border-radius:3px;overflow:hidden;flex:none}
+.denom svg{position:absolute;inset:-8px -4px;width:52px;height:44px;color:rgba(255,255,255,.55)}
+.cats .ct{margin-left:auto;font-size:15px;color:var(--ink-2);font-variant-numeric:tabular-nums}
+.svc{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+.svc li a{display:grid;grid-template-columns:auto 1fr auto;gap:4px 14px;align-items:start;padding:16px 0;border-top:1px solid var(--rule);color:var(--ink);text-decoration:none}
+.svc .bar{width:12px;height:12px;border-radius:2px;grid-row:span 2;margin-top:6px}
+.svc .t{font:600 18px/1.3 var(--sans);color:var(--link);text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:1px}
+.svc .d{grid-column:2;font-size:16px;color:var(--ink-2)}
+.svc .ico{grid-row:span 2;margin-top:3px;color:var(--ink-2)}
+.notice{background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:24px;position:relative}
+.notice .hem-bar{position:absolute;left:0;right:0;top:0;color:var(--biru);height:8px}
+.notice h3{font:600 19px/1.3 var(--sans);margin-top:16px}
+.notice .meta{display:flex;gap:8px;align-items:center;font-size:15px;color:var(--ink-2);margin-top:4px}
+.notice p{font-size:16px;margin-top:12px}
+.notice .ph{height:150px;margin-top:16px}
+.notice a.more{display:inline-flex;gap:6px;align-items:center;margin-top:12px;font-weight:600;font-size:16px}
+
+/* Payment phone */
+.phones{display:grid;grid-template-columns:414px 414px minmax(0,1fr);gap:40px;align-items:start}
+.phone{width:min(414px,100%);border-radius:44px;background:#1A1D24;padding:12px;box-shadow:0 24px 48px -20px rgba(12,35,64,.45)}
+.phone-screen{border-radius:34px;overflow:hidden;background:var(--paper);min-height:844px;display:flex;flex-direction:column}
+.status-bar{height:44px;display:flex;justify-content:space-between;align-items:center;padding:0 28px;font:600 15px/1 var(--sans);color:var(--paper);background:var(--deep)}
+.status-bar svg{width:56px;height:12px}
+.ph-hdr{background:var(--deep);color:var(--paper);display:flex;align-items:center;justify-content:space-between;padding:10px 20px 12px}
+.ph-hdr .lockup svg{width:28px;height:28px}
+.ph-hdr .lockup .wordmark{font-size:20px}
+.ph-hdr .lang{font:600 15px/1 var(--sans);color:#B9C4D6}
+.ph-hdr .lang b{color:var(--paper)}
+.ph-micro{color:#7F93B3;background:var(--deep);padding:0 20px 4px}
+.pay{padding:20px 20px 28px;flex:1;display:flex;flex-direction:column}
+.back{display:inline-flex;align-items:center;gap:6px;font-size:16px;font-weight:600;min-height:44px}
+.pay h1{font:500 32px/1.1 var(--serif);letter-spacing:-.015em;margin-top:6px}
+.pay .en{font:italic 400 18px/1.3 var(--serif);color:var(--ink-2);margin-top:4px}
+.bill{background:var(--card);border:1px solid var(--rule);border-radius:8px;margin-top:20px;overflow:hidden}
+.bill-top{padding:16px 18px;display:grid;gap:10px}
+.bill-top dt{font-size:14px;color:var(--ink-2);font-weight:600}
+.bill-top dd{margin:2px 0 0;font-size:16px}
+.bill-top dd.ref{font-variant-numeric:tabular-nums;letter-spacing:.02em}
+.bill table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums lining-nums}
+.bill td{padding:11px 18px;font-size:16px;vertical-align:top;border-top:1px solid var(--rule)}
+.bill td small{display:block;font-size:14px;color:var(--ink-2)}
+.bill td.amt{text-align:right;white-space:nowrap;width:1%}
+.bill .hemrow td{padding:0;border-top:0}
+.bill .hem-bar{height:10px;color:var(--biru);opacity:.85}
+.bill tr.total td{font:700 19px/1.3 var(--sans);border-top:0;padding-top:12px;padding-bottom:16px}
+.bill tr.total td small{font-weight:400}
+.methods{border:0;padding:0;margin:22px 0 0}
+.methods legend{font:600 17px/1.3 var(--sans);margin-bottom:10px;padding:0}
+.methods legend span{display:block;font-weight:400;font-size:15px;color:var(--ink-2)}
+.opt{display:flex;align-items:center;gap:12px;min-height:56px;padding:10px 14px;border:1px solid var(--edge);border-radius:6px;background:#fff;margin-top:8px;cursor:pointer}
+.opt input{appearance:none;width:22px;height:22px;border:2px solid var(--edge);border-radius:50%;margin:0;flex:none;display:grid;place-items:center;background:#fff}
+.opt input:checked{border-color:var(--biru)}
+.opt input:checked::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--biru)}
+.opt input:focus-visible{outline:3px solid var(--emas);outline-offset:2px}
+.opt.on{border:2px solid var(--biru);background:var(--info-bg);padding:9px 13px}
+.opt .nm{font-size:16px;font-weight:600;line-height:1.25}
+.opt .nm small{display:block;font-weight:400;font-size:14px;color:var(--ink-2)}
+.opt .ico{margin-left:auto;color:var(--biru);width:24px;height:24px}
+.pay .secure{display:flex;gap:8px;align-items:flex-start;font-size:14px;color:var(--ink-2);margin-top:14px}
+.pay .secure .ico{width:18px;height:18px;margin-top:1px}
+.pay .cta{margin-top:auto;padding-top:20px}
+.pay .cta .btn{height:52px;font-size:18px}
+.done{align-items:stretch;text-align:left}
+.seal{position:relative;width:132px;height:132px;margin:28px auto 8px;display:grid;place-items:center}
+.seal svg.g{position:absolute;inset:0;width:100%;height:100%;color:var(--hijau)}
+.seal .core{position:relative;width:64px;height:64px;border-radius:50%;background:var(--hijau);display:grid;place-items:center;color:#fff}
+.seal .core .ico{width:34px;height:34px;stroke-width:2.4}
+.done h1{text-align:center}
+.done .en{text-align:center}
+.receipt{margin-top:22px;background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:4px 18px}
+.receipt div{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-top:1px solid var(--rule);font-size:16px}
+.receipt div:first-child{border-top:0}
+.receipt dt{color:var(--ink-2);font-size:15px}
+.receipt dd{margin:0;text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.done .acts{display:grid;gap:10px;margin-top:auto;padding-top:22px}
+.phone-notes{display:grid;gap:22px;align-content:start;padding-top:24px}
+.phone-notes div{border-top:2px solid var(--ink);padding-top:12px}
+.phone-notes h3{font:600 17px/1.3 var(--sans)}
+.phone-notes p{font-size:15px;color:var(--ink-2);margin-top:4px;max-width:44ch}
+
+/* Officer queue (compact) */
+.q{background:#fff;font-size:14px;line-height:1.43;min-height:760px}
+.q .hdr .btn-hdr{height:32px;font-size:14px;padding:0 12px}
+.q .hdr nav a{font-size:14px;padding:8px 10px}
+.q-shell{display:grid;grid-template-columns:220px 1fr}
+.q-side{border-right:1px solid #E1DCCD;background:var(--card);padding:16px 12px;min-height:700px}
+.q-side a{display:flex;align-items:center;gap:10px;height:32px;padding:0 10px;border-radius:4px;color:var(--ink);text-decoration:none;font-size:14px}
+.q-side a .n{margin-left:auto;color:var(--ink-2);font-variant-numeric:tabular-nums}
+.q-side a[aria-current]{background:var(--sel);font-weight:600}
+.q-side .grp{font:600 13px/1 var(--sans);color:var(--ink-2);padding:16px 10px 8px}
+.q-main{padding:20px 28px}
+.q-top{display:flex;align-items:end;justify-content:space-between;gap:16px}
+.q-top h1{font:500 26px/1.15 var(--serif)}
+.q-top h1 span{font:italic 400 16px/1.3 var(--serif);color:var(--ink-2);margin-left:8px}
+.q-filters{display:flex;gap:8px;align-items:end;margin-top:16px;flex-wrap:wrap}
+.q .fld{display:grid;gap:4px}
+.q .fld label{font:600 13px/1 var(--sans);color:var(--ink-2)}
+.q .input,.q .select{height:32px;font-size:14px;border-width:1px;padding:0 10px;border-radius:3px}
+.q .select{display:flex;align-items:center;gap:8px;justify-content:space-between;min-width:150px;border:1px solid var(--edge);background:#fff;color:var(--ink)}
+.q .select .ico{width:14px;height:14px;transform:rotate(90deg)}
+.q .srch{position:relative;width:260px}
+.q .srch .ico{position:absolute;left:9px;top:50%;translate:0 -50%;width:16px;height:16px;color:var(--ink-2)}
+.q .srch .input{padding-left:32px}
+.q .btn{height:32px;font-size:14px;padding:0 14px;border-width:1px}
+.q-bulk{display:flex;align-items:center;gap:12px;margin-top:14px;padding:6px 10px;background:var(--sel);border-radius:4px;font-size:14px}
+.q-bulk b{font-weight:600}
+.q-bulk .btn{margin-left:4px}
+.q-bulk .sp{margin-left:auto}
+table.cases{width:100%;border-collapse:collapse;margin-top:10px;font-size:14px}
+table.cases th{text-align:left;font:600 13px/1.2 var(--sans);color:var(--ink-2);padding:8px 10px;border-bottom:1px solid var(--ink);white-space:nowrap}
+table.cases td{padding:0 10px;height:40px;border-bottom:1px solid #E6E1D3;white-space:nowrap}
+table.cases .num{text-align:right;font-variant-numeric:tabular-nums lining-nums}
+table.cases td.id{font-variant-numeric:tabular-nums;font-weight:600}
+table.cases td.id a{color:var(--link)}
+table.cases tr.sel td{background:var(--sel)}
+table.cases tr.sel td:first-child{box-shadow:none}
+table.cases .tag{height:24px;font-size:13px;padding:0 8px 0 6px}
+table.cases .tag .ico{width:13px;height:13px}
+.cb{width:16px;height:16px;border:1px solid var(--edge);border-radius:3px;display:inline-grid;place-items:center;background:#fff;vertical-align:middle}
+.cb.on{background:var(--biru);border-color:var(--biru);color:#fff}
+.cb.on .ico{width:12px;height:12px;stroke-width:2.6}
+.svc-cell{display:inline-flex;align-items:center;gap:8px}
+.q-foot{display:flex;justify-content:space-between;align-items:center;margin-top:12px;color:var(--ink-2);font-size:14px}
+.q-foot .pg{display:flex;gap:4px}
+.q-foot .pg a{display:inline-grid;place-items:center;min-width:32px;height:32px;border:1px solid var(--edge);border-radius:3px;text-decoration:none;color:var(--ink);font-variant-numeric:tabular-nums}
+.q-foot .pg a[aria-current]{background:var(--biru);color:var(--paper);border-color:var(--biru)}
+
+/* ---------- 8. Focus shots ---------- */
+.shots{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+.shot{background:var(--card);border:1px solid var(--rule);border-radius:8px;overflow:hidden;position:relative;display:flex;flex-direction:column}
+.shot .stage{flex:1;display:grid;place-items:center;padding:40px 28px;overflow:hidden;min-height:260px}
+.shot .stage.dark{background:var(--deep)}
+.shot .lbl{display:flex;justify-content:space-between;gap:12px;padding:12px 16px;border-top:1px solid var(--rule);font:400 13px/1.35 var(--sans);color:var(--ink-2)}
+.shot .lbl b{color:var(--ink);font-weight:600}
+.z3{zoom:2.6}.z2{zoom:2}
+.s-btn{grid-column:span 5}.s-input{grid-column:span 7}.s-hdr{grid-column:span 7}.s-tags{grid-column:span 5}.s-amt{grid-column:span 12}
+.s-btn .stage{gap:18px}
+.amt-shot{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center;width:100%}
+.amt-shot .big{font:500 132px/1 var(--serif);letter-spacing:-.03em;font-variant-numeric:tabular-nums lining-nums;color:var(--ink)}
+.amt-shot .big small{font-size:.34em;letter-spacing:.06em;vertical-align:1.25em;margin-right:.18em;font-weight:600}
+.amt-shot .big .c{color:var(--ink-2)}
+.amt-shot ul{list-style:none;margin:0;padding:0;font-size:15px;color:var(--ink-2);display:grid;gap:8px;max-width:44ch}
+.amt-shot ul b{color:var(--ink)}
+.tags-stack{display:grid;gap:10px;justify-items:start}
+
+/* ---------- 9. Credits ---------- */
+.credits{margin-top:120px;background:var(--deep);color:var(--paper);position:relative;overflow:hidden}
+.credits .hem-bar{color:var(--emas)}
+.credits-in{max-width:1360px;margin:0 auto;padding:48px 40px 56px;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:48px}
+.credits h2{font-size:30px}
+.credits h2 .en{display:block;font:italic 400 17px/1.3 var(--serif);color:#B9C4D6;margin-top:6px}
+.credits ol{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px 32px;font-size:15px;color:#D7DEE9}
+.credits ol b{color:var(--paper);font-weight:600}
+.credits a{color:#F4F1E8}
+.credits .fonts{margin-top:20px;font-size:15px;color:#D7DEE9}
+.disclaimer{border-top:1px solid rgba(244,241,232,.25);margin-top:28px;padding-top:20px;font:400 16px/1.5 var(--sans);color:var(--paper);grid-column:1/-1;display:flex;gap:16px;align-items:center}
+.disclaimer .en{display:block;color:#B9C4D6}
+.disclaimer svg{width:40px;height:40px;flex:none}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1180px){
+  .plate-inner{grid-template-columns:minmax(0,1fr) 320px;padding:48px}
+  .plate .window{display:none}
+  .medal-lockup svg.medal{width:300px;height:300px}
+  .phones{grid-template-columns:414px 414px}
+  .phone-notes{grid-column:1/-1;grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:900px){
+  .board{padding:20px 16px 0}
+  .sec{padding-top:80px}
+  .sec-head{grid-template-columns:1fr;margin-bottom:28px}
+  .plate{aspect-ratio:auto;min-height:0}
+  .plate-inner{position:relative;grid-template-columns:1fr;padding:56px 28px 48px;gap:28px}
+  .plate .rose{width:620px;height:620px;right:-260px;top:200px}
+  .medal-lockup{justify-items:start}
+  .medal-lockup svg.medal{width:200px;height:200px}
+  .medal-lockup .wordmark{font-size:30px}
+  .mark-grid,.type-grid,.specimen,.collide,.statuses,.notes-ad{grid-template-columns:1fr}
+  .notes{grid-template-columns:1fr}
+  .notes .note{grid-column:auto !important}
+  .plate{aspect-ratio:auto}
+  .sig-grid .tile{grid-column:1/-1}
+  .motif-rules{grid-template-columns:1fr}
+  .motif-rules > div{border-left:0;border-top:1px solid var(--rule)}
+  .motif-rules > div:first-child{border-top:0}
+  .img-grid{grid-template-columns:1fr 1fr;grid-auto-rows:auto}
+  .img-grid .ph{grid-column:auto !important;grid-row:auto !important;aspect-ratio:4/5}
+  .img-grid .ph.wide{grid-column:1/-1 !important;aspect-ratio:16/10}
+  .phones{grid-template-columns:1fr;justify-items:center}
+  .phone-notes{grid-template-columns:1fr}
+  .shots{grid-template-columns:1fr}
+  .shots .shot{grid-column:auto}
+  .z3{zoom:1.5}.z2{zoom:1.3}
+  .amt-shot{grid-template-columns:1fr}
+  .amt-shot .big{font-size:72px}
+  .credits-in{grid-template-columns:1fr;padding:40px 16px}
+  .credits ol{grid-template-columns:1fr}
+  .mark-hero{min-height:0}
+  .mark-hero svg.medal{width:280px;height:280px}
+  .mark-hero .wordmark{font-size:44px}
+  .tile{padding:22px}
+  .pair{grid-template-columns:1fr}
+  .spec-face .big{font-size:110px}
+  .pairing .bm{font-size:30px}
+  .hdr-row{padding:0 16px;gap:12px}
+  .sig-hdr .hdr nav,.sig-hdr .hdr .lang,.sig-hdr .btn-hdr{display:none}
+  .frame-bar > span:last-child{display:none}
+  .frame-bar .url{white-space:nowrap;overflow:hidden}
+  .hdr .lockup .sub{display:none}
+  .misuse{grid-template-columns:90px 1fr}
+  .misuse .x svg{width:90px;height:102px}
+}
+@media (prefers-reduced-motion:no-preference){
+  .plate .rose{animation:turn 240s linear infinite}
+  @keyframes turn{to{rotate:360deg}}
+}
+</style>
+</head>
+<body>
+
+<!-- ================= SVG sprite: icons, mark, guilloché (generated below) ================= -->
+<svg id="sprite" width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <!-- FTDS mark: coin face, ring, five bunga raya petals, gold core -->
+    <symbol id="mark" viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="46" style="fill:var(--face);stroke:var(--ring)" stroke-width="7"/>
+      <path style="fill:var(--petal);stroke:var(--gap)" stroke-width="2.5" stroke-linejoin="round" d="M50 50L47.9 47.4L41.5 37.6L39.2 32.0L37.9 27.0L38.2 23.7L39.5 22.2L40.6 19.9L41.8 16.7L43.6 14.8L45.8 15.3L47.9 15.6L50.0 14.0L52.3 12.6L54.4 13.7L56.3 15.7L58.3 16.2L60.5 16.2L62.0 18.3L62.4 22.4L62.5 26.1L62.4 29.4L60.4 34.9L52.4 47.0ZM50 50L51.9 47.2L59.1 38.1L63.7 34.1L68.2 31.4L71.3 30.7L73.2 31.4L75.7 31.8L79.2 31.9L81.5 33.0L81.7 35.3L82.1 37.4L84.2 38.9L86.2 40.6L85.9 43.0L84.6 45.4L84.7 47.5L85.4 49.6L83.8 51.6L80.1 53.3L76.6 54.5L73.4 55.4L67.6 55.2L53.6 51.3ZM50 50L53.2 50.9L64.2 55.0L69.3 58.2L73.3 61.5L75.0 64.3L74.9 66.3L75.3 68.8L76.2 72.2L75.9 74.7L73.8 75.6L71.9 76.6L71.2 79.1L70.1 81.6L67.8 82.0L65.1 81.4L63.1 82.2L61.4 83.5L58.9 82.7L56.2 79.7L53.9 76.7L52.1 73.9L50.5 68.3L49.9 53.8ZM50 50L50.1 53.3L49.6 65.0L48.2 70.9L46.2 75.7L44.1 78.2L42.2 78.7L39.9 79.8L37.0 81.8L34.5 82.2L33.0 80.6L31.4 79.1L28.8 79.1L26.2 78.9L25.1 76.8L24.8 74.1L23.4 72.4L21.6 71.2L21.7 68.6L23.7 65.1L25.8 62.0L27.9 59.3L32.7 56.1L46.3 51.1ZM50 50L46.9 51.1L35.6 54.3L29.6 54.8L24.4 54.4L21.4 53.1L20.3 51.4L18.5 49.6L15.8 47.5L14.6 45.2L15.7 43.3L16.6 41.3L15.8 38.9L15.2 36.3L16.8 34.6L19.3 33.4L20.4 31.7L21.1 29.6L23.6 28.8L27.6 29.7L31.1 30.7L34.3 31.9L38.9 35.5L47.8 46.8Z"/>
+      <circle cx="50" cy="50" r="7" style="fill:var(--core);stroke:var(--gap)" stroke-width="2"/>
+    </symbol>
+
+    <!-- icons: 24 grid, one 1.75 stroke -->
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+    <symbol id="i-bank" viewBox="0 0 24 24"><path d="M3 9.5L12 4l9 5.5M5 10.5v7.5M9.7 10.5v7.5M14.3 10.5v7.5M19 10.5v7.5M3 20.5h18"/></symbol>
+    <symbol id="i-card" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></symbol>
+    <symbol id="i-qr" viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx=".5"/><rect x="14" y="4" width="6" height="6" rx=".5"/><rect x="4" y="14" width="6" height="6" rx=".5"/><path d="M14 14h2.5v2.5H14zM17.5 17.5H20V20h-2.5zM14 20h1M20 14v1"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></symbol>
+    <symbol id="i-xc" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M9 9l6 6M15 9l-6 6"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.8v.2"/></symbol>
+    <symbol id="i-okc" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M8 12.3l2.8 2.8L16.2 9.6"/></symbol>
+    <symbol id="i-warn" viewBox="0 0 24 24"><path d="M12 4.5l8.5 15h-17z"/><path d="M12 10v4.3M12 16.8v.2"/></symbol>
+    <symbol id="i-dl" viewBox="0 0 24 24"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></symbol>
+    <symbol id="i-filter" viewBox="0 0 24 24"><path d="M4 6h16M7 12h10M10 18h4"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c1-3.8 3.8-5.5 7-5.5s6 1.7 7 5.5"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.6 3.5 5.4 3.5 8.5s-1 5.9-3.5 8.5c-2.5-2.6-3.5-5.4-3.5-8.5s1-5.9 3.5-8.5z"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="4" y="5.5" width="16" height="14.5" rx="1.5"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="1.5"/><path d="M8 10.5V8a4 4 0 018 0v2.5"/></symbol>
+    <symbol id="i-inbox" viewBox="0 0 24 24"><path d="M4 13.5l2.2-7.5h11.6l2.2 7.5V19H4z"/><path d="M4 13.5h4.5l1 2h5l1-2H20"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3.5h8l4 4V20.5H6z"/><path d="M14 3.5v4h4M9 12h6M9 15.5h6"/></symbol>
+    <symbol id="i-cross" viewBox="0 0 24 24"><path d="M4 4l16 16"/></symbol>
+  </defs>
+</svg>
+
+<script>
+/* Guilloché engine: every rosette, line field and hem on this board is drawn here as real SVG paths.
+   Fine lines, phase-shifted families of curves — the way a geometric lathe cuts a note plate. */
+(function(){
+  var NS='http://www.w3.org/2000/svg', S=document.getElementById('sprite').querySelector('defs'), TAU=Math.PI*2;
+  function f(n){return Math.round(n*10)/10}
+  function polar(fn,n){var d='';for(var i=0;i<=n;i++){var t=i/n*TAU,r=fn(t);d+=(i?'L':'M')+f(r*Math.cos(t))+' '+f(r*Math.sin(t))}return d+'Z'}
+  function param(fx,fy,t1,n){var d='';for(var i=0;i<=n;i++){var t=i/n*t1;d+=(i?'L':'M')+f(fx(t))+' '+f(fy(t))}return d}
+  function sym(id,vb,html,par){var s=document.createElementNS(NS,'symbol');s.setAttribute('id',id);s.setAttribute('viewBox',vb);if(par)s.setAttribute('preserveAspectRatio',par);s.innerHTML=html;S.appendChild(s)}
+  function P(d,extra){return '<path d="'+d+'"'+(extra||'')+'/>'}
+
+  /* Rosette A: three woven bands + a seven-fold hypotrochoid heart */
+  var a='',k;
+  for(k=0;k<40;k++){(function(k){a+=P(polar(function(t){return 438+26*Math.sin(24*t+k*TAU/40)},560))})(k)}
+  for(k=0;k<30;k++){(function(k){a+=P(polar(function(t){return 312+46*Math.sin(10*t+k*TAU/30)+8*Math.sin(40*t-k*TAU/30)},620))})(k)}
+  for(k=0;k<26;k++){(function(k){a+=P(polar(function(t){return 176+64*Math.cos(5*t+k*0.045)+10*Math.cos(25*t-k*0.24)},700))})(k)}
+  a+=P(param(function(t){return .62*(65*Math.cos(t)+58*Math.cos(65/35*t))},function(t){return .62*(65*Math.sin(t)-58*Math.sin(65/35*t))},14*Math.PI,1600));
+  a+='<circle r="474"/><circle r="468"/><circle r="402"/><circle r="396"/>';
+  sym('ros-a','-500 -500 1000 1000','<g fill="none" stroke="currentColor" vector-effect="non-scaling-stroke">'+a+'</g>');
+
+  /* Rosette S: small corner rosette */
+  var s='';
+  for(k=0;k<18;k++){(function(k){s+=P(polar(function(t){return 80+11*Math.sin(12*t+k*TAU/18)},260))})(k)}
+  for(k=0;k<12;k++){(function(k){s+=P(polar(function(t){return 38+26*Math.cos(5*t+k*.07)},260))})(k)}
+  s+='<circle r="94"/><circle r="10"/>';
+  sym('ros-s','-100 -100 200 200','<g fill="none" stroke="currentColor">'+s+'</g>');
+
+  /* Line field: 78 modulated waves, the background cut of a note */
+  var lf='';
+  for(var i=0;i<78;i++){var y0=-24+i*8.6,d='';
+    for(var x=0;x<=1600;x+=8){var y=y0+34*Math.sin(TAU*x/560+i*.09)*(.55+.45*Math.sin(TAU*x/1600+1.3))+9*Math.sin(TAU*x/190-i*.21);d+=(x?'L':'M')+x+' '+f(y)}
+    lf+=P(d)}
+  sym('field','0 0 1600 640',lf.replace(/<path /g,'<path fill="none" stroke="currentColor" '),'xMidYMid slice');
+
+  /* Hem: a five-strand interlaced border, tiled */
+  var hm='';
+  for(k=0;k<5;k++){var d2='';for(var x2=0;x2<=2400;x2+=3){d2+=(x2?'L':'M')+x2+' '+f(6+4.6*Math.sin(TAU*x2/36+k*TAU/5))}hm+=P(d2)}
+  sym('hem','0 0 2400 12','<g fill="none" stroke="currentColor">'+hm+'</g>','xMinYMid slice');
+
+  /* Bunga raya: petal outline in polar form, shared by medallion + watermark */
+  function petal(j,R,sc){var a0=(-90+72*j)*Math.PI/180,d='M0 0',n=46;
+    for(var i=0;i<=n;i++){var u=-1+2*i/n,th=a0+0.663*u,
+      r=R*sc*(0.1+0.9*Math.pow(1-Math.pow(Math.abs(u),2.6),0.6))*(1+0.035*Math.sin(5*Math.PI*u))*(1+0.07*u);
+      d+='L'+f(r*Math.cos(th))+' '+f(r*Math.sin(th))}
+    return d+'Z'}
+  /* Medallion: engraved coin face. Ring = guilloché band; petals = nested contour cuts (intaglio) */
+  var m='<circle r="490" style="fill:var(--face,#F4F1E8)"/>';
+  m+='<g fill="none" style="stroke:var(--ring,#12355B)" stroke-width="1.1">';
+  for(k=0;k<34;k++){(function(k){m+=P(polar(function(t){return 430+34*Math.sin(30*t+k*TAU/34)},620))})(k)}
+  m+='<circle r="482" stroke-width="3"/><circle r="472"/><circle r="388"/><circle r="380" stroke-width="3"/></g>';
+  m+='<g fill="none" style="stroke:var(--ring,#12355B)" stroke-width=".8" opacity=".55">';
+  for(k=0;k<16;k++){(function(k){m+=P(polar(function(t){return 300+40*Math.cos(10*t+k*TAU/16)},500))})(k)}
+  m+='</g>';
+  var pet='';
+  for(var j=0;j<5;j++){
+    pet+='<path d="'+petal(j,350,1)+'" style="fill:var(--face,#F4F1E8);stroke:var(--petal,#B3263A)" stroke-width="2.4" stroke-linejoin="round"/>';
+    pet+='<g fill="none" style="stroke:var(--petal,#B3263A)" stroke-width="1.15">';
+    for(var c=1;c<15;c++){pet+=P(petal(j,350,1-c*0.062))}
+    pet+='</g>';}
+  m+=pet;
+  /* staminal column: five stigma on a ring */
+  m+='<g style="fill:var(--core,#E9B949);stroke:var(--ring,#12355B)" stroke-width="2"><circle r="46"/>';
+  for(j=0;j<5;j++){var aa=(-54+72*j)*Math.PI/180;m+='<circle cx="'+f(70*Math.cos(aa))+'" cy="'+f(70*Math.sin(aa))+'" r="12"/>'}
+  m+='</g><circle r="18" style="fill:var(--ring,#12355B)"/>';
+  sym('medal','-500 -500 1000 1000',m);
+
+  /* Watermark: tonal bunga raya, soft as paper thickness */
+  var wm='<defs><filter id="wmb" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="3"/></filter><filter id="wmb2" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.4"/></filter></defs>';
+  var outer='';for(j=0;j<5;j++)outer+=petal(j,100,1);
+  wm+='<g transform="translate(1.5 2)" filter="url(#wmb)" fill="currentColor"><path d="'+outer+'"/></g>';
+  wm+='<g filter="url(#wmb2)" fill="none" stroke="#FFFDF7" stroke-width="2.2" opacity=".9">';
+  for(j=0;j<5;j++){wm+=P(petal(j,100,.72))+P(petal(j,100,.42))}
+  wm+='</g><circle r="9" fill="#FFFDF7" filter="url(#wmb2)"/>';
+  sym('wm','-120 -120 240 240',wm);
+})();
+</script>
+
+<main class="board">
+
+<!-- ================= 1. TITLE PLATE ================= -->
+<section class="plate" aria-labelledby="t-title">
+  <svg class="g field" aria-hidden="true"><use href="#field"/></svg>
+  <svg class="g rose" viewBox="0 0 900 900" aria-hidden="true"><use href="#ros-a" width="900" height="900"/></svg>
+  <div class="plate-frame" aria-hidden="true">
+    <span class="micro t" data-micro="FTDS · PERKHIDMATAN UNTUK SEMUA · SERVICE FOR EVERYONE · "></span>
+    <span class="micro b" data-micro="BANGGA · JELAS · MESRA · PROUD · CLEAR · WELCOMING · "></span>
+  </div>
+  <div class="plate-inner">
+    <div class="window" aria-hidden="true"><svg><use href="#wm"/></svg></div>
+    <div class="plate-text">
+      <h1 id="t-title">Ringgit</h1>
+      <p class="thesis">Setepat wang kertas di tangan: dibuat halus, dikenali semua.<span class="en">As exact as the note in your hand: finely made, known to everyone.</span></p>
+      <p class="persona"><span>Bangga</span><span>Jelas</span><span>Mesra</span></p>
+      <p class="persona-en">Proud · Clear · Welcoming</p>
+    </div>
+    <div class="medal-lockup">
+      <svg class="medal" role="img" aria-label="Tanda FTDS: bunga raya berukir dalam syiling guilloché"><use href="#medal" class="m-light"/></svg>
+      <span class="wordmark">ftds</span>
+    </div>
+  </div>
+  <div class="plate-denoms" aria-hidden="true">
+    <i style="background:var(--biru)"></i><i style="background:var(--hijau)"></i><i style="background:var(--merah)"></i><i style="background:var(--emas)"></i><i style="background:var(--ungu)"></i><i style="background:var(--nila)"></i>
+  </div>
+</section>
+
+<!-- ================= 2. THE MARK ================= -->
+<section class="sec" aria-labelledby="h-mark">
+  <div class="sec-head">
+    <h2 id="h-mark">Tanda <span class="en">The mark</span></h2>
+    <div class="bm-en">
+      <p>Sekuntum bunga raya di muka syiling: lima kelopak diukir dengan garis kontur, gelang guilloché di tepi, teras emas di tengah. Merah, biru, kuning dan putih Jalur Gemilang, tanpa menyalin bendera.</p>
+      <p class="en">A bunga raya on a coin face: five petals cut in contour lines, a guilloché ring at the edge, a gold core. The four Jalur Gemilang colours, without copying the flag. Below 48px the engraving drops away and the solid mark takes over.</p>
+    </div>
+  </div>
+  <div class="mark-grid">
+    <div class="tile mark-hero">
+      <div style="display:grid;justify-items:center">
+        <svg class="medal" role="img" aria-label="Tanda FTDS besar"><use href="#medal" class="m-light"/></svg>
+        <span class="wordmark">ftds</span>
+      </div>
+    </div>
+    <div class="mark-side">
+      <div class="tile dark">
+        <a class="lockup" href="#h-mark" aria-label="FTDS, laman utama">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#mark" class="m-dark"/></svg>
+          <span class="wordmark" style="color:var(--paper)">ftds</span>
+          <span class="sub">Perkhidmatan untuk semua</span>
+        </a>
+        <p class="cap">Gabungan pengepala: tanda 36px, huruf FTDS Spectral SC 26px, jarak 12px. <i>Header lockup on Biru Dalam; the ring turns gold on dark.</i></p>
+      </div>
+      <div class="tile">
+        <div class="sizes">
+          <figure><svg width="24" height="24" viewBox="0 0 100 100" aria-hidden="true"><use href="#mark" class="m-light"/></svg><figcaption>24px</figcaption></figure>
+          <figure><svg width="32" height="32" viewBox="0 0 100 100" aria-hidden="true"><use href="#mark" class="m-light"/></svg><figcaption>32px</figcaption></figure>
+          <figure><svg width="48" height="48" viewBox="0 0 100 100" aria-hidden="true"><use href="#mark" class="m-light"/></svg><figcaption>48px</figcaption></figure>
+          <figure><svg width="96" height="96" aria-hidden="true"><use href="#medal" class="m-light"/></svg><figcaption>96px, berukir</figcaption></figure>
+          <figure style="padding:10px;background:var(--deep);border-radius:6px;color:#B9C4D6"><svg width="24" height="24" viewBox="0 0 100 100" aria-hidden="true"><use href="#mark" class="m-dark"/></svg><figcaption style="color:#B9C4D6">24px gelap</figcaption></figure>
+        </div>
+        <p class="cap">Favikon 24px: muka kertas, gelang biru, kelopak merah, teras emas. Tab pelayar ini memakainya. <i>The browser tab on this page uses it.</i></p>
+      </div>
+      <div class="pair">
+        <div style="background:var(--paper)">
+          <span class="lockup" style="color:var(--biru)"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#mark" class="m-light"/></svg><span class="wordmark">ftds</span></span>
+        </div>
+        <div style="background:var(--deep);color:var(--paper)">
+          <span class="lockup"><svg style="width:56px;height:56px" aria-hidden="true"><use href="#medal" class="m-dark" style="--face:#0C2340;--ring:#E9B949;--petal:#F4F1E8;--core:#E9B949"/></svg><span class="wordmark">ftds</span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="tile" style="margin-top:24px">
+    <div class="misuse">
+      <div class="x" aria-hidden="true">
+        <svg viewBox="0 0 120 136">
+          <path d="M60 6 L108 20 V64 C108 96 86 118 60 130 C34 118 12 96 12 64 V20 Z" fill="none" stroke="#4D5561" stroke-width="2"/>
+          <svg x="28" y="34" width="64" height="64" viewBox="0 0 100 100"><use href="#mark" class="m-light"/></svg>
+          <path d="M8 128 L112 8" stroke="#9A1C24" stroke-width="5" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="bm-en">
+        <h3 style="font-size:24px">Jangan letak tanda dalam perisai atau jata.</h3>
+        <p class="en" style="margin-top:4px">Never set the mark inside a shield, crest or supporters. FTDS is not the Jata Negara and must never read as one. Also never: recolour the petals by category, add a gradient, or redraw the engraving at small sizes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 3. COLOUR ================= -->
+<section class="sec" aria-labelledby="h-col">
+  <div class="sec-head">
+    <h2 id="h-col">Warna <span class="en">One colour per denomination</span></h2>
+    <div class="bm-en">
+      <p>Seperti setiap nilai wang kertas mempunyai warnanya, setiap kategori perkhidmatan diberi satu warna kunci. Warna kunci menanda; ia tidak membawa teks badan dan tidak pernah menjadi status.</p>
+      <p class="en">Like each note value, each service category gets one key colour. A key colour marks; it never carries body text and never means a status. Ratios measured with the WCAG 2 formula.</p>
+    </div>
+  </div>
+
+  <div class="notes">
+    <article class="note n-wide" style="background:var(--biru);color:var(--paper)">
+      <svg class="g rs" style="color:#F4F1E8" aria-hidden="true"><use href="#ros-s"/></svg>
+      <div><h3>Biru Nota</h3><p class="hex">#12355B</p><p class="role">Jenama, butang utama, Identiti &amp; Dokumen. <i>Brand, primary action.</i></p></div>
+      <dl><dt>11.03 : 1</dt><dd>Kertas di atas biru · paper on biru</dd><dt>11.83 : 1</dt><dd>Biru di atas kad · on card</dd></dl>
+    </article>
+    <article class="note n-wide" style="background:var(--deep);color:var(--paper)">
+      <svg class="g rs" style="color:#E9B949" aria-hidden="true"><use href="#ros-s"/></svg>
+      <div><h3>Biru Dalam</h3><p class="hex">#0C2340</p><p class="role">Bar pengepala, plat tajuk, kaki. <i>Header bar and plates; hover on primary.</i></p></div>
+      <dl><dt>13.98 : 1</dt><dd>Kertas di atas · paper on deep</dd><dt>8.65 : 1</dt><dd>Emas di atas · gold on deep</dd></dl>
+    </article>
+    <article class="note n-wide" style="background:var(--ink);color:var(--paper)">
+      <svg class="g lf" aria-hidden="true" style="color:#F4F1E8"><use href="#field"/></svg>
+      <div><h3>Dakwat Intaglio</h3><p class="hex">#15171C</p><p class="role">Teks badan, tajuk, garis pemisah jadual. <i>Text and table rules.</i></p></div>
+      <dl><dt>15.88 : 1</dt><dd>Di atas Kertas · on paper</dd><dt>17.03 : 1</dt><dd>Di atas kad · on card #FBF9F3</dd></dl>
+    </article>
+    <article class="note n-sm" style="background:var(--merah);color:#fff">
+      <svg class="g rs" style="color:#fff" aria-hidden="true"><use href="#ros-s"/></svg>
+      <div><h3>Merah Nota</h3><p class="hex">#B3263A</p><p class="role">Kelopak tanda; kunci Lesen &amp; Permit. <i>Mark petals; Licences key.</i></p></div>
+      <dl><dt>6.45 : 1</dt><dd>Putih di atas · white on</dd></dl>
+    </article>
+    <article class="note n-sm" style="background:var(--emas);color:var(--ink)">
+      <svg class="g rs" style="color:#15171C" aria-hidden="true"><use href="#ros-s"/></svg>
+      <div><h3>Emas</h3><p class="hex">#E9B949</p><p class="role">Cincin fokus; kunci Pendidikan. <i>Focus ring; Education key.</i></p></div>
+      <dl><dt>9.82 : 1</dt><dd>Dakwat di atas · ink on</dd><dt>8.65 : 1</dt><dd>Pada Biru Dalam · on deep</dd></dl>
+    </article>
+    <article class="note n-sm" style="background:var(--hijau);color:#fff">
+      <svg class="g rs" style="color:#fff" aria-hidden="true"><use href="#ros-s"/></svg>
+      <div><h3>Hijau Nota</h3><p class="hex">#2E7D5B</p><p class="role">Kunci Pertanian &amp; Perikanan; meterai berjaya. <i>Agriculture key.</i></p></div>
+      <dl><dt>5.00 : 1</dt><dd>Putih di atas · white on</dd><dt>4.43 : 1</dt><dd>Pada kertas: kunci sahaja</dd></dl>
+    </article>
+    <article class="note n-sm" style="background:var(--ungu);color:var(--paper)">
+      <svg class="g rs" style="color:#F4F1E8" aria-hidden="true"><use href="#ros-s"/></svg>
+      <div><h3>Ungu Nota</h3><p class="hex">#5A3D7A</p><p class="role">Kunci Cukai &amp; Hasil. <i>Tax &amp; revenue key.</i></p></div>
+      <dl><dt>7.80 : 1</dt><dd>Kertas di atas · paper on</dd></dl>
+    </article>
+    <article class="note n-sm" style="background:var(--nila);color:var(--paper);grid-column:span 3">
+      <svg class="g rs" style="color:#F4F1E8" aria-hidden="true"><use href="#ros-s"/></svg>
+      <div><h3>Nila Laut</h3><p class="hex">#146B7A</p><p class="role">Kunci Kesihatan &amp; Kebajikan. <i>Health &amp; welfare key.</i></p></div>
+      <dl><dt>5.45 : 1</dt><dd>Kertas di atas · paper on</dd></dl>
+    </article>
+    <article class="note" style="grid-column:span 9;background:var(--paper);color:var(--ink);border:1px solid var(--rule)">
+      <svg class="g lf" aria-hidden="true" style="color:#12355B;opacity:.16"><use href="#field"/></svg>
+      <div><h3>Kertas · Kad · Kertas Tua</h3><p class="hex">#F4F1E8 · #FBF9F3 · #EBE6D8</p><p class="role" style="max-width:56ch">Tanah halaman ialah kertas wang, bukan putih skrin. Kad untuk borang dan jadual; kertas tua untuk bar sisi dan latar skrol. <i>The ground is note paper, not screen white.</i></p></div>
+      <dl><dt>6.67 : 1</dt><dd>Teks kelabu #4D5561 pada kertas · muted text on paper</dd><dt>7.34 : 1</dt><dd>Pautan #1B4F8A pada kertas · link on paper</dd><dt>4.33 : 1</dt><dd>Tepi kawalan #6B7180 · control border (non-text, needs 3 : 1)</dd></dl>
+    </article>
+  </div>
+
+  <div class="statuses">
+    <div class="st-sw" style="background:var(--ok-bg);border-color:#9CC3AA"><span class="tag ok"><svg class="ico"><use href="#i-okc"/></svg>Berjaya</span><p><b>#1E5C42 on #E2EFE6 · 6.65 : 1</b><br>Success. Darker than Hijau Nota; always with a tick.</p></div>
+    <div class="st-sw" style="background:var(--warn-bg);border-color:#DDB86A"><span class="tag warn"><svg class="ico"><use href="#i-clock"/></svg>Menunggu</span><p><b>#7A4C00 on #F7EACB · 6.15 : 1</b><br>Warning / pending. Kunyit brown, never Emas.</p></div>
+    <div class="st-sw" style="background:var(--bad-bg);border-color:#DDA0A3"><span class="tag bad"><svg class="ico"><use href="#i-xc"/></svg>Ditolak</span><p><b>#9A1C24 on #F7E1E0 · 6.55 : 1</b><br>Danger / error. Merah Saga, always with a cross.</p></div>
+    <div class="st-sw" style="background:var(--info-bg);border-color:#A5B8D0"><span class="tag info"><svg class="ico"><use href="#i-info"/></svg>Maklumat</span><p><b>#12355B on #E1E8F1 · 10.09 : 1</b><br>Information / needs input.</p></div>
+  </div>
+
+  <div class="collide">
+    <div class="tile">
+      <h3>Merah bendera bukan merah ralat. <i style="color:var(--ink-2);font-weight:400">Flag red is not error red.</i></h3>
+      <div class="row">
+        <span class="chip" style="background:var(--merah)"><svg width="34" height="34" viewBox="0 0 100 100" aria-hidden="true"><use href="#mark" class="m-light" style="--ring:#F4F1E8;--face:transparent;--petal:#F4F1E8;--gap:#B3263A;--core:#E9B949"/></svg></span>
+        <span class="neq" aria-hidden="true">≠</span>
+        <span class="tag bad"><svg class="ico"><use href="#i-xc"/></svg>Ditolak</span>
+        <span class="field-l" style="gap:4px"><span style="font-size:14px;color:var(--bad);display:flex;gap:6px;align-items:center;font-weight:600"><svg class="ico" style="width:16px;height:16px"><use href="#i-warn"/></svg>Masukkan nombor rujukan bil</span></span>
+      </div>
+      <p class="cap">Merah Nota hidup dalam tanda dan kunci Lesen sahaja, sebagai bentuk. Ralat memakai Merah Saga #9A1C24 di atas latar pucat, sentiasa dengan ikon dan perkataan. <i>Merah Nota only appears as shape (petals, keys). Errors use Merah Saga on a pale tint, always with an icon and words, so colour is never the only signal.</i></p>
+    </div>
+    <div class="tile">
+      <h3>Kuning bendera ialah cincin, bukan amaran. <i style="color:var(--ink-2);font-weight:400">Flag yellow is a ring, not a warning.</i></h3>
+      <div class="row">
+        <span class="btn is-focus" style="pointer-events:none">Teruskan</span>
+        <span class="neq" aria-hidden="true">≠</span>
+        <span class="tag warn"><svg class="ico"><use href="#i-clock"/></svg>Menunggu</span>
+      </div>
+      <p class="cap">Emas hanya muncul sebagai cincin fokus (berlapik dakwat) dan kunci Pendidikan. Amaran ialah Kunyit #7A4C00 dengan ikon jam atau segi tiga, tidak pernah blok kuning. <i>Gold is only ever the focus ring or a key; warnings are brown text with an icon.</i></p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 4. TYPE ================= -->
+<section class="sec" aria-labelledby="h-type">
+  <div class="sec-head">
+    <h2 id="h-type">Huruf <span class="en">Type</span></h2>
+    <div class="bm-en">
+      <p>Spectral untuk suara rasmi: serif skrin dengan tabiat ukiran, dan huruf kecil-besar (Spectral SC) untuk ejaan FTDS. Source Sans 3 untuk semua yang dibaca dan diisi, dengan angka jadual.</p>
+      <p class="en">Spectral carries the formal voice; its small caps spell FTDS like note lettering. Source Sans 3 does the work: forms, tables, money, at 16px for citizens and 14px for officers.</p>
+    </div>
+  </div>
+  <div class="type-grid">
+    <div style="display:grid;gap:24px">
+      <div class="specimen">
+        <div class="tile spec-face"><span class="big" style="font-family:var(--serif);font-weight:500">Rg</span><p class="name">Spectral 400 · 500 · 600, italik<span>Paparan dan tajuk · display and headings. Production Type, OFL.</span></p></div>
+        <div class="tile dark spec-face"><span class="big" style="font-family:var(--sans);font-weight:600">Rg</span><p class="name">Source Sans 3 · 400 · 600 · 700<span>Antara muka dan teks badan · UI and body. Adobe, OFL.</span></p></div>
+      </div>
+      <div class="tile pairing">
+        <p class="bm">Perbaharui lesen anda dalam lima minit, dari mana-mana sahaja.</p>
+        <p class="en">Renew your licence in five minutes, from anywhere.</p>
+        <p class="body">Anda perlukan nombor rujukan bil dan kad pengenalan. Bayaran boleh dibuat melalui FPX, kad atau DuitNow QR, dan resit dihantar terus ke e-mel anda.</p>
+        <p class="body">You will need your bill reference and MyKad. Pay by FPX, card or DuitNow QR; the receipt goes straight to your email.</p>
+      </div>
+    </div>
+    <div style="display:grid;gap:24px;align-content:start">
+      <div class="tile" style="padding:18px 28px">
+        <ul class="scale">
+          <li><span class="k">Paparan<span>56–96 / 0.95 Spectral 500</span></span><span style="font:500 56px/1 var(--serif);letter-spacing:-.03em">Ringgit</span></li>
+          <li><span class="k">H1<span>48 / 1.05</span></span><span style="font:500 40px/1.05 var(--serif)">Semak bayaran</span></li>
+          <li><span class="k">H2<span>32 / 1.15</span></span><span style="font:500 30px/1.15 var(--serif)">Perkhidmatan popular</span></li>
+          <li><span class="k">H3<span>22 / 1.25</span></span><span style="font:500 22px/1.25 var(--serif)">Notis penyelenggaraan</span></li>
+          <li><span class="k">Badan L<span>18 Source 400</span></span><span style="font-size:18px">Bayaran anda telah diterima.</span></li>
+          <li><span class="k">Badan<span>16 · selesa</span></span><span style="font-size:16px">Pilih kaedah pembayaran.</span></li>
+          <li><span class="k">Padat<span>14 · pegawai</span></span><span style="font-size:14px">8 kes menunggu semakan</span></li>
+          <li><span class="k">Label<span>13 / 600</span></span><span style="font:600 13px/1.3 var(--sans);color:var(--ink-2)">Tarikh dihantar</span></li>
+          <li><span class="k">Huruf tanda<span>Spectral SC, +0.2em</span></span><span class="wordmark" style="font-size:28px;color:var(--biru)">ftds</span></li>
+        </ul>
+      </div>
+      <div class="tile money">
+        <h3>Angka jadual <i style="color:var(--ink-2);font-weight:400">Tabular figures</i></h3>
+        <table aria-label="Contoh amaun">
+          <tr><td>Fi pembaharuan lesen</td><td>RM 1,500.00</td></tr>
+          <tr><td>Caj pembaharuan lewat</td><td>RM 50.00</td></tr>
+          <tr><td>Fi bayaran dalam talian</td><td>RM 1.00</td></tr>
+          <tr class="total"><td>Jumlah</td><td>RM 1,551.00</td></tr>
+        </table>
+        <p class="display-amt"><small>RM</small>1,551.00</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 5. SIGNATURE ELEMENTS ================= -->
+<section class="sec" aria-labelledby="h-sig">
+  <div class="sec-head">
+    <h2 id="h-sig">Unsur tandatangan <span class="en">Signature elements</span></h2>
+    <div class="bm-en">
+      <p>Bar Biru Dalam dengan kelim emas: tiga belas piksel yang menjadikan setiap perkhidmatan dikenali. Cincin Emas berlapik dakwat untuk fokus. Dan guilloché: penuh di pintu hadapan, satu garis di kaunter, mikroteks sahaja di meja pegawai.</p>
+      <p class="en">The Biru Dalam bar with its gold hem; the gold-on-ink focus ring; and guilloché with a strict rule of use.</p>
+    </div>
+  </div>
+
+  <div class="tile sig-hdr" style="padding:0;overflow:hidden">
+    <header class="hdr">
+      <div class="hdr-row">
+        <a class="lockup" href="#h-sig"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#mark" class="m-dark"/></svg><span class="wordmark">ftds</span><span class="sub">Perkhidmatan untuk semua</span></a>
+        <nav aria-label="Utama (contoh)"><a href="#h-sig" aria-current="page">Perkhidmatan</a><a href="#h-sig">Bayaran</a><a href="#h-sig">Berita</a><a href="#h-sig">Bantuan</a></nav>
+        <span class="lang"><svg class="ico" style="width:18px;height:18px"><use href="#i-globe"/></svg><b>BM</b> / EN</span>
+        <a class="btn-hdr" href="#h-sig"><svg class="ico"><use href="#i-user"/></svg>Log masuk</a>
+      </div>
+      <svg class="g hem-bar" aria-hidden="true" preserveAspectRatio="xMinYMid slice"><use href="#hem"/></svg>
+    </header>
+    <div style="padding:14px 24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--ink-2)">
+      <span><b style="color:var(--ink)">Pengepala awam</b> · 72px, Biru Dalam, kelim guilloché emas 12px. Public header.</span>
+      <span>Versi pegawai: 56px, kelim diganti garis mikroteks. Officer header: hem becomes microtext.</span>
+    </div>
+    <header class="hdr quiet" aria-label="Pengepala pegawai (contoh)">
+      <div class="hdr-row">
+        <span class="lockup"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#mark" class="m-dark"/></svg><span class="wordmark">ftds</span><span class="sub">Meja kes</span></span>
+        <span class="lang" style="margin-left:auto"><b>BM</b> / EN</span>
+      </div>
+      <div class="micro-under" aria-hidden="true"><span class="micro micro-rule" data-micro="FTDS · MEJA KES · CASE DESK · "></span></div>
+    </header>
+  </div>
+
+  <div class="sig-grid">
+    <div class="tile">
+      <h3 style="font-size:24px">Cincin Emas <i style="color:var(--ink-2);font-weight:400">The gold ring</i></h3>
+      <p class="cap" style="margin-top:6px">Fokus = gelang dakwat 2px di dalam, cincin Emas 3px di luar, seperti tepi syiling. Jelas pada kertas (dakwat 15.88:1) dan pada Biru Dalam (emas 8.65:1). <i>Ink inside, gold outside: visible on any ground.</i></p>
+      <div class="focus-demo" style="margin-top:22px">
+        <span class="btn is-focus">Bayar RM 1,551.00</span>
+        <a href="#h-sig" class="is-focus" style="font-size:17px;font-weight:600;background:#F5DE9E;color:var(--ink);text-decoration-thickness:3px;padding:2px 3px;outline:0;box-shadow:none">Semak status permohonan</a>
+        <div class="field-l" style="flex:1 1 260px"><label for="d-ref">Nombor rujukan bil</label><input id="d-ref" class="input is-focus" value="BIL-2026-008812"></div>
+      </div>
+    </div>
+    <div class="tile">
+      <h3 style="font-size:24px">Peraturan guilloché <i style="color:var(--ink-2);font-weight:400">The guilloché rule</i></h3>
+      <div class="motif-rules">
+        <div><div class="demo"><svg class="g" style="position:absolute;inset:0;width:100%;height:100%;color:var(--biru);opacity:.5"><use href="#field"/></svg><svg class="g" viewBox="0 0 200 200" style="position:absolute;width:200px;height:200px;right:-60px;top:-50px;color:var(--biru);opacity:.7"><use href="#ros-a" width="200" height="200"/></svg></div><h4>Pintu hadapan: penuh</h4><p>Front door: line field + one rosette, never behind body text.</p></div>
+        <div><div class="demo" style="display:grid;align-content:center;padding:0 16px;gap:8px"><span style="font:600 15px/1 var(--sans);display:flex;justify-content:space-between"><span>Jumlah</span><span class="tnum">RM 1,551.00</span></span><svg class="g hem-bar" style="height:10px;color:var(--biru)" preserveAspectRatio="xMinYMid slice"><use href="#hem"/></svg></div><h4>Transaksi: satu kelim</h4><p>Transaction: one hem, above the total only.</p></div>
+        <div><div class="demo" style="display:grid;align-content:center;padding:0 16px"><span class="micro micro-rule" style="color:var(--biru)" data-micro="FTDS · MEJA KES · "></span></div><h4>Operasi: mikroteks</h4><p>Operate: a microtext hairline. Nothing else.</p></div>
+      </div>
+      <p class="never"><svg class="ico"><use href="#i-xc"/></svg><span>Garisan 0.6px sahaja; tidak pernah kecerunan, tidak pernah di belakang teks badan atau jadual. <i style="color:var(--ink-2)">Hairlines only. Never a gradient, never behind body copy or data.</i></span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 6. IMAGERY ================= -->
+<section class="sec" aria-labelledby="h-img">
+  <div class="sec-head">
+    <h2 id="h-img">Imej <span class="en">Imagery</span></h2>
+    <div class="bm-en">
+      <p>Orang sebenar dalam warna sebenar, dibingkai seperti potret pada nota. Tempat dicetak dalam satu warna kategori, seperti vinyet ukiran di belakang wang kertas.</p>
+      <p class="en">People stay in true colour inside a fine engraved frame. Places are printed in a single category colour with a line screen, like the vignette on the back of a note.</p>
+    </div>
+  </div>
+  <div class="img-grid">
+    <figure class="ph engraved" style="grid-column:1/span 5;grid-row:span 6">
+      <svg class="g frame-g" aria-hidden="true"><use href="#field"/></svg>
+      <div class="inner"><img src="https://images.unsplash.com/photo-1521097384973-2fbcdc69f31a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1600" alt="Seorang wanita warga emas bertudung di gerainya menjual ikan kering, telur dan hasil kebun di pasar Kota Bharu" style="object-position:50% 30%" loading="lazy"></div>
+      <figcaption><b>Kota Bharu, Kelantan.</b> Peniaga pasar · market trader. Warna sebenar.</figcaption>
+    </figure>
+    <figure class="ph engraved duo wide" style="grid-column:6/span 7;grid-row:span 3;--hue:#2E7D5B">
+      <div class="inner"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/KotaBelud_Sabah_Rice-Padi-05.jpg/1920px-KotaBelud_Sabah_Rice-Padi-05.jpg" alt="Seorang petani membaiki batas lumpur sawah padi dengan cangkul di Kota Belud, Sabah" style="object-position:50% 45%" loading="lazy"></div>
+      <figcaption><b>Kota Belud, Sabah.</b> Dicetak Hijau Nota: Pertanian.</figcaption>
+    </figure>
+    <figure class="ph engraved duo" style="grid-column:6/span 3;grid-row:span 3;--hue:#146B7A">
+      <div class="inner"><img src="https://images.unsplash.com/photo-1751865518164-c72ece99f212?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1600" alt="Seorang lelaki memancing sambil berdiri di atas bot kecil di laut yang tenang, Semporna" loading="lazy"></div>
+      <figcaption><b>Semporna.</b> Nila Laut.</figcaption>
+    </figure>
+    <figure class="ph engraved" style="grid-column:9/span 4;grid-row:span 3">
+      <div class="inner"><img src="https://images.unsplash.com/photo-1675361054065-c8a8ca0cb2ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1600" alt="Seorang peniaga makanan jalanan India membungkus kudapan di gerainya di Kuala Lumpur, seorang lelaki lain di belakang" style="object-position:50% 35%" loading="lazy"></div>
+      <figcaption><b>Kuala Lumpur.</b> Peniaga makanan · food vendor. Warna sebenar.</figcaption>
+    </figure>
+    <figure class="ph engraved duo wide" style="grid-column:1/span 12;grid-row:span 3;--hue:#5A3D7A">
+      <div class="inner"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Iban_longhouse.jpg/1920px-Iban_longhouse.jpg" alt="Rumah panjang Iban dalam hujan: deretan kayu panjang bertiang, dengan bangsal, sebuah van dan halaman tanah" style="object-position:50% 55%" loading="lazy"></div>
+      <figcaption><b>Rumah panjang Iban, Borneo.</b> Dicetak Ungu Nota, satu warna dengan saringan garis.</figcaption>
+    </figure>
+  </div>
+  <div class="notes-ad">
+    <div><p>Potret separas pinggang, mata kamera di paras mata subjek, di tempat kerja mereka sendiri. <span class="en">Waist-up portraits at the subject's eye level, in their own place of work. Never posed at a counter.</span></p></div>
+    <div><p>Cahaya pagi atau mendung; latar yang tenang supaya bingkai ukiran boleh bernafas. <span class="en">Morning or overcast light; calm backgrounds so the engraved frame can breathe. No skylines.</span></p></div>
+    <div><p>Setiap negeri dan setiap komuniti, Sabah dan Sarawak sama banyak dengan Semenanjung. <span class="en">Every state and community, Sabah and Sarawak as often as the Peninsula. Commission in sets of five.</span></p></div>
+  </div>
+</section>
+
+<!-- ================= 7. CONTENT LAYOUTS ================= -->
+<section class="sec" aria-labelledby="h-lay">
+  <div class="sec-head">
+    <h2 id="h-lay">Susun atur <span class="en">Content layouts</span></h2>
+    <div class="bm-en">
+      <p>Jenama paling lantang di pintu hadapan, paling tenang di meja pegawai. Ketiga-tiga skrin ini HTML sebenar, dipaparkan pada skala kecil.</p>
+      <p class="en">Loudest at the front door, quietest at the officer's desk. All three are real HTML at reduced scale.</p>
+    </div>
+  </div>
+
+  <!-- Homepage -->
+  <div class="frame">
+    <div class="frame-bar"><span class="url"><svg class="ico"><use href="#i-lock"/></svg>ftds.contoh / laman utama</span><span>Laman utama · Public homepage · 1440</span></div>
+    <div class="screen-wrap"><div class="screen hp">
+      <header class="hdr">
+        <div class="hdr-row">
+          <a class="lockup" href="#h-lay"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#mark" class="m-dark"/></svg><span class="wordmark">ftds</span><span class="sub">Perkhidmatan untuk semua</span></a>
+          <nav aria-label="Utama (contoh laman)"><a href="#h-lay" aria-current="page">Perkhidmatan</a><a href="#h-lay">Bayaran</a><a href="#h-lay">Berita</a><a href="#h-lay">Bantuan</a></nav>
+          <span class="lang"><svg class="ico" style="width:18px;height:18px"><use href="#i-globe"/></svg><b>BM</b> / EN</span>
+          <a class="btn-hdr" href="#h-lay"><svg class="ico"><use href="#i-user"/></svg>Log masuk</a>
+        </div>
+        <svg class="g hem-bar" aria-hidden="true" preserveAspectRatio="xMinYMid slice"><use href="#hem"/></svg>
+      </header>
+      <div class="hp-hero">
+        <svg class="g field" aria-hidden="true"><use href="#field"/></svg>
+        <svg class="g rose" viewBox="0 0 760 760" aria-hidden="true"><use href="#ros-a" width="760" height="760"/></svg>
+        <div class="window" aria-hidden="true"><svg><use href="#wm"/></svg></div>
+        <span class="corner" aria-hidden="true">ftds</span>
+        <div class="micro-wrap" aria-hidden="true"><span class="micro micro-rule" data-micro="FTDS · PERKHIDMATAN UNTUK SEMUA · SERVICE FOR EVERYONE · "></span></div>
+        <div class="hp-hero-txt">
+          <h1>Semua perkhidmatan kerajaan, di satu kaunter.</h1>
+          <p class="en">Every government service, at one counter.</p>
+          <form class="search" role="search" onsubmit="return false">
+            <label for="hp-q">Cari perkhidmatan <span>/ Search services</span></label>
+            <div class="search-row"><input id="hp-q" class="input" placeholder="Contoh: perbaharui lesen perniagaan" autocomplete="off"><button class="btn" type="submit"><svg class="ico"><use href="#i-search"/></svg>Cari</button></div>
+          </form>
+          <div class="chips"><span>Popular:</span><a href="#h-lay">Cukai tanah</a><a href="#h-lay">Lesen perniagaan</a><a href="#h-lay">Bantuan baja padi</a></div>
+        </div>
+      </div>
+      <div class="hp-body">
+        <div>
+          <h2>Kategori</h2><p class="en">Browse by category</p>
+          <ul class="cats">
+            <li><a href="#h-lay"><span class="denom" style="background:var(--biru)"><svg class="g" aria-hidden="true"><use href="#ros-s"/></svg></span><span class="nm">Identiti &amp; Dokumen</span><span class="ct">14</span></a></li>
+            <li><a href="#h-lay"><span class="denom" style="background:var(--merah)"><svg class="g" aria-hidden="true"><use href="#ros-s"/></svg></span><span class="nm">Lesen &amp; Permit</span><span class="ct">22</span></a></li>
+            <li><a href="#h-lay"><span class="denom" style="background:var(--ungu)"><svg class="g" aria-hidden="true"><use href="#ros-s"/></svg></span><span class="nm">Cukai &amp; Hasil</span><span class="ct">9</span></a></li>
+            <li><a href="#h-lay"><span class="denom" style="background:var(--hijau)"><svg class="g" aria-hidden="true"><use href="#ros-s"/></svg></span><span class="nm">Pertanian &amp; Perikanan</span><span class="ct">11</span></a></li>
+            <li><a href="#h-lay"><span class="denom" style="background:var(--emas)"><svg class="g" aria-hidden="true" style="color:rgba(21,23,28,.4)"><use href="#ros-s"/></svg></span><span class="nm">Pendidikan &amp; Biasiswa</span><span class="ct">8</span></a></li>
+            <li><a href="#h-lay"><span class="denom" style="background:var(--nila)"><svg class="g" aria-hidden="true"><use href="#ros-s"/></svg></span><span class="nm">Kesihatan &amp; Kebajikan</span><span class="ct">17</span></a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Perkhidmatan popular</h2><p class="en">Popular services</p>
+          <ul class="svc">
+            <li><a href="#h-lay"><span class="bar" style="background:var(--merah)"></span><span class="t">Perbaharui lesen perniagaan</span><svg class="ico"><use href="#i-chev"/></svg><span class="d">Renew a business licence · PBT</span></a></li>
+            <li><a href="#h-lay"><span class="bar" style="background:var(--ungu)"></span><span class="t">Bayar cukai tanah</span><svg class="ico"><use href="#i-chev"/></svg><span class="d">Pay quit rent · Pejabat Tanah</span></a></li>
+            <li><a href="#h-lay"><span class="bar" style="background:var(--hijau)"></span><span class="t">Mohon bantuan baja padi</span><svg class="ico"><use href="#i-chev"/></svg><span class="d">Padi fertiliser aid</span></a></li>
+            <li><a href="#h-lay"><span class="bar" style="background:var(--biru)"></span><span class="t">Ganti MyKad hilang</span><svg class="ico"><use href="#i-chev"/></svg><span class="d">Replace a lost MyKad</span></a></li>
+            <li><a href="#h-lay"><span class="bar" style="background:var(--emas)"></span><span class="t">Semak status biasiswa</span><svg class="ico"><use href="#i-chev"/></svg><span class="d">Check a scholarship application</span></a></li>
+            <li><a href="#h-lay"><span class="bar" style="background:var(--nila)"></span><span class="t">Daftar bantuan warga emas</span><svg class="ico"><use href="#i-chev"/></svg><span class="d">Register for elderly aid</span></a></li>
+          </ul>
+        </div>
+        <aside class="notice" aria-labelledby="hp-n">
+          <svg class="g hem-bar" aria-hidden="true" preserveAspectRatio="xMinYMid slice"><use href="#hem"/></svg>
+          <span class="tag info"><svg class="ico"><use href="#i-info"/></svg>Notis</span>
+          <h3 id="hp-n">Bayaran FPX tidak tersedia pada 14 Disember, 1.00 hingga 3.00 pagi</h3>
+          <p class="meta"><svg class="ico" style="width:16px;height:16px"><use href="#i-cal"/></svg>2 Disember 2026</p>
+          <p>Kerja penyelenggaraan berjadual. Bayaran kad dan DuitNow QR berjalan seperti biasa. <i style="color:var(--ink-2)">FPX is down for planned maintenance; card and DuitNow QR are unaffected.</i></p>
+          <a class="more" href="#h-lay">Baca notis penuh<svg class="ico" style="width:16px;height:16px"><use href="#i-chev"/></svg></a>
+          <p style="margin-top:20px"><span class="sample">Data contoh / Sample data</span></p>
+        </aside>
+      </div>
+    </div></div>
+  </div>
+  <div class="layout-cap"><span><b>Laman utama.</b> Plat nota di belakang tajuk dan carian; tingkap tera air di kanan; kategori dikunci warna seperti nilai wang.</span><span>Comfortable · 44–56px controls · 16–19px body</span></div>
+
+  <!-- Payment -->
+  <div class="phones" style="margin-top:64px">
+    <div class="phone" aria-label="Skrin telefon: semak bayaran">
+      <div class="phone-screen">
+        <div class="status-bar" aria-hidden="true"><span class="tnum">9:41</span><svg viewBox="0 0 56 12"><g fill="#F4F1E8"><rect x="0" y="7" width="3" height="5" rx="1"/><rect x="5" y="5" width="3" height="7" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="1" width="3" height="11" rx="1"/><rect x="32" y="1" width="20" height="10" rx="2.5" fill="none" stroke="#F4F1E8"/><rect x="34" y="3" width="14" height="6" rx="1"/><rect x="53" y="4" width="2" height="4" rx="1"/></g></svg></div>
+        <div class="ph-hdr"><span class="lockup"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#mark" class="m-dark"/></svg><span class="wordmark">ftds</span></span><span class="lang"><b>BM</b> / EN</span></div>
+        <svg class="g hem-bar" style="height:8px;color:var(--emas);background:var(--deep)" aria-hidden="true" preserveAspectRatio="xMinYMid slice"><use href="#hem"/></svg>
+        <div class="pay">
+          <a class="back" href="#h-lay"><svg class="ico"><use href="#i-back"/></svg>Kembali</a>
+          <h1>Semak bayaran anda</h1>
+          <p class="en">Review your payment</p>
+          <div class="bill">
+            <dl class="bill-top" style="margin:0">
+              <div><dt>Bayar kepada · Pay to</dt><dd>Jabatan Akauntan Negara Malaysia</dd></div>
+              <div><dt>Rujukan bil · Bill reference</dt><dd class="ref">BIL-2026-008812</dd></div>
+            </dl>
+            <table aria-label="Butiran bayaran">
+              <tr><td>Fi pembaharuan lesen<small>Licence renewal fee</small></td><td class="amt">RM 1,500.00</td></tr>
+              <tr><td>Caj pembaharuan lewat<small>Late renewal charge</small></td><td class="amt">RM 50.00</td></tr>
+              <tr><td>Fi bayaran dalam talian<small>Online payment fee</small></td><td class="amt">RM 1.00</td></tr>
+              <tr class="hemrow"><td colspan="2"><svg class="g hem-bar" aria-hidden="true" preserveAspectRatio="xMinYMid slice"><use href="#hem"/></svg></td></tr>
+              <tr class="total"><td>Jumlah<small>Total</small></td><td class="amt">RM 1,551.00</td></tr>
+            </table>
+          </div>
+          <fieldset class="methods">
+            <legend>Kaedah pembayaran<span>Payment method</span></legend>
+            <label class="opt on"><input type="radio" name="pm" checked><span class="nm">FPX<small>Perbankan dalam talian · Online banking</small></span><svg class="ico"><use href="#i-bank"/></svg></label>
+            <label class="opt"><input type="radio" name="pm"><span class="nm">Kad debit atau kredit<small>Debit or credit card</small></span><svg class="ico"><use href="#i-card"/></svg></label>
+            <label class="opt"><input type="radio" name="pm"><span class="nm">DuitNow QR<small>Imbas dengan aplikasi bank · Scan with your bank app</small></span><svg class="ico"><use href="#i-qr"/></svg></label>
+          </fieldset>
+          <p class="secure"><svg class="ico"><use href="#i-lock"/></svg><span>Anda akan dibawa ke laman bank anda untuk mengesahkan bayaran. <i>You'll confirm on your bank's page.</i></span></p>
+          <div class="cta"><button class="btn block" type="button">Bayar RM 1,551.00</button><p style="margin-top:12px;text-align:center"><span class="sample">Data contoh / Sample data</span></p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="phone" aria-label="Skrin telefon: bayaran berjaya">
+      <div class="phone-screen">
+        <div class="status-bar" aria-hidden="true"><span class="tnum">9:43</span><svg viewBox="0 0 56 12"><g fill="#F4F1E8"><rect x="0" y="7" width="3" height="5" rx="1"/><rect x="5" y="5" width="3" height="7" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="1" width="3" height="11" rx="1"/><rect x="32" y="1" width="20" height="10" rx="2.5" fill="none" stroke="#F4F1E8"/><rect x="34" y="3" width="14" height="6" rx="1"/><rect x="53" y="4" width="2" height="4" rx="1"/></g></svg></div>
+        <div class="ph-hdr"><span class="lockup"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#mark" class="m-dark"/></svg><span class="wordmark">ftds</span></span><span class="lang"><b>BM</b> / EN</span></div>
+        <svg class="g hem-bar" style="height:8px;color:var(--emas);background:var(--deep)" aria-hidden="true" preserveAspectRatio="xMinYMid slice"><use href="#hem"/></svg>
+        <div class="pay done">
+          <div class="seal" aria-hidden="true"><svg class="g"><use href="#ros-s"/></svg><span class="core"><svg class="ico"><use href="#i-check"/></svg></span></div>
+          <h1>Bayaran berjaya</h1>
+          <p class="en">Payment successful</p>
+          <p style="text-align:center;margin-top:14px;font-size:17px">Resit telah dihantar ke <b>a••••@gmail.com</b>.</p>
+          <dl class="receipt">
+            <div><dt>Amaun · Amount</dt><dd style="font-size:19px">RM 1,551.00</dd></div>
+            <div><dt>Kepada · To</dt><dd style="font-weight:400">Jabatan Akauntan Negara Malaysia</dd></div>
+            <div><dt>Rujukan bil</dt><dd>BIL-2026-008812</dd></div>
+            <div><dt>No. resit</dt><dd>FTDS-R-26-0412097</dd></div>
+            <div><dt>Tarikh</dt><dd style="font-weight:400">3 Dis 2026, 9:43 pagi</dd></div>
+            <div><dt>Kaedah</dt><dd style="font-weight:400">FPX</dd></div>
+          </dl>
+          <div class="acts">
+            <a class="btn block" href="#h-lay"><svg class="ico"><use href="#i-dl"/></svg>Muat turun resit (PDF)</a>
+            <a class="btn sec block" href="#h-lay">Kembali ke laman utama</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="phone-notes">
+      <div><h3>Satu kelim, di atas jumlah sahaja</h3><p>The only guilloché on the review screen is one hem above the total: the eye lands on the number that matters.</p></div>
+      <div><h3>Meterai, bukan konfeti</h3><p>Success is a small rosette seal in Hijau Nota around a tick. It feels stamped and official, not celebratory.</p></div>
+      <div><h3>Selesa: 44px ke atas</h3><p>Every control is 44px or taller; body 16px; amounts in tabular figures so the column lines up to the sen.</p></div>
+    </div>
+  </div>
+
+  <!-- Officer queue -->
+  <div class="frame" style="margin-top:64px">
+    <div class="frame-bar"><span class="url"><svg class="ico"><use href="#i-lock"/></svg>ftds.contoh / meja-kes</span><span>Baris kes · Officer case queue · compact · 1440</span></div>
+    <div class="screen-wrap"><div class="screen q">
+      <header class="hdr quiet">
+        <div class="hdr-row">
+          <span class="lockup"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#mark" class="m-dark"/></svg><span class="wordmark">ftds</span><span class="sub">Meja kes · PBT Kota Kinabalu</span></span>
+          <nav aria-label="Pegawai (contoh)"><a href="#h-lay" aria-current="page">Kes</a><a href="#h-lay">Laporan</a><a href="#h-lay">Tetapan</a></nav>
+          <a class="btn-hdr" href="#h-lay"><svg class="ico" style="width:16px;height:16px"><use href="#i-user"/></svg>Pn. Rosnah</a>
+        </div>
+        <div class="micro-under" aria-hidden="true"><span class="micro micro-rule" data-micro="FTDS · MEJA KES · CASE DESK · "></span></div>
+      </header>
+      <div class="q-shell">
+        <nav class="q-side" aria-label="Baris">
+          <a href="#h-lay" aria-current="page"><svg class="ico" style="width:16px;height:16px"><use href="#i-inbox"/></svg>Semua kes<span class="n">128</span></a>
+          <a href="#h-lay"><svg class="ico" style="width:16px;height:16px"><use href="#i-clock"/></svg>Menunggu<span class="n">41</span></a>
+          <a href="#h-lay"><svg class="ico" style="width:16px;height:16px"><use href="#i-info"/></svg>Perlu maklumat<span class="n">12</span></a>
+          <a href="#h-lay"><svg class="ico" style="width:16px;height:16px"><use href="#i-okc"/></svg>Berjaya<span class="n">63</span></a>
+          <a href="#h-lay"><svg class="ico" style="width:16px;height:16px"><use href="#i-xc"/></svg>Ditolak<span class="n">12</span></a>
+          <p class="grp">Kategori</p>
+          <a href="#h-lay"><span class="key" style="background:var(--merah)"></span>Lesen &amp; Permit<span class="n">58</span></a>
+          <a href="#h-lay"><span class="key" style="background:var(--ungu)"></span>Cukai &amp; Hasil<span class="n">39</span></a>
+          <a href="#h-lay"><span class="key" style="background:var(--hijau)"></span>Pertanian<span class="n">31</span></a>
+        </nav>
+        <div class="q-main">
+          <div class="q-top">
+            <h1>Baris kes<span>Case queue</span></h1>
+            <span class="sample">Data contoh / Sample data</span>
+          </div>
+          <div class="q-filters">
+            <div class="fld"><label for="q-s">Cari</label><span class="srch"><svg class="ico"><use href="#i-search"/></svg><input id="q-s" class="input" placeholder="ID kes atau nama pemohon"></span></div>
+            <div class="fld"><label>Status</label><span class="select">Semua status<svg class="ico"><use href="#i-chev"/></svg></span></div>
+            <div class="fld"><label>Perkhidmatan</label><span class="select">Semua perkhidmatan<svg class="ico"><use href="#i-chev"/></svg></span></div>
+            <div class="fld"><label>Dihantar</label><span class="select" style="min-width:190px"><span class="tnum">25 Nov – 3 Dis 2026</span><svg class="ico" style="transform:none"><use href="#i-cal"/></svg></span></div>
+            <button class="btn sec" type="button"><svg class="ico" style="width:16px;height:16px"><use href="#i-filter"/></svg>Tapis</button>
+          </div>
+          <div class="q-bulk"><span class="cb on"><svg class="ico"><use href="#i-check"/></svg></span><span><b>1 kes dipilih</b> · KES-26-04121</span><button class="btn" type="button">Luluskan</button><button class="btn sec" type="button">Minta maklumat</button><span class="sp">Memaparkan 1–8 daripada 128</span></div>
+          <table class="cases">
+            <thead><tr><th style="width:28px"><span class="cb"></span></th><th>ID kes</th><th>Pemohon</th><th>Perkhidmatan</th><th>Dihantar</th><th>Status</th><th class="num">Amaun (RM)</th></tr></thead>
+            <tbody>
+              <tr class="sel" aria-selected="true"><td><span class="cb on"><svg class="ico"><use href="#i-check"/></svg></span></td><td class="id"><a href="#h-lay">KES-26-04121</a></td><td>Nur Aisyah binti Rahman</td><td><span class="svc-cell"><span class="key" style="background:var(--merah)"></span>Pembaharuan lesen perniagaan</span></td><td class="tnum">3 Dis 2026</td><td><span class="tag warn"><svg class="ico"><use href="#i-clock"/></svg>Menunggu</span></td><td class="num">1,551.00</td></tr>
+              <tr><td><span class="cb"></span></td><td class="id"><a href="#h-lay">KES-26-04118</a></td><td>Tan Wei Ming</td><td><span class="svc-cell"><span class="key" style="background:var(--merah)"></span>Permit papan iklan</span></td><td class="tnum">2 Dis 2026</td><td><span class="tag info"><svg class="ico"><use href="#i-info"/></svg>Maklumat</span></td><td class="num">320.00</td></tr>
+              <tr><td><span class="cb"></span></td><td class="id"><a href="#h-lay">KES-26-04117</a></td><td>Juliana Gimbang</td><td><span class="svc-cell"><span class="key" style="background:var(--hijau)"></span>Bantuan baja padi</span></td><td class="tnum">2 Dis 2026</td><td><span class="tag ok"><svg class="ico"><use href="#i-okc"/></svg>Berjaya</span></td><td class="num">0.00</td></tr>
+              <tr><td><span class="cb"></span></td><td class="id"><a href="#h-lay">KES-26-04112</a></td><td>Jimmy anak Ngumbang</td><td><span class="svc-cell"><span class="key" style="background:var(--hijau)"></span>Lesen bot nelayan</span></td><td class="tnum">1 Dis 2026</td><td><span class="tag warn"><svg class="ico"><use href="#i-clock"/></svg>Menunggu</span></td><td class="num">45.00</td></tr>
+              <tr><td><span class="cb"></span></td><td class="id"><a href="#h-lay">KES-26-04109</a></td><td>Mohd Faizal bin Hashim</td><td><span class="svc-cell"><span class="key" style="background:var(--ungu)"></span>Cukai tanah</span></td><td class="tnum">30 Nov 2026</td><td><span class="tag bad"><svg class="ico"><use href="#i-xc"/></svg>Ditolak</span></td><td class="num">186.50</td></tr>
+              <tr><td><span class="cb"></span></td><td class="id"><a href="#h-lay">KES-26-04105</a></td><td>Rajeswari a/p Subramaniam</td><td><span class="svc-cell"><span class="key" style="background:var(--merah)"></span>Lesen penjaja</span></td><td class="tnum">29 Nov 2026</td><td><span class="tag ok"><svg class="ico"><use href="#i-okc"/></svg>Berjaya</span></td><td class="num">60.00</td></tr>
+              <tr><td><span class="cb"></span></td><td class="id"><a href="#h-lay">KES-26-04101</a></td><td>Lim Mei Ling</td><td><span class="svc-cell"><span class="key" style="background:var(--ungu)"></span>Cukai pintu</span></td><td class="tnum">28 Nov 2026</td><td><span class="tag warn"><svg class="ico"><use href="#i-clock"/></svg>Menunggu</span></td><td class="num">1,204.80</td></tr>
+              <tr><td><span class="cb"></span></td><td class="id"><a href="#h-lay">KES-26-04098</a></td><td>Arjun a/l Krishnan</td><td><span class="svc-cell"><span class="key" style="background:var(--merah)"></span>Permit papan iklan</span></td><td class="tnum">27 Nov 2026</td><td><span class="tag info"><svg class="ico"><use href="#i-info"/></svg>Maklumat</span></td><td class="num">120.00</td></tr>
+            </tbody>
+          </table>
+          <div class="q-foot"><span>Jumlah halaman ini: <b class="tnum" style="color:var(--ink)">RM 3,487.30</b></span><span class="pg"><a href="#h-lay" aria-label="Sebelum"><svg class="ico" style="width:14px;height:14px;transform:rotate(180deg)"><use href="#i-chev"/></svg></a><a href="#h-lay" aria-current="page">1</a><a href="#h-lay">2</a><a href="#h-lay">3</a><a href="#h-lay" aria-label="Seterusnya"><svg class="ico" style="width:14px;height:14px"><use href="#i-chev"/></svg></a></span></div>
+        </div>
+      </div>
+    </div></div>
+  </div>
+  <div class="layout-cap"><span><b>Baris kes.</b> Tiada guilloché: hanya mikroteks di bawah bar dan kunci warna 10px pada perkhidmatan. Baris terpilih ditanda dengan tona, bukan garis tepi.</span><span>Compact · 32px controls · 14px body · 13px labels</span></div>
+</section>
+
+<!-- ================= 8. FOCUS SHOTS ================= -->
+<section class="sec" aria-labelledby="h-shot">
+  <div class="sec-head">
+    <h2 id="h-shot">Lihat dekat <span class="en">Focus shots</span></h2>
+    <div class="bm-en">
+      <p>Komponen sebenar pada 2× hingga 2.6×. Ketepatan ialah keperibadian di sini.</p>
+      <p class="en">Real components at 2–2.6×. Here precision is the personality.</p>
+    </div>
+  </div>
+  <div class="shots">
+    <div class="shot s-btn">
+      <div class="stage"><div class="z2" style="display:grid;gap:18px;justify-items:center"><span class="btn">Bayar RM 1,551.00</span><span class="btn is-focus">Bayar RM 1,551.00</span></div></div>
+      <p class="lbl"><span><b>Butang utama</b> · rehat / fokus</span><span>Primary button, rest and focus · 2×</span></p>
+    </div>
+    <div class="shot s-input">
+      <div class="stage"><div class="z2" style="width:300px"><div class="field-l"><label for="z-ref">Nombor rujukan bil</label><span class="hint">Contoh: BIL-2026-000000</span><input id="z-ref" class="input is-focus tnum" value="BIL-2026-008812"></div></div></div>
+      <p class="lbl"><span><b>Cincin fokus pada input</b></span><span>Input focus: ink border, gold ring · 2×</span></p>
+    </div>
+    <div class="shot s-hdr">
+      <div class="stage dark" style="padding:0;align-content:center"><div class="z3" style="width:100%;background:var(--deep)"><div style="display:flex;align-items:center;gap:12px;padding:10px 12px 6px;color:var(--paper)"><svg width="36" height="36" viewBox="0 0 100 100" aria-hidden="true"><use href="#mark" class="m-dark"/></svg><span class="wordmark" style="font-size:26px">ftds</span></div><svg class="g hem-bar" style="color:var(--emas)" aria-hidden="true" preserveAspectRatio="xMinYMid slice"><use href="#hem"/></svg></div></div>
+      <p class="lbl"><span><b>Gabungan pengepala</b> · kelim emas</span><span>Header lockup and hem · 2.6×</span></p>
+    </div>
+    <div class="shot s-tags">
+      <div class="stage"><div class="z2 tags-stack"><span class="tag ok"><svg class="ico"><use href="#i-okc"/></svg>Berjaya</span><span class="tag warn"><svg class="ico"><use href="#i-clock"/></svg>Menunggu</span><span class="tag bad"><svg class="ico"><use href="#i-xc"/></svg>Ditolak</span><span class="tag info"><svg class="ico"><use href="#i-info"/></svg>Maklumat</span></div></div>
+      <p class="lbl"><span><b>Tag status</b> · ikon + perkataan</span><span>Status tags · 2×</span></p>
+    </div>
+    <div class="shot s-amt">
+      <div class="stage" style="position:relative;isolation:isolate">
+        <svg class="g" style="position:absolute;inset:0;width:100%;height:100%;color:var(--biru);opacity:.12;z-index:-1" aria-hidden="true"><use href="#field"/></svg>
+        <div class="amt-shot">
+          <p class="big"><small>RM</small>1,551<span class="c">.00</span></p>
+          <ul>
+            <li><b>Spectral 500, angka jadual dan berlapis.</b> Display amounts use tabular lining figures so totals never shift as they change.</li>
+            <li><b>Sen dalam kelabu dakwat.</b> Sen sit in muted ink, ringgit in full ink.</li>
+            <li><b>RM sebagai huruf kecil terangkat.</b> The currency is a raised small cap, never a symbol.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="lbl"><span><b>Amaun</b></span><span>Amount · display size</span></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ================= 9. CREDITS ================= -->
+<footer class="credits">
+  <svg class="g hem-bar" aria-hidden="true" preserveAspectRatio="xMinYMid slice"><use href="#hem"/></svg>
+  <div class="credits-in">
+    <div>
+      <h2>Kredit <span class="en">Credits</span></h2>
+      <p class="fonts">Huruf: Spectral dan Spectral SC (Production Type), Source Sans 3 (Adobe), kedua-dua SIL Open Font License, melalui Google Fonts. Guilloché, tanda dan ikon dilukis sebagai SVG untuk papan ini.</p>
+    </div>
+    <ol>
+      <li><b>Peniaga pasar, Kota Bharu</b> · Firdaus Roslan, <a href="https://unsplash.com/photos/woman-selling-fruits-at-the-market-7hd0gZtdeNU">Unsplash</a> · Unsplash Licence</li>
+      <li><b>Petani padi, Kota Belud</b> · CEphoto, Uwe Aranas / <a href="https://commons.wikimedia.org/wiki/File:KotaBelud_Sabah_Rice-Padi-05.jpg">Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Dipotong dan diwarnakan; adaptasi dikongsi di bawah lesen yang sama.</li>
+      <li><b>Nelayan, Semporna</b> · Marshall Ma, <a href="https://unsplash.com/photos/man-fishes-while-standing-on-a-small-boat-0HVoYsonSa8">Unsplash</a> · Unsplash Licence</li>
+      <li><b>Peniaga makanan, Kuala Lumpur</b> · Polina Kuzovkova, <a href="https://unsplash.com/photos/a-man-standing-in-front-of-a-table-filled-with-food-RA3o8fJl9UE">Unsplash</a> · Unsplash Licence</li>
+      <li><b>Rumah panjang Iban</b> · Gariey Sia, <a href="https://commons.wikimedia.org/wiki/File:Iban_longhouse.jpg">Wikimedia Commons</a> · Domain awam / Public domain</li>
+    </ol>
+    <p class="disclaimer"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#mark" class="m-dark"/></svg><span>Konsep arah jenama FTDS. Bukan jenama rasmi Kerajaan Malaysia.<span class="en">FTDS brand direction concept. Not an official Malaysian Government brand.</span></span></p>
+  </div>
+</footer>
+
+<script>
+/* microtext fill + fit the scaled screens to their frames */
+document.querySelectorAll('[data-micro]').forEach(function(el){el.textContent=el.dataset.micro.repeat(60)});
+function fit(){document.querySelectorAll('.screen-wrap').forEach(function(w){var z=Math.min(1,w.clientWidth/1440);w.firstElementChild.style.setProperty('--z',z.toFixed(3))})}
+fit();addEventListener('resize',fit);
+</script>
+</body>
+</html>
