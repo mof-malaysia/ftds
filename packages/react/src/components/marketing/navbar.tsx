@@ -99,13 +99,17 @@ const Navbar: FunctionComponent<NavbarProps> = ({
 
 Navbar.displayName = "Navbar";
 
-interface NavbarLogoProps extends ComponentProps<typeof Link> {
-  /** Your site's logo. Without it, the FTDS lockup (Mark and `ftds`) shows. */
-  src?: string;
-  /** The logo's alternative text. */
-  alt?: string;
+type NavbarLogoProps = ComponentProps<typeof Link> & {
   maxChars?: number;
-}
+} & (
+    | {
+        /** Your site's logo. Without it, the FTDS lockup (Mark and `ftds`) shows. */
+        src: string;
+        /** The logo's alternative text; `""` when the title beside it names the site. */
+        alt: string;
+      }
+    | { src?: undefined; alt?: undefined }
+  );
 
 const NavbarLogo: FunctionComponent<NavbarLogoProps> = ({
   src,
