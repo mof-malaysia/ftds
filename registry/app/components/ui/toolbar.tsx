@@ -39,8 +39,9 @@ import { cn, type WithClassName } from "@/lib/ftds/utils";
 
 const toolbar_cva = cva(
   [
-    "flex w-fit items-center gap-1",
-    "data-[orientation=vertical]:flex-col data-[orientation=vertical]:items-stretch",
+    // Wraps rather than overflowing a narrow screen
+    "flex w-fit max-w-full flex-wrap items-center gap-1",
+    "data-[orientation=vertical]:flex-col data-[orientation=vertical]:flex-nowrap data-[orientation=vertical]:items-stretch",
   ],
   {
     variants: {
