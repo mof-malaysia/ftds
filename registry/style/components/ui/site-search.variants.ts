@@ -4,9 +4,12 @@
  * installs this file as components/ui/site-search.variants.ts.
  */
 
-/** The field: a Dakwat stroke, joined to the button (DESIGN.md, Search). */
+/**
+ * The field: a Dakwat stroke (2px, 1px in compact like every field), joined to
+ * the button (DESIGN.md, Search).
+ */
 export const search_box_class =
-  "rounded-r-none border-2 border-r-0 border-txt-black-900 in-data-[density=compact]:border-2 in-data-[density=compact]:border-r-0";
+  "rounded-r-none border-r-0 border-txt-black-900 in-data-[density=compact]:border-r-0";
 
 /** The 56px search sets what you type at 19px. Goes on the field's box. */
 export const search_text_class =
