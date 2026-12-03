@@ -87,15 +87,26 @@ function family(
   return d;
 }
 
-/** The five-strand interlaced border, 12 units tall and `width` wide. */
-export const hemPath = (width = 1440) => hem(String(width));
-const hem = memo((width) => {
+/** The hem repeats every 36px, so it is drawn as one tile and tiled to any width. */
+export const hem_period = 36;
+
+/**
+ * One repeat of the five-strand interlaced border, `height` px tall. It runs
+ * 3px past each side of the tile, so the strands join without a seam.
+ */
+export const hemPath = (height = 12) => hem(String(height));
+const hem = memo((height) => {
+  const middle = Number(height) / 2;
+  const swing = (4.6 * Number(height)) / 12;
   let d = "";
   for (let k = 0; k < 5; k++) {
     d += line(
-      sample(Math.ceil(Number(width) / 3), (u) => {
-        const x = u * Number(width);
-        return [x, 6 + 4.6 * Math.sin((TAU * x) / 36 + (k * TAU) / 5)];
+      sample((hem_period + 6) / 3, (u) => {
+        const x = u * (hem_period + 6) - 3;
+        return [
+          x,
+          middle + swing * Math.sin((TAU * x) / hem_period + (k * TAU) / 5),
+        ];
       }),
       1,
     );

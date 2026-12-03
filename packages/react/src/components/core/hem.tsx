@@ -1,6 +1,7 @@
-import { ComponentProps, forwardRef } from "react";
+import { ComponentProps, forwardRef, useId } from "react";
 import {
   guilloche_class,
+  hem_period,
   hemPath,
 } from "@mof-malaysia/ftds-style/variants/guilloche";
 import { cn } from "../../utils";
@@ -20,21 +21,31 @@ interface HemProps extends Omit<ComponentProps<"svg">, "children" | "height"> {
 }
 
 const Hem = forwardRef<SVGSVGElement, HemProps>(
-  ({ height = 12, className, ...props }, ref) => (
-    <svg
-      ref={ref}
-      width="100%"
-      height={height}
-      viewBox="0 0 1440 12"
-      preserveAspectRatio="xMinYMid slice"
-      aria-hidden
-      focusable="false"
-      className={cn(guilloche_class, "block w-full shrink-0", className)}
-      {...props}
-    >
-      <path d={hemPath()} />
-    </svg>
-  ),
+  ({ height = 12, className, ...props }, ref) => {
+    // A pattern, not a stretched viewBox: the strands keep their size at any width
+    const id = `hem-${useId().replace(/[^\w-]/g, "")}`;
+    return (
+      <svg
+        ref={ref}
+        width="100%"
+        height={height}
+        aria-hidden
+        focusable="false"
+        className={cn(guilloche_class, "block w-full shrink-0", className)}
+        {...props}
+      >
+        <pattern
+          id={id}
+          width={hem_period}
+          height={height}
+          patternUnits="userSpaceOnUse"
+        >
+          <path d={hemPath(height)} />
+        </pattern>
+        <rect width="100%" height="100%" fill={`url(#${id})`} stroke="none" />
+      </svg>
+    );
+  },
 );
 Hem.displayName = "Hem";
 

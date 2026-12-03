@@ -31,6 +31,29 @@ for (const [id, hairline] of [
   });
 }
 
+// A stretched drawing would lengthen the waves and cut off the crests
+for (const [id, height] of [
+  ["core-hem--default", 12],
+  ["core-hem--bill", 10],
+  ["core-hem--notice", 8],
+] as const) {
+  test(`${id}: keeps its size on a wide screen`, async ({ page }) => {
+    await page.setViewportSize({ width: 2560, height: 400 });
+    await openStory(page, id);
+    const hem = page.locator("#storybook-root > svg");
+    await expect(hem).not.toHaveAttribute("viewBox", /./);
+    const tile = hem.locator("pattern");
+    await expect(tile).toHaveAttribute("width", "36");
+    await expect(tile).toHaveAttribute("height", String(height));
+    const strands = await tile.locator("path").evaluate((path) => {
+      const box = (path as SVGPathElement).getBBox();
+      return [box.y, box.y + box.height];
+    });
+    expect(strands[0]).toBeGreaterThanOrEqual(0.5);
+    expect(strands[1]).toBeLessThanOrEqual(height - 0.5);
+  });
+}
+
 test("microtext: cannot be selected", async ({ page }) => {
   await openStory(page, "core-microtext--default");
   await expect(page.locator("#storybook-root > *").first()).toHaveCSS(

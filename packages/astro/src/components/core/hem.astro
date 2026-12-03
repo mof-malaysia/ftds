@@ -1,7 +1,7 @@
 ---
 import type { HTMLAttributes } from "astro/types";
-import { cn } from "@/lib/ftds/utils";
-import { guilloche_class, hemPath } from "@mof-malaysia/ftds-style/variants/guilloche";
+import { cn, uniqueId } from "@/lib/ftds/utils";
+import { guilloche_class, hem_period, hemPath } from "@mof-malaysia/ftds-style/variants/guilloche";
 
 /**
  * Hem is the five-strand guilloché border: 12px in Emas under the public
@@ -19,17 +19,20 @@ type Props = Omit<HTMLAttributes<"svg">, "class" | "height"> & {
 };
 
 const { height = 12, class: className, ...props } = Astro.props;
+// A pattern, not a stretched viewBox: the strands keep their size at any width
+const id = uniqueId("hem");
 ---
 
 <svg
   width="100%"
   height={height}
-  viewBox="0 0 1440 12"
-  preserveAspectRatio="xMinYMid slice"
   aria-hidden="true"
   focusable="false"
   class={cn(guilloche_class, "block w-full shrink-0", className)}
   {...props}
 >
-  <path d={hemPath()} />
+  <pattern id={id} width={hem_period} height={height} patternUnits="userSpaceOnUse">
+    <path d={hemPath(height)} />
+  </pattern>
+  <rect width="100%" height="100%" fill={`url(#${id})`} stroke="none" />
 </svg>
