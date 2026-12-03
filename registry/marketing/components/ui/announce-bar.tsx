@@ -27,8 +27,8 @@ const AnnounceBar: ForwardRefExoticComponent<AnnounceBarProps> = forwardRef(
       <div
         ref={ref}
         className={cn(
-          "mx-[18px] flex flex-row gap-2 py-2 md:mx-6",
-          border && "border-otl-gray-200 border-b",
+          "bg-bg-primary-100 text-bg-primary-600 mx-[18px] my-2 flex flex-row gap-2 rounded-md px-3 py-2 md:mx-6",
+          border && "border-otl-primary-200 border",
           className,
         )}
         {...props}
@@ -47,7 +47,7 @@ const AnnounceBarDescription: ForwardRefExoticComponent<ComponentProps<"div">> =
       <div
         ref={ref}
         className={cn(
-          "text-txt-black-700 font-body text-content flex min-h-[28px] items-center",
+          "font-body text-content flex min-h-[28px] items-center",
           className,
         )}
         {...props}

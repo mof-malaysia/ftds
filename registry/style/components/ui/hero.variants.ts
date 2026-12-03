@@ -13,7 +13,7 @@ import { cva } from "class-variance-authority";
 
 type Layout = "stacked" | "split" | "image";
 type Align = "start" | "center";
-type Tone = "paper" | "well" | "primary";
+type Tone = "paper" | "well" | "primary" | "plate";
 
 /**
  * The layout and alignment a hero renders with. Without media it is always
@@ -72,6 +72,7 @@ export const content_cva = cva("flex flex-col items-start gap-6", {
       paper: "",
       well: "",
       primary: "",
+      plate: "",
     },
   },
   compoundVariants: [
@@ -132,6 +133,37 @@ export const secondary_action = (tone: Tone, layout: Layout) => {
       paper: { variant: "default-outline", class: undefined },
       well: { variant: "primary-ghost", class: undefined },
       primary: { variant: "default-ghost", class: "hover:bg-bg-raised" },
+      plate: { variant: "default-outline", class: undefined },
     } as const
   )[surface];
 };
+
+/*
+ * `tone="plate"`: the front door's note plate. A Kad block with a Garis edge, a
+ * guilloché field fading in from the right third, one rosette and the
+ * watermark window. The text keeps to the left 60%, so nothing sits behind it.
+ */
+
+/** The band around the plate. */
+export const plate_band_class = "px-4 pt-7 pb-2 md:px-6";
+
+export const plate_class =
+  "relative isolate mx-auto flex w-full max-w-[1280px] flex-col overflow-hidden rounded-lg border border-otl-gray-200 bg-bg-white lg:min-h-[min(41.6vw,520px)] lg:justify-center";
+
+export const plate_content_cva = cva(
+  "flex flex-col items-start gap-6 px-5 py-8 md:max-w-[60%] md:p-12 lg:p-16",
+  {
+    variants: {
+      align: { start: "", center: "" },
+    },
+  },
+);
+
+export const plate_field_class =
+  "pointer-events-none absolute inset-0 -z-10 size-full text-brand-line opacity-40 [mask-image:linear-gradient(to_right,transparent_0_60%,#000)] max-md:hidden";
+
+export const plate_rosette_class =
+  "pointer-events-none absolute top-1/2 -right-[12%] -z-10 h-auto w-[48%] -translate-y-1/2 text-brand-line opacity-45 max-md:hidden";
+
+export const plate_watermark_class =
+  "pointer-events-none self-center max-md:-mt-10 max-md:-mb-6 max-md:scale-75 md:absolute md:top-1/2 md:right-[8%] md:-translate-y-1/2";

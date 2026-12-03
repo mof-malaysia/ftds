@@ -49,7 +49,7 @@ import Button from "@/components/ui/button.astro";
 - `title` is the page's only `h1`, and the section is labelled by it. Don't add another `h1`.
 - Without media the hero is `stacked` (left aligned, or centred with `align="center"`). With media it defaults to `split`: text and media side by side on desktop, `mediaPosition` picks the side, media last on mobile.
 - `layout="image"` fills the band with the picture and keeps the text on a solid panel over it, so contrast never depends on the photo; on mobile the picture sits above the text. It is usually the page's largest paint: give the `<img>` a `srcset` with `sizes="100vw"` and `fetchpriority="high"`, and don't lazy-load it.
-- `tone` is `paper` (default), `well` or `primary` (the primary wash). On `image` it colours the panel. There is no solid blue band and no gradient.
+- `tone` is `paper` (default), `well`, `primary` (the primary wash) or `plate`, the front door's note plate with its guilloché, rosette and watermark window; a plate ignores the `media` slot. On `image` it colours the panel. There is no solid blue band and no gradient.
 - One filled blue button per hero: the primary action. If you fill the `actions` slot, keep the secondary action tonal or ghost, never filled.
 - Give decorative images `alt=""`. Put the reassurance a nervous user needs (how long it takes, what to have ready) in `footnote`.
 - Templates in `packages/astro/src/templates` that use it: `agency-home.astro`, `service-landing.astro` and `campaign.astro`.

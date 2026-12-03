@@ -93,7 +93,7 @@ const hasNote = Boolean(note) || Astro.slots.has("note");
   <div class={cn("grid grid-cols-1 gap-4 md:gap-6", lists.length > 1 && "lg:grid-cols-2")}>
     {
       lists.map(({ title, items, Icon, iconClass }) => (
-        <div class="bg-bg-white flex flex-col gap-4 rounded-lg p-surface">
+        <div class="bg-bg-white border border-otl-gray-200 flex flex-col gap-4 rounded-lg p-surface">
           <h3 class="text-txt-black-900 text-subtitle">{title}</h3>
           <ul class="flex flex-col gap-3">
             {items.map((item) => (

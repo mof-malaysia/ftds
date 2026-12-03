@@ -52,7 +52,7 @@ export const stretched_link_class =
 export const link_list_cva = cva("", {
   variants: {
     layout: {
-      list: "bg-bg-white flex flex-col rounded-lg px-6",
+      list: "bg-bg-white border border-otl-gray-200 flex flex-col rounded-lg px-6",
       cards: "grid grid-cols-1 gap-4 md:grid-cols-2 md:gap-6 lg:grid-cols-3",
     },
   },
@@ -63,7 +63,7 @@ export const link_item_cva = cva("flex gap-4 rounded-sm", {
   variants: {
     layout: {
       list: "border-otl-gray-200 items-start border-b py-5 last:border-b-0",
-      cards: "bg-bg-white rounded-lg p-surface",
+      cards: "bg-bg-white border border-otl-gray-200 rounded-lg p-surface",
     },
   },
   defaultVariants: { layout: "list" },
@@ -73,14 +73,14 @@ export const link_item_cva = cva("flex gap-4 rounded-sm", {
 export const link_chip_class =
   "text-txt-primary group-hover:bg-bg-washed flex size-10 shrink-0 items-center justify-center rounded-md transition-colors duration-150 motion-reduce:transition-none [&_svg]:size-5";
 
-/** An icon in a primary-wash circle. The icon is sized by the badge. */
+/** A plain icon in Biru Nota. The icon is sized by the badge. */
 export const icon_badge_cva = cva(
-  "bg-bg-primary-50 text-txt-primary flex shrink-0 items-center justify-center rounded-full",
+  "text-bg-primary-600 flex w-fit shrink-0 items-center justify-center",
   {
     variants: {
       size: {
-        medium: "size-10 [&_svg]:size-5",
-        large: "size-12 [&_svg]:size-6",
+        medium: "[&_svg]:size-5",
+        large: "[&_svg]:size-6",
       },
     },
     defaultVariants: { size: "large" },

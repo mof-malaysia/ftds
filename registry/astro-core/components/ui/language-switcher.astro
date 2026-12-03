@@ -67,7 +67,7 @@ const names: Record<Lang, { short: string; full: string }> = {
   class={cn("font-body flex items-center gap-1", className)}
   {...props}
 >
-  {!hideIcon && <Globe class="text-txt-black-500 size-4 shrink-0" aria-hidden="true" />}
+  {!hideIcon && <Globe class="text-txt-black-500 in-data-[surface=brand]:text-txt-on-brand/80 size-4 shrink-0" aria-hidden="true" />}
   <ul class="flex items-center gap-0.5">
     {
       locales.map((locale) => {
@@ -84,8 +84,8 @@ const names: Record<Lang, { short: string; full: string }> = {
                 "control-sm text-label-sm focus-ring inline-flex items-center rounded-md px-2 font-semibold",
                 "transition-colors motion-reduce:transition-none",
                 active
-                  ? "bg-bg-washed-active text-txt-black-900"
-                  : "text-txt-black-700 hover:bg-bg-washed-active hover:text-txt-black-900",
+                  ? "bg-bg-washed-active text-txt-black-900 in-data-[surface=brand]:bg-txt-on-brand/15 in-data-[surface=brand]:text-txt-on-brand"
+                  : "text-txt-black-700 hover:bg-bg-washed-active hover:text-txt-black-900 in-data-[surface=brand]:text-txt-on-brand/80 in-data-[surface=brand]:hover:bg-txt-on-brand/10 in-data-[surface=brand]:hover:text-txt-on-brand",
               )}
             >
               {locale.label ?? names[locale.code].short}

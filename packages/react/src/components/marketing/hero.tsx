@@ -18,9 +18,21 @@ import {
   content_cva,
   description_cva,
   media_cva,
+  plate_band_class,
+  plate_class,
+  plate_content_cva,
+  plate_field_class,
+  plate_rosette_class,
+  plate_watermark_class,
   resolve_layout,
   secondary_action,
 } from "@mof-malaysia/ftds-style/variants/hero";
+import {
+  fieldPaths,
+  guilloche_class,
+} from "@mof-malaysia/ftds-style/variants/guilloche";
+import { Rosette } from "../core/rosette";
+import { Watermark } from "../core/watermark";
 
 /**
  * Hero is the opening section of an agency or landing page: an optional
@@ -32,8 +44,10 @@ import {
  * the side) and `image` (the media fills the band and the text sits on a
  * solid panel over it, so it stays readable on any photo; on mobile the
  * picture is above the text). `align="center"` centres a stacked hero.
- * `tone` sets the band: Paper (default), Well, or `primary`, the primary
- * wash. No gradients.
+ * `tone` sets the band: Paper (default), Well, `primary` (the primary wash) or
+ * `plate`, the front door's note plate: guilloché fading in from the right, a
+ * rosette and the watermark window, with the text clear of all three. A plate
+ * is text only; it ignores `media`.
  *
  * In `image` the picture is usually the page's largest paint: give it a
  * `srcset` with `sizes="100vw"`, `fetchpriority="high"`, and don't lazy-load
@@ -73,8 +87,11 @@ interface HeroProps extends Omit<ComponentProps<"section">, "title"> {
   align?: "start" | "center";
   /** Side of the media in a split hero on desktop. Defaults to `"right"`. */
   mediaPosition?: "left" | "right";
-  /** Band: Paper (default), Well, or the primary wash. On `image`, the panel's colour. */
-  tone?: "paper" | "well" | "primary";
+  /**
+   * Band: Paper (default), Well, the primary wash, or the note `plate`. On
+   * `image`, the panel's colour.
+   */
+  tone?: "paper" | "well" | "primary" | "plate";
 }
 
 const Hero: ForwardRefExoticComponent<HeroProps & RefAttributes<HTMLElement>> =
@@ -99,8 +116,9 @@ const Hero: ForwardRefExoticComponent<HeroProps & RefAttributes<HTMLElement>> =
       ref,
     ) => {
       const titleId = useId();
+      const plate = tone === "plate";
       const { layout, align } = resolve_layout(
-        Boolean(media),
+        Boolean(media) && !plate,
         layoutProp,
         alignProp,
       );
@@ -110,12 +128,38 @@ const Hero: ForwardRefExoticComponent<HeroProps & RefAttributes<HTMLElement>> =
         <section
           ref={ref}
           aria-labelledby={titleId}
-          className={cn(band_cva({ tone }), band_class, className)}
+          className={cn(
+            band_cva({ tone: plate ? "paper" : tone }),
+            plate ? plate_band_class : band_class,
+            className,
+          )}
           {...props}
         >
-          <div className={container_cva({ layout })}>
+          <div className={plate ? plate_class : container_cva({ layout })}>
+            {plate && (
+              <>
+                <svg
+                  viewBox="0 0 1600 640"
+                  preserveAspectRatio="xMidYMid slice"
+                  aria-hidden
+                  focusable="false"
+                  className={cn(guilloche_class, plate_field_class)}
+                >
+                  <path d={fieldPaths()} />
+                </svg>
+                <Rosette className={plate_rosette_class} />
+              </>
+            )}
             <div
-              className={content_cva({ layout, align, mediaPosition, tone })}
+              className={
+                plate
+                  ? cn(
+                      plate_content_cva({ align }),
+                      content_cva({ layout, align, mediaPosition, tone }),
+                      "max-w-none md:max-w-[60%]",
+                    )
+                  : content_cva({ layout, align, mediaPosition, tone })
+              }
             >
               {eyebrow &&
                 (typeof eyebrow === "string" ? (
@@ -128,7 +172,10 @@ const Hero: ForwardRefExoticComponent<HeroProps & RefAttributes<HTMLElement>> =
               <div className="flex flex-col gap-4">
                 <h1
                   id={titleId}
-                  className="text-txt-black-900 text-heading-sm md:text-heading-md lg:text-heading-lg font-semibold tracking-[-0.02em] text-balance"
+                  className={cn(
+                    "text-txt-black-900 text-headline text-balance",
+                    plate && "md:text-display",
+                  )}
                 >
                   {title}
                 </h1>
@@ -152,7 +199,8 @@ const Hero: ForwardRefExoticComponent<HeroProps & RefAttributes<HTMLElement>> =
               )}
               {children}
             </div>
-            {Boolean(media) && (
+            {plate && <Watermark className={plate_watermark_class} />}
+            {Boolean(media) && !plate && (
               <div className={media_cva({ layout })}>{media}</div>
             )}
           </div>

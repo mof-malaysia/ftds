@@ -1,6 +1,10 @@
 "use client";
 
 import {
+  search_box_class,
+  search_text_class,
+} from "@/components/ui/site-search.variants";
+import {
   ComponentProps,
   FormEvent,
   forwardRef,
@@ -50,7 +54,7 @@ interface SiteSearchProps extends Omit<
   ComponentProps<"form">,
   "onSubmit" | "children"
 > {
-  /** Field and button size, relative to density. `large` suits a hero. @default "medium" */
+  /** Field and button size, relative to density. `large` suits a hero. @default "large" */
   size?: "small" | "medium" | "large";
   /** Name of the query parameter. @default "q" */
   name?: string;
@@ -68,7 +72,7 @@ interface SiteSearchProps extends Omit<
 const SiteSearch = forwardRef<HTMLFormElement, SiteSearchProps>(
   (
     {
-      size = "medium",
+      size = "large",
       name = "q",
       placeholder,
       defaultValue,
@@ -127,7 +131,7 @@ const SiteSearch = forwardRef<HTMLFormElement, SiteSearchProps>(
         >
           {labels.label}
         </label>
-        <div className="flex w-full gap-2">
+        <div className="flex w-full">
           <Input
             ref={inputRef}
             id={id}
@@ -140,7 +144,11 @@ const SiteSearch = forwardRef<HTMLFormElement, SiteSearchProps>(
             onKeyDown={(event) => {
               if (event.key === "Escape" && !query) event.currentTarget.blur();
             }}
-            className="min-w-0 flex-1"
+            className={cn(
+              "min-w-0 flex-1",
+              search_box_class,
+              size === "large" && search_text_class,
+            )}
           >
             <InputIcon position="left">
               <SearchIcon aria-hidden />
@@ -155,7 +163,7 @@ const SiteSearch = forwardRef<HTMLFormElement, SiteSearchProps>(
               </InputIcon>
             )}
           </Input>
-          <Button type="submit" size={size} className="shrink-0">
+          <Button type="submit" size={size} className="shrink-0 rounded-l-none">
             {labels.submit}
           </Button>
         </div>

@@ -161,7 +161,7 @@ const channelHref = (channel: Channel) =>
           const { icon: Icon, label: kindLabel } = KINDS[channel.kind];
           const href = channelHref(channel);
           return (
-            <li class="bg-bg-white flex flex-col gap-3 rounded-lg p-surface">
+            <li class="bg-bg-white border border-otl-gray-200 flex flex-col gap-3 rounded-lg p-surface">
               <span
                 aria-hidden="true"
                 class={icon_badge_cva({ size: "medium" })}
@@ -193,11 +193,11 @@ const channelHref = (channel: Channel) =>
     offices.length > 0 && (
       <div class="flex flex-col gap-6">
         {officesHeading && (
-          <h3 class="text-txt-black-900 text-headline">{officesTitle}</h3>
+          <h3 class="text-txt-black-900 text-title">{officesTitle}</h3>
         )}
         <ul class="grid grid-cols-1 gap-4 md:grid-cols-2 md:gap-6 lg:grid-cols-3">
           {offices.map((office) => (
-              <li class="bg-bg-white flex flex-col gap-4 rounded-lg p-surface">
+              <li class="bg-bg-white border border-otl-gray-200 flex flex-col gap-4 rounded-lg p-surface">
                 <OfficeHeading class="text-txt-black-900 text-subtitle">
                   {office.name}
                 </OfficeHeading>

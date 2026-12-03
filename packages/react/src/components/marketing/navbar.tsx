@@ -52,8 +52,12 @@ import {
   navbar_mobile_dropdown_class,
   navbar_mobile_feature_class,
   navbar_mobile_footer_class,
+  navbar_service_class,
   navbar_trigger_class,
+  navbar_wordmark_class,
 } from "@mof-malaysia/ftds-style/variants/navbar";
+import { Hem } from "../core/hem";
+import { Mark } from "../core/mark";
 
 interface NavbarProps extends ComponentProps<"header"> {}
 
@@ -84,7 +88,10 @@ const Navbar: FunctionComponent<NavbarProps> = ({
         data-nosnippet
         {...props}
       >
-        <div className={navbar_bar_class}>{children}</div>
+        <div data-surface="brand" className={navbar_bar_class}>
+          {children}
+        </div>
+        <Hem className="text-brand-gold" />
       </header>
     </NavbarContext.Provider>
   );
@@ -93,8 +100,10 @@ const Navbar: FunctionComponent<NavbarProps> = ({
 Navbar.displayName = "Navbar";
 
 interface NavbarLogoProps extends ComponentProps<typeof Link> {
-  src: string;
-  alt: string;
+  /** Your site's logo. Without it, the FTDS lockup (Mark and `ftds`) shows. */
+  src?: string;
+  /** The logo's alternative text. */
+  alt?: string;
   maxChars?: number;
 }
 
@@ -107,27 +116,46 @@ const NavbarLogo: FunctionComponent<NavbarLogoProps> = ({
   className,
   ...props
 }) => {
+  const title =
+    typeof children === "string" ? (
+      <span
+        className={
+          src
+            ? logo_cva({ too_long: children.length > maxChars })
+            : navbar_service_class
+        }
+      >
+        {children}
+      </span>
+    ) : (
+      children
+    );
   return (
     <Link
       href={href}
       underline="none"
-      className={cn(navbar_brand_class, className)}
+      className={cn(
+        navbar_brand_class,
+        !src && "in-data-[surface=brand]:text-txt-on-brand gap-3",
+        className,
+      )}
       {...props}
     >
-      <img
-        src={src}
-        width={40}
-        height={32}
-        className={navbar_brand_image_class}
-        alt={alt}
-      />
-      {typeof children === "string" ? (
-        <span className={logo_cva({ too_long: children.length > maxChars })}>
-          {children}
-        </span>
+      {src ? (
+        <img
+          src={src}
+          width={40}
+          height={32}
+          className={navbar_brand_image_class}
+          alt={alt}
+        />
       ) : (
-        children
+        <>
+          <Mark />
+          <span className={navbar_wordmark_class}>ftds</span>
+        </>
       )}
+      {title}
     </Link>
   );
 };
@@ -179,7 +207,7 @@ const NavbarMenu: FunctionComponent<NavigationMenuProps> = ({
           <NavigationMenuPrimitive.Popup
             className={cn(
               // Floating layer: dialog surface + hairline edge
-              "bg-bg-dialog border-otl-gray-200 shadow-context-menu relative rounded-lg border outline-none",
+              "bg-bg-dialog text-txt-black-900 border-otl-gray-200 shadow-context-menu relative rounded-lg border outline-none",
               "h-[var(--popup-height)] w-[var(--popup-width)] origin-[var(--transform-origin)]",
               "ease-standard transition-[width,height,opacity,scale] duration-200 motion-reduce:transition-none",
               "data-[starting-style]:scale-[0.98] data-[starting-style]:opacity-0",
@@ -249,7 +277,7 @@ const NavbarMobileMenu: FunctionComponent<NavbarMobileMenuProps> = ({
              */}
             <div
               className={cn(
-                "bg-scrim/40 absolute inset-x-0 top-0 h-dvh",
+                "bg-scrim/50 absolute inset-x-0 top-0 h-dvh",
                 "ease-standard transition-opacity duration-200 motion-reduce:transition-none",
                 "group-data-[ending-style]:opacity-0 group-data-[starting-style]:opacity-0",
               )}
@@ -636,7 +664,7 @@ const NavbarMenuDropdown: FunctionComponent<NavbarMenuDropdownProps> = ({
         <NavigationMenuPrimitive.Trigger
           className={cn(
             trigger_className,
-            "data-[popup-open]:bg-bg-washed-active",
+            "data-[popup-open]:bg-bg-washed-active in-data-[surface=brand]:data-[popup-open]:bg-txt-on-brand/10",
           )}
         >
           {title}

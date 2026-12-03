@@ -33,7 +33,7 @@ type FooterGroup = NonNullable<
  */
 export const placeholder = (text: string, width = 1200, height = 675) =>
   `data:image/svg+xml,${encodeURIComponent(
-    `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}"><rect width="${width}" height="${height}" fill="#eff6ff"/><circle cx="${width * 0.78}" cy="${height * 0.3}" r="${height * 0.12}" fill="#bfdbfe"/><path d="M0 ${height * 0.8} L${width * 0.3} ${height * 0.5} L${width * 0.55} ${height * 0.72} L${width * 0.75} ${height * 0.58} L${width} ${height * 0.82} V${height} H0 Z" fill="#dbeafe"/><text x="${width / 2}" y="${height / 2}" font-family="sans-serif" font-size="${Math.round(height / 12)}" font-weight="600" fill="#1d4ed8" text-anchor="middle">${text}</text></svg>`,
+    `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}"><rect width="${width}" height="${height}" fill="#E6ECF3"/><circle cx="${width * 0.78}" cy="${height * 0.3}" r="${height * 0.12}" fill="#A5B8D0"/><path d="M0 ${height * 0.8} L${width * 0.3} ${height * 0.5} L${width * 0.55} ${height * 0.72} L${width * 0.75} ${height * 0.58} L${width} ${height * 0.82} V${height} H0 Z" fill="#E1E8F1"/><text x="${width / 2}" y="${height / 2}" font-family="sans-serif" font-size="${Math.round(height / 12)}" font-weight="600" fill="#12355B" text-anchor="middle">${text}</text></svg>`,
   )}`;
 
 export const agency = {

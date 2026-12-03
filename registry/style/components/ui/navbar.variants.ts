@@ -6,13 +6,24 @@ import { cva } from "class-variance-authority";
  * installs this file as components/ui/navbar.variants.ts.
  */
 
-/** The sticky bar itself. */
+/** The sticky header: a Biru Dalam bar with the Emas hem beneath it. */
 export const navbar_header_class =
-  "bg-bg-white border-otl-gray-200 z-sticky sticky top-0 h-16 w-full border-b max-md:h-14 print:hidden";
+  "bg-bg-brand text-txt-on-brand z-sticky sticky top-0 w-full print:hidden";
 
-/** The bar's content row: brand, links, actions. */
+/**
+ * The bar's content row: brand, links, actions. Add `data-surface="brand"`, so
+ * items and buttons in it turn Kertas (the dropdowns and sheet stay on Kad).
+ */
 export const navbar_bar_class =
-  "relative mx-auto flex h-16 max-w-screen-xl items-center justify-between gap-4 px-4.5 max-md:h-14 md:px-6";
+  "relative mx-auto flex h-[72px] max-w-screen-xl items-center justify-between gap-4 px-4.5 max-md:h-14 md:px-6";
+
+/** The `ftds` wordmark beside the Mark, shown when the site gives no logo. */
+export const navbar_wordmark_class =
+  "font-wordmark text-[26px] leading-none font-semibold tracking-[0.2em] lowercase max-md:text-[20px]";
+
+/** The service name after the wordmark, behind a rule. */
+export const navbar_service_class =
+  "border-current/40 ml-1 border-l pl-3 text-[13px] leading-tight font-normal max-w-[200px] line-clamp-2";
 
 /** The logo and site title, linking home. */
 export const navbar_brand_class = "flex h-full w-auto items-center gap-2.5";
@@ -23,7 +34,10 @@ export const navbar_brand_image_class =
 
 /** The site title beside the logo; a long one is set smaller over two lines. */
 export const navbar_logo_cva = cva(
-  ["font-semibold max-w-[200px] font-heading text-txt-black-900 line-clamp-2"],
+  [
+    "font-semibold max-w-[200px] font-heading text-txt-black-900 line-clamp-2",
+    "in-data-[surface=brand]:text-txt-on-brand",
+  ],
   {
     variants: {
       too_long: {
@@ -37,11 +51,12 @@ export const navbar_logo_cva = cva(
   },
 );
 
-/** Marks the trigger or link of the section the visitor is in (DESIGN.md: Navigation). */
+/** Marks the trigger or link of the section the visitor is in (DESIGN.md: Header). */
 export const navbar_current_class = [
-  "relative text-txt-black-900",
-  // Inside the item's box: items truncate (overflow hidden), so it can't hang below
-  "xl:after:absolute xl:after:inset-x-2.5 xl:after:bottom-0 xl:after:h-0.5 xl:after:rounded-full xl:after:bg-bg-primary-600",
+  "relative text-txt-black-900 max-xl:bg-bg-primary-50",
+  // In the bar: a 3px Emas bar along the item's bottom edge
+  "in-data-[surface=brand]:text-txt-on-brand in-data-[surface=brand]:rounded-none",
+  "in-data-[surface=brand]:shadow-[inset_0_-3px_0_var(--color-brand-gold)]",
 ];
 
 /** A top-level link or dropdown trigger, or a plain link inside a dropdown. */
@@ -57,7 +72,13 @@ export const navbar_menu_item_cva = cva(
     variants: {
       is_from_dropdown: {
         true: "text-label-sm font-normal ml-3 xl:ml-0 xl:w-full rounded-md xl:rounded-xs text-left",
-        false: "font-semibold rounded-md",
+        false: [
+          "font-semibold rounded-md",
+          // In the bar: Kertas, with an Emas underline on hover
+          "in-data-[surface=brand]:text-txt-on-brand in-data-[surface=brand]:text-body-md",
+          "in-data-[surface=brand]:hover:bg-transparent in-data-[surface=brand]:hover:underline",
+          "decoration-brand-gold decoration-2 underline-offset-[0.4em]",
+        ],
       },
     },
   },

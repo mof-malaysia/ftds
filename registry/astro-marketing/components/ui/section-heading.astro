@@ -58,10 +58,10 @@ const hasChildren = Astro.slots.has("default");
         <Heading
           id={titleId}
           class={cn(
-            "text-txt-black-900 font-semibold text-balance",
+            "text-txt-black-900 text-balance",
             responsive
-              ? "text-heading-xs md:text-heading-sm tracking-[-0.015em]"
-              : "text-headline",
+              ? "text-subtitle md:text-title"
+              : "text-title",
           )}
         >
           {titleHtml ? <Fragment set:html={titleHtml} /> : title}

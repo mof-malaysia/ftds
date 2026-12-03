@@ -1,14 +1,16 @@
 import type { Meta } from "@storybook/react-vite";
 import { createRender } from "../utils";
 import { Hero } from "@mof-malaysia/ftds-react/hero";
+import { SiteSearch } from "@mof-malaysia/ftds-react/site-search";
+import { search_chip_class } from "@mof-malaysia/ftds-style/variants/site-search";
 
 /**
  * ### Overview
  * The opening section of an agency or landing page: optional eyebrow tag, the
  * page's single h1, supporting text, a primary and a secondary action, and
  * optional media. Layouts: `stacked`, `split` (media beside the text) and
- * `image` (media behind a solid text panel). Tones: Paper, Well and the
- * primary wash. No gradients.
+ * `image` (media behind a solid text panel). Tones: Paper, Well, the primary
+ * wash and `plate`, the front door's note plate. No gradients.
  *
  * ### Usage
  * ```tsx
@@ -50,6 +52,30 @@ const WithMedia = () => (
   />
 );
 export const Default = createRender(WithMedia);
+
+/** The front door's note plate: the search sits clear of the guilloché. */
+export const Plate = createRender(() => (
+  <Hero
+    tone="plate"
+    title="Bayar bil kerajaan di satu tempat"
+    description="Jelaskan yuran, saman dan taksiran daripada lebih 30 agensi."
+  >
+    <SiteSearch
+      action="#cari"
+      showLabel
+      labels={{ label: "Cari perkhidmatan", submit: "Cari" }}
+    />
+    <ul aria-label="Carian popular" className="flex flex-wrap gap-2">
+      {["Bayar saman", "Bayaran balik cukai", "Belanjawan 2027"].map((term) => (
+        <li key={term}>
+          <a href="#cari" className={search_chip_class}>
+            {term}
+          </a>
+        </li>
+      ))}
+    </ul>
+  </Hero>
+));
 
 const TextOnly = () => (
   <Hero

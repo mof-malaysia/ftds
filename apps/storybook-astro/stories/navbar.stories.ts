@@ -80,6 +80,8 @@ export default {
 };
 
 export const Standard = { args: { brand, items: standardItems } };
+/** Without a logo the bar shows the FTDS lockup: the Mark and `ftds`. */
+export const Lockup = { args: { items: standardItems } };
 export const Expressive = { args: { brand, items: expressiveItems } };
 export const English = {
   args: {

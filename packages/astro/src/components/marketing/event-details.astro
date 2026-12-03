@@ -107,7 +107,7 @@ const facts: Fact[] = [
 <section class={cn(band_cva(), className)} {...props}>
   <div class={cn(container_cva(), "grid lg:grid-cols-12 lg:gap-12")}>
     <div class="flex flex-col gap-6 lg:order-2 lg:col-span-4">
-      <div class="bg-bg-white flex flex-col gap-6 rounded-lg p-surface lg:sticky lg:top-24">
+      <div class="bg-bg-white border border-otl-gray-200 flex flex-col gap-6 rounded-lg p-surface lg:sticky lg:top-24">
         <dl class="flex flex-col gap-4">
           {
             facts.map(({ label: factLabel, value, icon: Icon }) => (
@@ -172,7 +172,7 @@ const facts: Fact[] = [
         programme.length > 0 && (
           <div class="flex flex-col gap-4">
             <SectionHeading titleId={programmeId} title={programmeTitle} responsive={false} />
-            <ol aria-labelledby={programmeId} class="bg-bg-white flex flex-col rounded-lg px-6">
+            <ol aria-labelledby={programmeId} class="bg-bg-white border border-otl-gray-200 flex flex-col rounded-lg px-6">
               {programme.map((session) => (
                 <li class="border-otl-gray-200 flex flex-col gap-1 border-b py-4 last:border-b-0 sm:flex-row sm:gap-6">
                   <span class="text-txt-black-700 text-body-md w-32 shrink-0 font-semibold tabular-nums lining-nums">

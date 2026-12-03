@@ -13,7 +13,7 @@ import { band_cva } from "@/components/ui/section.variants";
 /**
  * FeatureGrid introduces what a service offers: a section title and intro,
  * then a responsive grid (1 / 2 / 3 columns) of features. Each feature has an
- * icon in a primary-wash circle, a title, supporting text and an optional link.
+ * plain icon in Biru Nota, a title, supporting text and an optional link.
  *
  * A feature's `icon` is an icon component (not an element), rendered
  * decorative. Slots: `title`, `description`, and the default slot under the
@@ -104,7 +104,7 @@ const hasTitle = Boolean(title) || slots.has("title");
               {Icon && (
                 <span
                   aria-hidden="true"
-                  class="bg-bg-primary-50 text-txt-primary flex size-12 shrink-0 items-center justify-center rounded-full [&_svg]:size-6"
+                  class="text-bg-primary-600 flex shrink-0 [&_svg]:size-6"
                 >
                   <Icon />
                 </span>

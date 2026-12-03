@@ -6,6 +6,7 @@
 import type { ComponentProps } from "astro/types";
 import Navbar from "@/components/ui/navbar.astro";
 import LanguageSwitcher from "@/components/ui/language-switcher.astro";
+import Button from "@/components/ui/button.astro";
 
 type Props = ComponentProps<typeof Navbar> & {
   locales: ComponentProps<typeof LanguageSwitcher>["locales"];
@@ -15,5 +16,8 @@ const { locales, ...props } = Astro.props;
 ---
 
 <Navbar {...props}>
-  <LanguageSwitcher slot="actions" locales={locales} lang={props.lang} />
+  <Fragment slot="actions">
+    <LanguageSwitcher locales={locales} lang={props.lang} />
+    <Button variant="default-outline" href="#log-masuk" class="max-md:hidden">Log masuk</Button>
+  </Fragment>
 </Navbar>

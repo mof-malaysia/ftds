@@ -3,7 +3,7 @@
   html {
     box-sizing: border-box;
     scroll-behavior: smooth;
-    scroll-padding-top: 65px;
+    scroll-padding-top: 85px;
     background: rgb(var(--bg-gray-50));
     color: rgb(var(--txt-black-900));
     font-family: var(--font-body);

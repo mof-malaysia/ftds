@@ -110,6 +110,7 @@ const brand = { title: "Kementerian Kewangan", logo: { src: "/jata-negara.png", 
 - `current` sets `aria-current="page"` on a link and underlines its top-level item; a dropdown is underlined when it or any of its links is `current`.
 - An item with both `href` and a dropdown gets a footer link "Lihat semua: {label}" to its `href`, unless you set `footer`, so its section page is always one link away.
 - `columns` (1, 2 or 3) lays plain `children` out in columns; `groups` always sit side by side. Use described links for 3 to 6 links and groups with a footer for 10 or more.
-- A brand title longer than `brand.maxChars` (19 by default) is set smaller over two lines. The `logo` slot replaces the `<img>`.
+- Without `brand.logo` or a `logo` slot, the bar shows the FTDS lockup (the Mark and `ftds`), with `brand.title` as the service name behind a rule.
+- With your own logo, a brand title longer than `brand.maxChars` (19 by default) is set smaller over two lines. The `logo` slot replaces the `<img>`.
 - `icon` takes an FTDS Astro icon component, shown in a tile. `feature` is text on a Well, never an image; use one per dropdown at most.
 - The bar is sticky; keep only a few actions in the `actions` slot. The `site-layout` template shows it with the rest of the site chrome.

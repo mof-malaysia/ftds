@@ -148,11 +148,14 @@
       "type": "registry:block",
       "dependencies": [],
       "registryDependencies": [
+        "mof-malaysia/ftds/rosette",
         "mof-malaysia/ftds/section-heading",
         "mof-malaysia/ftds/tag",
         "mof-malaysia/ftds/utils",
+        "mof-malaysia/ftds/variants-guilloche",
         "mof-malaysia/ftds/variants-hero",
-        "mof-malaysia/ftds/variants-section"
+        "mof-malaysia/ftds/variants-section",
+        "mof-malaysia/ftds/watermark"
       ],
       "files": [
         {
@@ -195,11 +198,13 @@
       ],
       "registryDependencies": [
         "mof-malaysia/ftds/button",
+        "mof-malaysia/ftds/hem",
         "mof-malaysia/ftds/icon-arrow-forward",
         "mof-malaysia/ftds/icon-chevron-down",
         "mof-malaysia/ftds/icon-cross",
         "mof-malaysia/ftds/icon-hamburger-menu",
         "mof-malaysia/ftds/link",
+        "mof-malaysia/ftds/mark",
         "mof-malaysia/ftds/utils",
         "mof-malaysia/ftds/variants-navbar"
       ],
@@ -267,7 +272,8 @@
         "mof-malaysia/ftds/icon-search",
         "mof-malaysia/ftds/input",
         "mof-malaysia/ftds/kbd",
-        "mof-malaysia/ftds/utils"
+        "mof-malaysia/ftds/utils",
+        "mof-malaysia/ftds/variants-site-search"
       ],
       "files": [
         {

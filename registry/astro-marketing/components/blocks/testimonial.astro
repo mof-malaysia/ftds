@@ -66,7 +66,7 @@ const avatarClass =
     {
       single && first ? (
         <figure class="mx-auto flex max-w-[860px] flex-col items-center gap-8 text-center">
-          <blockquote class="text-txt-black-900 text-heading-2xs md:text-heading-xs font-semibold tracking-[-0.01em] text-balance">
+          <blockquote class="text-txt-black-900 text-subtitle md:text-[1.75rem] text-balance">
             <p>{first.quote}</p>
           </blockquote>
           <figcaption class="flex items-center gap-3">
@@ -97,7 +97,7 @@ const avatarClass =
         >
           {shown.map((item) => (
             <li class="flex">
-              <figure class="bg-bg-white p-surface flex w-full flex-col justify-between gap-6 rounded-lg">
+              <figure class="bg-bg-white border border-otl-gray-200 p-surface flex w-full flex-col justify-between gap-6 rounded-lg">
                 <blockquote class="text-txt-black-900 text-body-lg">
                   <p>{item.quote}</p>
                 </blockquote>

@@ -170,7 +170,7 @@ export function AgencyNavbar() {
 - `active` on a `NavbarMenuItem` sets `aria-current="page"` and, at the top level, adds the blue underline. `active` on a `NavbarMenuDropdown` underlines its trigger when the visitor is somewhere in that section.
 - `NavbarMenuItem`, `NavbarMenuFeature` and `NavbarMenuFooterLink` take `render` for your router's link, for example `render={<RouterLink href="/pay" />}`.
 - `columns` (1, 2 or 3) lays plain dropdown items out in columns; `NavbarMenuGroup`s always sit side by side. Use described items for 3 to 6 links and groups with a footer link for 10 or more.
-- `NavbarLogo` needs `src` and `alt`, and `href` defaults to `"/"`. A string title longer than `maxChars` (19 by default) is set smaller over two lines.
+- Without `src`, `NavbarLogo` shows the FTDS lockup (the Mark and `ftds`), with any children as the service name behind a rule. With your own logo pass `src` and `alt`. `href` defaults to `"/"`. A string title longer than `maxChars` (19 by default) is set smaller over two lines.
 - The bar is sticky at the top of the page. Put the `Skiplink` and `Masthead` above it, and keep only a few actions in `NavbarAction`; hide the less important ones on small screens with `className="hidden sm:block"` on a wrapper.
 - Props you pass to `NavbarAction` itself (`className`, `variant`, `aria-label`, `onClick`) go to the menu button, not to the wrapper around your actions. The button only shows below `xl`.
 - The menu button is named "Menu" (`menuLabel` translates it) and says whether the menu is open with `aria-expanded`.

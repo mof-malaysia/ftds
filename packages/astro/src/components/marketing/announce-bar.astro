@@ -23,7 +23,7 @@ type Props = Omit<HTMLAttributes<"div">, "class"> & {
   /** Tag label, e.g. "Maintenance". A word that stands on its own. */
   tag?: string;
   tagVariant?: "default" | "primary" | "success" | "danger" | "warning";
-  /** Draws a Hairline under the bar. Defaults to true. */
+  /** Draws a 1px edge around the bar. Defaults to true. */
   border?: boolean;
   class?: string;
 };
@@ -39,14 +39,14 @@ const {
 
 <div
   class={cn(
-    "mx-[18px] flex flex-row gap-2 py-2 md:mx-6",
-    border && "border-otl-gray-200 border-b",
+    "bg-bg-primary-100 text-bg-primary-600 mx-[18px] my-2 flex flex-row gap-2 rounded-md px-3 py-2 md:mx-6",
+    border && "border-otl-primary-200 border",
     className,
   )}
   {...props}
 >
   <slot name="tag">{tag && <Tag variant={tagVariant}>{tag}</Tag>}</slot>
-  <div class="text-txt-black-700 font-body text-content flex min-h-[28px] items-center">
+  <div class="font-body text-content flex min-h-[28px] items-center">
     <slot />
   </div>
 </div>

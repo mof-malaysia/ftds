@@ -367,6 +367,25 @@
       ]
     },
     {
+      "name": "variants-site-search",
+      "title": "Site Search variants",
+      "description": "The cva classes the React and Astro site-search components share, installed to components/ui/site-search.variants.ts.",
+      "categories": [
+        "utilities"
+      ],
+      "type": "registry:ui",
+      "dependencies": [
+        "class-variance-authority@^0.7.1"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/site-search.variants.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
       "name": "variants-stats-band",
       "title": "Stats Band variants",
       "description": "The cva classes the React and Astro stats-band components share, installed to components/ui/stats-band.variants.ts.",

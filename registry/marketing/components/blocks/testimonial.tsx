@@ -96,7 +96,7 @@ const Testimonial: ForwardRefExoticComponent<
         />
         {single && first ? (
           <figure className="mx-auto flex max-w-[860px] flex-col items-center gap-8 text-center">
-            <blockquote className="text-txt-black-900 text-heading-2xs md:text-heading-xs font-semibold tracking-[-0.01em] text-balance">
+            <blockquote className="text-txt-black-900 text-subtitle text-balance md:text-[1.75rem]">
               <p>{first.quote}</p>
             </blockquote>
             <Person item={first} />
@@ -110,7 +110,7 @@ const Testimonial: ForwardRefExoticComponent<
           >
             {shown.map((item, i) => (
               <li key={i} className="flex">
-                <figure className="bg-bg-white p-surface flex w-full flex-col justify-between gap-6 rounded-lg">
+                <figure className="bg-bg-white border-otl-gray-200 p-surface flex w-full flex-col justify-between gap-6 rounded-lg border">
                   <blockquote className="text-txt-black-900 text-body-lg">
                     <p>{item.quote}</p>
                   </blockquote>

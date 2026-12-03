@@ -64,10 +64,8 @@ const SectionHeading: ForwardRefExoticComponent<
           <Heading
             id={titleId}
             className={cn(
-              "text-txt-black-900 font-semibold text-balance",
-              responsive
-                ? "text-heading-xs md:text-heading-sm tracking-[-0.015em]"
-                : "text-headline",
+              "text-txt-black-900 text-balance",
+              responsive ? "text-subtitle md:text-title" : "text-title",
             )}
           >
             {title}

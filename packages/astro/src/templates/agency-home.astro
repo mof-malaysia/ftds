@@ -11,6 +11,8 @@ import SiteLayout from "./site-layout.astro";
 import AnnounceBar from "@/components/ui/announce-bar.astro";
 import Link from "@/components/ui/link.astro";
 import Hero from "@/components/blocks/hero.astro";
+import SiteSearch from "@/components/ui/site-search.astro";
+import { search_chip_class } from "@mof-malaysia/ftds-style/variants/site-search";
 import ServiceHighlights from "@/components/blocks/service-highlights.astro";
 import NewsList from "@/components/blocks/news-list.astro";
 import ImpactStats from "@/components/blocks/impact-stats.astro";
@@ -22,7 +24,7 @@ import GovtOfficeIcon from "@/components/ui/icons/govt-office.astro";
 import DocumentIcon from "@/components/ui/icons/document.astro";
 import ChatBubbleIcon from "@/components/ui/icons/chat-bubble.astro";
 import SearchIcon from "@/components/ui/icons/search.astro";
-import { agencies, news, placeholder } from "./site";
+import { agencies, news } from "./site";
 ---
 
 <SiteLayout current="Utama">
@@ -34,20 +36,23 @@ import { agencies, news, placeholder } from "./site";
   </AnnounceBar>
 
   <Hero
+    tone="plate"
     eyebrow="Belanjawan 2027"
     title="Mengurus kewangan negara untuk semua rakyat"
     description="Bayar bil kerajaan, semak bantuan yang anda layak terima, dan ikuti perkembangan Belanjawan 2027 di satu tempat."
-    primaryAction={{ label: "Cari perkhidmatan", href: "#perkhidmatan" }}
-    secondaryAction={{ label: "Belanjawan 2027", href: "#belanjawan" }}
   >
-    <img
-      slot="media"
-      src={placeholder("Gambar utama")}
-      width="1200"
-      height="675"
-      alt=""
-      class="w-full"
-    />
+    <SiteSearch action="/cari" showLabel labels={{ label: "Cari perkhidmatan" }} />
+    <ul class="flex flex-wrap gap-2" aria-label="Carian popular">
+      {
+        ["Bayar saman", "Bayaran balik cukai", "Belanjawan 2027"].map((term) => (
+          <li>
+            <a href={`/cari?q=${encodeURIComponent(term)}`} class={search_chip_class}>
+              {term}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
   </Hero>
 
   <ServiceHighlights

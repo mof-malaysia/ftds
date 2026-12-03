@@ -1,5 +1,8 @@
 ---
 // registry:block — composed page section, installs to components/blocks
+import Rosette from "@/components/ui/rosette.astro";
+import Watermark from "@/components/ui/watermark.astro";
+import { fieldPaths, guilloche_class } from "@mof-malaysia/ftds-style/variants/guilloche";
 import type { HTMLAttributes } from "astro/types";
 import { cn, uniqueId } from "@/lib/ftds/utils";
 import Button from "@/components/ui/button.astro";
@@ -13,6 +16,12 @@ import {
   content_cva,
   description_cva,
   media_cva,
+  plate_band_class,
+  plate_class,
+  plate_content_cva,
+  plate_field_class,
+  plate_rosette_class,
+  plate_watermark_class,
   resolve_layout,
   secondary_action,
 } from "@mof-malaysia/ftds-style/variants/hero";
@@ -26,7 +35,10 @@ import {
  * the side) and `image` (the media fills the band and the text sits on a
  * solid panel over it, so it stays readable on any photo; on mobile the
  * picture is above the text). `align="center"` centres a stacked hero.
- * `tone` sets the band: Paper (default), Well, or `primary`, the primary wash.
+ * `tone` sets the band: Paper (default), Well, `primary` (the primary wash) or
+ * `plate`, the front door's note plate: guilloché fading in from the right, a
+ * rosette and the watermark window, with the text clear of all three. A plate
+ * is text only; it ignores the `media` slot.
  *
  * In `image` the picture is usually the page's largest paint: give it a
  * `srcset` with `sizes="100vw"`, `fetchpriority="high"`, and don't lazy-load
@@ -69,8 +81,8 @@ type Props = Omit<HTMLAttributes<"section">, "class" | "title"> & {
   align?: "start" | "center";
   /** Side of the media in a split hero on desktop. Defaults to `"right"`. */
   mediaPosition?: "left" | "right";
-  /** Band: Paper (default), Well, or the primary wash. On `image`, the panel's colour. */
-  tone?: "paper" | "well" | "primary";
+  /** Band: Paper (default), Well, the primary wash, or the note `plate`. On `image`, the panel's colour. */
+  tone?: "paper" | "well" | "primary" | "plate";
   /** `id` for the h1. Generated when unset. */
   titleId?: string;
   class?: string;
@@ -95,25 +107,56 @@ const {
   ...props
 } = Astro.props;
 
-const { layout, align } = resolve_layout(hasMedia, layoutProp, alignProp);
+const plate = tone === "plate";
+const { layout, align } = resolve_layout(hasMedia && !plate, layoutProp, alignProp);
 const hasActions = Boolean(primaryAction || secondaryAction) || slots.has("actions");
 const secondary = secondary_action(tone, layout);
 ---
 
 <section
   aria-labelledby={titleId}
-  class={cn(band_cva({ tone }), band_class, className)}
+  class={cn(
+    band_cva({ tone: plate ? "paper" : tone }),
+    plate ? plate_band_class : band_class,
+    className,
+  )}
   {...props}
 >
-  <div class={container_cva({ layout })}>
-    <div class={content_cva({ layout, align, mediaPosition, tone })}>
+  <div class={plate ? plate_class : container_cva({ layout })}>
+    {
+      plate && (
+        <>
+          <svg
+            viewBox="0 0 1600 640"
+            preserveAspectRatio="xMidYMid slice"
+            aria-hidden="true"
+            focusable="false"
+            class={cn(guilloche_class, plate_field_class)}
+          >
+            <path d={fieldPaths()} />
+          </svg>
+          <Rosette class={plate_rosette_class} />
+        </>
+      )
+    }
+    <div
+      class={
+        plate
+          ? cn(
+              plate_content_cva({ align }),
+              content_cva({ layout, align, mediaPosition, tone }),
+              "max-w-none md:max-w-[60%]",
+            )
+          : content_cva({ layout, align, mediaPosition, tone })
+      }
+    >
       <slot name="eyebrow">
         {eyebrow && <Tag variant="primary" size="medium">{eyebrow}</Tag>}
       </slot>
       <div class="flex flex-col gap-4">
         <h1
           id={titleId}
-          class="text-txt-black-900 text-heading-sm md:text-heading-md lg:text-heading-lg font-semibold tracking-[-0.02em] text-balance"
+          class={cn("text-txt-black-900 text-headline text-balance", plate && "md:text-display")}
         >
           <slot name="title">{title}</slot>
         </h1>
@@ -157,8 +200,9 @@ const secondary = secondary_action(tone, layout);
       }
       <slot />
     </div>
+    {plate && <Watermark class={plate_watermark_class} />}
     {
-      hasMedia && (
+      hasMedia && !plate && (
         <div class={media_cva({ layout })}>
           <slot name="media" />
         </div>

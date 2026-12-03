@@ -1,4 +1,6 @@
 ---
+import Hem from "@/components/ui/hem.astro";
+import Mark from "@/components/ui/mark.astro";
 import type { HTMLAttributes } from "astro/types";
 import { cn, uniqueId } from "@/lib/ftds/utils";
 import { label, resolveLang, type Lang } from "@/lib/ftds/i18n";
@@ -13,6 +15,8 @@ import {
   navbar_brand_image_class,
   navbar_header_class,
   navbar_logo_cva,
+  navbar_service_class,
+  navbar_wordmark_class,
 } from "@/components/ui/navbar.variants";
 
 /**
@@ -55,7 +59,7 @@ interface NavbarBrand {
   title?: string;
   /** @default "/" */
   href?: string;
-  /** The logo image. The `logo` slot replaces it. */
+  /** The logo image. The `logo` slot replaces it; with neither, the FTDS lockup shows. */
   logo?: { src: string; alt: string };
   /** A title longer than this is set smaller over two lines. @default 19 */
   maxChars?: number;
@@ -114,14 +118,18 @@ const maxChars = brand.maxChars ?? 19;
   data-ftds-navbar
   {...props}
 >
-  <div class={navbar_bar_class}>
+  <div data-surface="brand" class={navbar_bar_class}>
     {/* min-w-0: on a narrow bar the title wraps instead of pushing the menu button off-screen */}
     <a
       href={brand.href ?? "/"}
-      class={cn(navbar_brand_class, "focus-ring min-w-0 rounded-xs py-3 max-md:py-2.5")}
+      class={cn(
+        navbar_brand_class,
+        "focus-ring min-w-0 rounded-xs py-3 max-md:py-2.5",
+        !hasLogo && "text-txt-on-brand gap-3",
+      )}
     >
       {
-        hasLogo && (
+        hasLogo ? (
           <slot name="logo">
             <img
               src={brand.logo?.src}
@@ -131,11 +139,22 @@ const maxChars = brand.maxChars ?? 19;
               alt={brand.logo?.alt}
             />
           </slot>
+        ) : (
+          <>
+            <Mark />
+            <span class={navbar_wordmark_class}>ftds</span>
+          </>
         )
       }
       {
         brand.title && (
-          <span class={navbar_logo_cva({ too_long: brand.title.length > maxChars })}>
+          <span
+            class={
+              hasLogo
+                ? navbar_logo_cva({ too_long: brand.title.length > maxChars })
+                : navbar_service_class
+            }
+          >
             {brand.title}
           </span>
         )
@@ -175,6 +194,7 @@ const maxChars = brand.maxChars ?? 19;
       }
     </div>
   </div>
+  <Hem class="text-brand-gold" />
 
   {/* Tablet / mobile: the panel fills the space under the bar; its own background is the scrim */}
   {
@@ -183,7 +203,7 @@ const maxChars = brand.maxChars ?? 19;
         id={panelId}
         popover="auto"
         style={`position-anchor: --${id}`}
-        class="bg-scrim/40 text-txt-black-900 xl:hidden"
+        class="bg-scrim/50 text-txt-black-900 xl:hidden"
         data-ftds-navbar-panel
       >
         <nav aria-label={navLabel} class="max-h-full overflow-y-auto overscroll-contain">

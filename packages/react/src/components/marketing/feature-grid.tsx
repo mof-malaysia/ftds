@@ -19,7 +19,7 @@ import {
 /**
  * FeatureGrid introduces what a service offers: a section title and intro,
  * then a responsive grid (1 / 2 / 3 columns) of features. Each feature has an
- * icon in a primary-wash circle, a title, supporting text and an optional link.
+ * plain icon in Biru Nota, a title, supporting text and an optional link.
  *
  * @example
  * <FeatureGrid
@@ -90,7 +90,7 @@ const FeatureGrid: ForwardRefExoticComponent<
                 {feature.icon && (
                   <span
                     aria-hidden
-                    className="bg-bg-primary-50 text-txt-primary flex size-12 shrink-0 items-center justify-center rounded-full [&_svg]:size-6"
+                    className="text-bg-primary-600 flex shrink-0 [&_svg]:size-6"
                   >
                     {feature.icon}
                   </span>

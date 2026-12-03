@@ -1,4 +1,5 @@
 ---
+import { search_box_class, search_text_class } from "@mof-malaysia/ftds-style/variants/site-search";
 import type { HTMLAttributes } from "astro/types";
 import { cn, uniqueId } from "@/lib/ftds/utils";
 import { input_box_class, input_cva, input_icon_cva } from "@mof-malaysia/ftds-style/variants/input";
@@ -51,7 +52,7 @@ type Props = Omit<HTMLAttributes<"form">, "class" | "method"> & {
 
 const {
   action,
-  size = "medium",
+  size = "large",
   name = "q",
   placeholder,
   defaultValue,
@@ -83,9 +84,9 @@ const lang = resolveLang(langProp, Astro.currentLocale);
   >
     {labels.label ?? label(lang, "siteSearchLabel")}
   </label>
-  <div class="flex w-full gap-2">
+  <div class="flex w-full">
     {/* React SiteSearch's Input, InputIcon and Kbd, from the same classes */}
-    <div class={cn(input_box_class, "min-w-0 flex-1")}>
+    <div class={cn(input_box_class, "min-w-0 flex-1", search_box_class, size === "large" && search_text_class)}>
       <div class="relative w-full">
         <input
           id={inputId}
@@ -118,7 +119,7 @@ const lang = resolveLang(langProp, Astro.currentLocale);
         }
       </div>
     </div>
-    <Button type="submit" size={size} class="shrink-0">
+    <Button type="submit" size={size} class="shrink-0 rounded-l-none">
       {labels.submit ?? label(lang, "siteSearchSubmit")}
     </Button>
   </div>

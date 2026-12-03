@@ -22,6 +22,15 @@ export const Default = {
   },
 };
 export const PrimaryActionOnly = { args: base };
+/** The front door's note plate. */
+export const Plate = {
+  args: {
+    ...base,
+    tone: "plate",
+    eyebrow: "Baharu",
+    secondaryAction: { label: "Cara ia berfungsi", href: "#how" },
+  },
+};
 export const WithMedia = {
   args: {
     ...base,

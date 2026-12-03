@@ -341,7 +341,7 @@ const select_trigger_cva = cva(
           "focus-field hover:border-otl-control-hover data-[popup-open]:border-txt-black-900",
         ],
         ghost:
-          "focus-ring bg-transparent border border-transparent hover:bg-bg-washed data-[popup-open]:bg-bg-washed",
+          "focus-ring bg-transparent border border-transparent hover:bg-bg-washed data-[popup-open]:bg-bg-washed in-data-[surface=brand]:text-txt-on-brand in-data-[surface=brand]:hover:bg-txt-on-brand/10 in-data-[surface=brand]:data-[popup-open]:bg-txt-on-brand/10 in-data-[surface=brand]:[&_*]:text-txt-on-brand",
       },
       size: {
         // Follows data-density, like Input

@@ -63,7 +63,7 @@ export function CarianPekeliling({ initial }: { initial?: string }) {
 
 - The label is always there for screen readers ("Search this site" by default); `showLabel` makes it visible above the field. Use `showLabel` when the search is the main thing on the page.
 - `name` sets the query parameter (default `"q"`). Other form props such as `action` and `method` pass through to the `<form>`.
-- `size` is `small`, `medium` (default) or `large`, relative to the density; `large` suits a hero.
+- `size` is `small`, `medium` or `large` (default: 56px with 19px text in comfortable density), relative to the density. The field's Dakwat stroke joins the button. Popular searches go beneath as chips styled with `search_chip_class` from `site-search.variants`.
 - `shortcut` makes "/" focus the field from anywhere on the page (except while typing in another field) and shows a key hint while the field is empty. Turn it on for one search per page at most.
 - Escape leaves the field when it is empty.
 - The placeholder is an example, not the label: start it with "For example".

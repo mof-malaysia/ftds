@@ -24,7 +24,7 @@ export const item_cva = cva("flex flex-col items-start gap-4", {
     surface: {
       none: "",
       // Sheet on Paper (both themes: Sheet is one step above Paper).
-      sheet: "bg-bg-white rounded-lg p-surface",
+      sheet: "bg-bg-white border border-otl-gray-200 rounded-lg p-surface",
     },
   },
   defaultVariants: { surface: "none" },

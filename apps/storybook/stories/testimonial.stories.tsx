@@ -25,7 +25,7 @@ export default meta;
 
 const avatar = (initials: string) =>
   `data:image/svg+xml;utf8,${encodeURIComponent(
-    `<svg xmlns="http://www.w3.org/2000/svg" width="44" height="44"><rect width="44" height="44" fill="#E4E4E7"/><text x="22" y="27" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#3F3F46">${initials}</text></svg>`,
+    `<svg xmlns="http://www.w3.org/2000/svg" width="44" height="44"><rect width="44" height="44" fill="#EBE6D8"/><text x="22" y="27" text-anchor="middle" font-family="Source Sans 3, Arial, sans-serif" font-size="14" font-weight="600" fill="#4D5561">${initials}</text></svg>`,
   )}`;
 
 const items = [
