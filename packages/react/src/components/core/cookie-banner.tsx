@@ -85,7 +85,7 @@ const CookieBanner: FunctionComponent<CookieBannerProps> = ({
           >
             <DialogPrimitive.Close
               aria-label={closeLabel}
-              className="ring-fr-primary absolute top-0 right-0 mt-4 mr-4 rounded-md p-1.5 transition-all outline-none focus-visible:ring"
+              className="focus-ring absolute top-0 right-0 mt-4 mr-4 rounded-md p-1.5 transition-all outline-none"
             >
               <CrossIcon className="size-4 shrink-0" aria-hidden />
             </DialogPrimitive.Close>
@@ -128,10 +128,7 @@ const CookieBannerTitle: ForwardRefExoticComponent<CookieBannerTitleProps> =
     return (
       <DialogPrimitive.Title
         ref={ref}
-        className={cn(
-          "text-body-md font-body text-txt-black-900 font-semibold",
-          className,
-        )}
+        className={cn("text-subtitle text-txt-black-900", className)}
         {...props}
       />
     );

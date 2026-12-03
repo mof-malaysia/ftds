@@ -12,6 +12,9 @@ import { Link } from "@/components/ui/link";
 import {
   footer_cva,
   footer_link_class,
+  footer_muted_class,
+  footer_strong_class,
+  footer_surface,
 } from "@/components/ui/footer.variants";
 
 /**
@@ -53,6 +56,7 @@ const Footer: ForwardRefExoticComponent<FooterProps> = forwardRef(
       ref,
       props: mergeProps<"footer">(
         {
+          ...footer_surface(tone),
           className: cn(footer_cva({ tone }), className),
           children: (
             <div
@@ -80,7 +84,7 @@ const FooterCopyright: ForwardRefExoticComponent<
 > = forwardRef(({ className, ...props }, ref) => (
   <p
     ref={ref}
-    className={cn("text-txt-black-900 font-semibold", className)}
+    className={cn(footer_strong_class, "font-semibold", className)}
     {...props}
   />
 ));
@@ -93,7 +97,7 @@ const FooterMeta: ForwardRefExoticComponent<
 > = forwardRef(({ className, ...props }, ref) => (
   <p
     ref={ref}
-    className={cn("text-txt-black-700 tabular-nums lining-nums", className)}
+    className={cn(footer_muted_class, "tabular-nums lining-nums", className)}
     {...props}
   />
 ));

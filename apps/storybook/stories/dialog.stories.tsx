@@ -123,7 +123,7 @@ const meta: Meta = {
     open: false,
     dismissible: true,
     border: false,
-    border_header: true,
+    border_header: false,
     align: "end",
     defaultOpen: false,
     onDismiss: () => {},

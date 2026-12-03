@@ -26,8 +26,8 @@ import {
 /**
  * ### Overview
  * `SiteFooter` is the large multi-column footer for agency and landing sites:
- * agency identity, address, social links and groups of site links, on a Well
- * band. Place the core `Footer` (copyright and required links) directly under
+ * agency identity, address, social links and groups of site links, on a Biru
+ * Dalam band. Place the core `Footer` (copyright and required links) directly under
  * it; wrap both in one `<footer>` and render each with `render={<div />}` so
  * the page has one contentinfo landmark.
  *
@@ -89,7 +89,7 @@ const Full = () => (
             Kompleks Kementerian Kewangan, No. 5 Persiaran Perdana, Presint 2,
             62592 Putrajaya, Malaysia
           </p>
-          <p className="text-txt-black-900 font-semibold">Follow us</p>
+          <p className="font-semibold">Follow us</p>
           <div className="flex gap-1">
             {socials.map(({ label, Icon }) => (
               <Link
@@ -98,7 +98,7 @@ const Full = () => (
                 newTab
                 aria-label={label}
                 underline="none"
-                className="text-txt-black-700 hover:text-txt-black-900 hover:bg-bg-dialog-active focus-visible:outline-fr-primary flex size-11 items-center justify-center rounded-md outline-none focus-visible:outline-2 focus-visible:outline-solid"
+                className="hover:bg-txt-on-brand/10 focus-ring flex size-11 items-center justify-center rounded-md"
               >
                 <Icon aria-hidden />
               </Link>
@@ -131,7 +131,7 @@ const Full = () => (
         </SiteFooterLinkGroup>
       </SiteFooterSection>
     </SiteFooter>
-    <Footer render={<div />} tone="well">
+    <Footer render={<div />}>
       <FooterCopyright>© 2026 Kementerian Kewangan Malaysia</FooterCopyright>
       <FooterMeta>Last updated: 28 Oct 2026</FooterMeta>
       <FooterLinks aria-label="Legal">

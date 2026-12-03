@@ -219,7 +219,7 @@ const DemoFooter = () => (
                 newTab
                 aria-label={label}
                 underline="none"
-                className="text-txt-black-700 hover:text-txt-black-900 hover:bg-bg-dialog-active focus-visible:outline-fr-primary flex size-11 items-center justify-center rounded-md outline-none focus-visible:outline-2 focus-visible:outline-solid"
+                className="hover:bg-txt-on-brand/10 focus-ring flex size-11 items-center justify-center rounded-md"
               >
                 <Icon aria-hidden />
               </Link>
@@ -248,7 +248,7 @@ const DemoFooter = () => (
         </SiteFooterLinkGroup>
       </SiteFooterSection>
     </SiteFooter>
-    <Footer render={<div />} tone="well">
+    <Footer render={<div />}>
       <FooterCopyright>© 2026 Kementerian Kewangan Malaysia</FooterCopyright>
       <FooterMeta>Last updated: 28 Oct 2026</FooterMeta>
       <FooterLinks aria-label="Legal">

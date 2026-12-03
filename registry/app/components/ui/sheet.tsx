@@ -17,7 +17,7 @@ const SheetOverlay = React.forwardRef<
 >(({ className, ...props }, ref) => (
   <SheetPrimitive.Backdrop
     className={cn(
-      "data-[open]:animate-in data-[closed]:animate-out data-[closed]:fill-mode-forwards data-[closed]:fade-out-0 data-[open]:fade-in-0 bg-scrim/40 z-overlay fixed inset-0",
+      "data-[open]:animate-in data-[closed]:animate-out data-[closed]:fill-mode-forwards data-[closed]:fade-out-0 data-[open]:fade-in-0 bg-scrim/50 z-overlay fixed inset-0",
       // Match the panel (300ms close, 500ms open) so the overlay never finishes first
       "data-[closed]:duration-300 data-[open]:duration-500",
       className,
@@ -29,16 +29,16 @@ const SheetOverlay = React.forwardRef<
 SheetOverlay.displayName = "SheetOverlay";
 
 const sheetVariants = cva(
-  "fixed z-modal flex flex-col gap-4 bg-bg-white p-6 shadow-dialog border-otl-gray-200 transition ease-in-out data-[open]:animate-in data-[closed]:animate-out data-[closed]:fill-mode-forwards data-[closed]:duration-300 data-[open]:duration-500",
+  "fixed z-modal flex flex-col gap-4 bg-bg-dialog p-6 shadow-dialog transition ease-in-out data-[open]:animate-in data-[closed]:animate-out data-[closed]:fill-mode-forwards data-[closed]:duration-300 data-[open]:duration-500",
   {
     variants: {
       side: {
-        top: "inset-x-0 top-0 border-b data-[closed]:slide-out-to-top data-[open]:slide-in-from-top",
+        top: "inset-x-0 top-0 rounded-b-lg data-[closed]:slide-out-to-top data-[open]:slide-in-from-top",
         bottom:
-          "inset-x-0 bottom-0 border-t data-[closed]:slide-out-to-bottom data-[open]:slide-in-from-bottom",
-        left: "inset-y-0 left-0 h-full w-3/4 border-r data-[closed]:slide-out-to-left data-[open]:slide-in-from-left sm:max-w-sm",
+          "inset-x-0 bottom-0 rounded-t-lg data-[closed]:slide-out-to-bottom data-[open]:slide-in-from-bottom",
+        left: "inset-y-0 left-0 h-full w-3/4 rounded-r-lg data-[closed]:slide-out-to-left data-[open]:slide-in-from-left sm:max-w-sm",
         right:
-          "inset-y-0 right-0 h-full w-3/4 border-l data-[closed]:slide-out-to-right data-[open]:slide-in-from-right sm:max-w-sm",
+          "inset-y-0 right-0 h-full w-3/4 rounded-l-lg data-[closed]:slide-out-to-right data-[open]:slide-in-from-right sm:max-w-sm",
       },
     },
     defaultVariants: {

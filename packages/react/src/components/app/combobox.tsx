@@ -462,8 +462,9 @@ const {
 
 const combobox_chips_cva = cva(
   [
-    "relative flex w-full flex-wrap items-center gap-1 rounded-md border border-otl-control bg-bg-white px-1.5 py-1 transition-colors",
-    "has-[input:focus-visible]:border-otl-primary-300 has-[input:focus-visible]:ring has-[input:focus-visible]:ring-fr-primary",
+    "relative flex w-full flex-wrap items-center gap-1 px-1.5 py-1",
+    field_box_class,
+    "focus-field",
     "has-[input[data-invalid]]:border-bg-danger-600",
     "has-[input:disabled]:bg-bg-washed has-[input:disabled]:border-transparent",
   ],
@@ -530,7 +531,7 @@ const ComboboxChip = forwardRef<
     className={cn(
       "bg-bg-washed-active text-txt-black-900 inline-flex max-w-full items-center gap-0.5 rounded-full py-0.5 pr-0.5 pl-2.5",
       "font-body text-body-sm in-data-[density=compact]:text-label-compact font-semibold",
-      "focus-visible:outline-fr-primary outline-none focus-visible:outline-2 focus-visible:outline-solid",
+      "focus-ring outline-none",
       "data-[disabled]:text-txt-black-disabled",
       className,
     )}
@@ -550,7 +551,7 @@ const ComboboxChipRemove = forwardRef<
     className={cn(
       "text-txt-black-700 inline-flex size-5 shrink-0 cursor-pointer items-center justify-center rounded-full outline-none",
       "hover:bg-bg-black-300 hover:text-txt-black-900 transition-colors duration-150 motion-reduce:transition-none",
-      "focus-visible:outline-fr-primary focus-visible:outline-2 focus-visible:outline-solid",
+      "focus-ring",
       "[&>svg]:size-3.5",
       className,
     )}

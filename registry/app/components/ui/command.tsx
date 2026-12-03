@@ -54,7 +54,7 @@ const Command = forwardRef<ComponentRef<typeof CommandPrimitive>, CommandProps>(
     <CommandPrimitive
       ref={ref}
       className={cn(
-        "bg-bg-white text-txt-black-900 font-body flex h-full w-full flex-col overflow-hidden rounded-lg",
+        "bg-bg-dialog text-txt-black-900 font-body flex h-full w-full flex-col overflow-hidden rounded-lg",
         className,
       )}
       {...props}

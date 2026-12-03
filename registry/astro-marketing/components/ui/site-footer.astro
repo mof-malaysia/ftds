@@ -2,12 +2,18 @@
 import type { HTMLAttributes } from "astro/types";
 import { cn, uniqueId } from "@/lib/ftds/utils";
 import Link from "@/components/ui/link.astro";
-import { footer_link_class } from "@/components/ui/footer.variants";
+import {
+  footer_link_class,
+  footer_strong_class,
+  footer_surface,
+  footer_tones,
+} from "@/components/ui/footer.variants";
 
 /**
  * SiteFooter is the large multi-column footer for agency and landing sites:
  * agency identity, address and social links, then groups of site links.
- * It sits on a Well band and separates its rows with space, not lines.
+ * It sits on a Biru Dalam band with Kertas text (`tone`) and separates its rows
+ * with space, not lines.
  *
  * Pair it with the core `Footer` (copyright and required links) below it:
  * wrap both in one `<footer>` and pass `as="div"` here (and to Footer) so the
@@ -45,6 +51,8 @@ type Props = Omit<HTMLAttributes<"footer">, "class"> & {
   as?: "footer" | "div";
   /** Agency name beside the logo, rendered as a paragraph. */
   logoTitle?: string;
+  /** The band: Biru Dalam, the page's Kertas, or Kertas Tua. @default "brand" */
+  tone?: keyof typeof footer_tones;
   groups?: SiteFooterLinkGroup[];
   /** Prefix for the group heading ids. Generated when unset. */
   titleId?: string;
@@ -54,6 +62,7 @@ type Props = Omit<HTMLAttributes<"footer">, "class"> & {
 const {
   as: Tag = "footer",
   logoTitle,
+  tone = "brand",
   groups = [],
   titleId = uniqueId("site-footer"),
   class: className,
@@ -65,8 +74,10 @@ const hasLogo = slots.has("logo") || Boolean(logoTitle) || slots.has("logoTitle"
 ---
 
 <Tag
+  {...footer_surface(tone)}
   class={cn(
-    "bg-bg-washed font-body text-content text-txt-black-700 flex flex-col print:hidden",
+    footer_tones[tone],
+    "font-body text-content flex flex-col print:hidden",
     "gap-8 px-4 py-10 md:px-6 md:py-12 lg:py-16",
     "in-data-[density=compact]:gap-6 in-data-[density=compact]:py-8",
     className,
@@ -80,7 +91,7 @@ const hasLogo = slots.has("logo") || Boolean(logoTitle) || slots.has("logoTitle"
     <div class="gap-stack-md col-span-full flex flex-col lg:col-start-1 lg:col-end-5 lg:pr-8">
       {
         hasLogo && (
-          <div class="text-txt-black-900 flex items-center gap-x-3">
+          <div class={cn(footer_strong_class, "flex items-center gap-x-3")}>
             <slot name="logo" />
             <slot name="logoTitle">
               {logoTitle && <p class="text-subtitle">{logoTitle}</p>}
@@ -93,7 +104,7 @@ const hasLogo = slots.has("logo") || Boolean(logoTitle) || slots.has("logoTitle"
     {
       groups.map((group, i) => (
         <div class="gap-stack-sm col-span-1 flex flex-col md:col-span-1 lg:col-span-2">
-          <h2 id={`${titleId}-${i}`} class="text-txt-black-900 font-semibold">
+          <h2 id={`${titleId}-${i}`} class={cn(footer_strong_class, "font-body font-semibold")}>
             {group.title}
           </h2>
           <nav

@@ -74,7 +74,7 @@ export function AgencyFooter() {
                   newTab
                   underline="none"
                   aria-label={label}
-                  className="text-txt-black-700 hover:text-txt-black-900 flex size-11 items-center justify-center rounded-md"
+                  className="hover:bg-txt-on-brand/10 flex size-11 items-center justify-center rounded-md"
                 >
                   <Icon aria-hidden />
                 </Link>
@@ -113,7 +113,7 @@ export function AgencyFooter() {
           </SiteFooterLinkGroup>
         </SiteFooterSection>
       </SiteFooter>
-      <Footer render={<div />} tone="well">
+      <Footer render={<div />}>
         <FooterCopyright>© 2026 Kementerian Kewangan Malaysia</FooterCopyright>
         <FooterMeta>Last updated: 28 October 2026</FooterMeta>
         <FooterLinks aria-label="Legal">
@@ -129,10 +129,10 @@ export function AgencyFooter() {
 
 ## Notes
 
-- Give `Footer` `tone="well"` under a `SiteFooter`, so the two read as one band.
+- `SiteFooter` and `Footer` are both Biru Dalam by default (`tone="brand"`), so under a `SiteFooter` they read as one band.
 - A string `groupTitle` renders an `h2` and names the group's `<nav>`; with a node instead, the nav has no name, so add your own heading and `aria-labelledby`.
 - `SiteFooterLinkGroup` shows every link; pass `linkCount` to show only the first few. For long lists, link to an index page instead.
 - Four link groups fill the desktop row beside `SiteFooterInfo`. On mobile the groups sit two per row.
 - The logo image is decorative when `logoTitle` names the agency: give it `alt=""`. A string `logoTitle` renders as a paragraph, not a heading.
 - Icon-only social links need an `aria-label` naming the network.
-- The footer is a Well band with no dividers between rows, and it is hidden when printing. Don't add borders or cards inside it.
+- The footer is a Biru Dalam band with Kertas text and no dividers between rows, and it is hidden when printing. Don't add borders or cards inside it, and let text inherit its colour.

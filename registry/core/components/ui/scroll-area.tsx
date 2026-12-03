@@ -42,7 +42,7 @@ const ScrollAreaViewport = forwardRef<
     ref={ref}
     className={cn(
       "size-full rounded-[inherit] outline-none",
-      "focus-visible:outline-solid focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-fr-primary",
+      "focus-ring-inset",
       className,
     )}
     {...props}
@@ -57,7 +57,7 @@ const ScrollAreaThumb = forwardRef<
   <ScrollAreaPrimitive.Thumb
     ref={ref}
     className={cn(
-      "bg-bg-black-300 hover:bg-bg-black-400 rounded-full",
+      "bg-bg-primary-600 hover:bg-bg-primary-700 rounded-full",
       "data-[orientation=vertical]:w-full data-[orientation=horizontal]:h-full",
       className,
     )}
@@ -98,7 +98,7 @@ const ScrollAreaCorner = forwardRef<
 >(({ className, ...props }, ref) => (
   <ScrollAreaPrimitive.Corner
     ref={ref}
-    className={cn("bg-transparent", className)}
+    className={cn("bg-bg-washed", className)}
     {...props}
   />
 ));

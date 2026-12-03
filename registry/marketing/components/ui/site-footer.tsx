@@ -13,12 +13,18 @@ import { useRender } from "@base-ui/react/use-render";
 import { mergeProps } from "@base-ui/react/merge-props";
 import { cn } from "@/lib/ftds/utils";
 import { Link } from "@/components/ui/link";
-import { footer_link_class } from "@/components/ui/footer";
+import {
+  footer_link_class,
+  footer_strong_class,
+  footer_surface,
+  footer_tones,
+} from "@/components/ui/footer.variants";
 
 /**
  * SiteFooter is the large multi-column footer for agency and landing sites:
  * agency identity, address and social links, then groups of site links.
- * It sits on a Well band and separates its rows with space, not lines.
+ * It sits on a Biru Dalam band with Kertas text (`tone`) and separates its rows
+ * with space, not lines.
  * Pair it with the core `Footer` (copyright and required links) below it:
  * wrap both in one `<footer>` and render each with `render={<div />}` so the
  * page keeps a single contentinfo landmark.
@@ -37,17 +43,22 @@ import { footer_link_class } from "@/components/ui/footer";
  * </SiteFooter>
  */
 
-interface SiteFooterProps extends useRender.ComponentProps<"footer"> {}
+interface SiteFooterProps extends useRender.ComponentProps<"footer"> {
+  /** The band: Biru Dalam, the page's Kertas, or Kertas Tua. @default "brand" */
+  tone?: keyof typeof footer_tones;
+}
 const SiteFooter: ForwardRefExoticComponent<SiteFooterProps> = forwardRef(
-  ({ render, className, ...props }, ref) => {
+  ({ render, className, tone = "brand", ...props }, ref) => {
     return useRender({
       defaultTagName: "footer",
       render,
       ref,
       props: mergeProps<"footer">(
         {
+          ...footer_surface(tone),
           className: cn(
-            "bg-bg-washed font-body text-content text-txt-black-700 flex flex-col print:hidden",
+            footer_tones[tone],
+            "font-body text-content flex flex-col print:hidden",
             "gap-8 px-4 py-10 md:px-6 md:py-12 lg:py-16",
             "in-data-[density=compact]:gap-6 in-data-[density=compact]:py-8",
             className,
@@ -107,7 +118,10 @@ const SiteFooterLinkGroup: ForwardRefExoticComponent<SiteFooterLinkGroupProps> =
       const titleId = useId();
       const hasTextTitle = typeof groupTitle === "string";
       const titleElement = hasTextTitle ? (
-        <h2 id={titleId} className="text-txt-black-900 font-semibold">
+        <h2
+          id={titleId}
+          className={cn(footer_strong_class, "font-body font-semibold")}
+        >
           {groupTitle}
         </h2>
       ) : (
@@ -162,7 +176,8 @@ const SiteFooterLogo: ForwardRefExoticComponent<SiteFooterLogoProps> =
       <div
         ref={ref}
         className={cn(
-          "text-txt-black-900 flex items-center gap-x-3",
+          footer_strong_class,
+          "flex items-center gap-x-3",
           className,
         )}
         {...props}

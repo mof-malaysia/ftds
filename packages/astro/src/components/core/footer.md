@@ -33,4 +33,4 @@ import Footer from "@/components/ui/footer.astro";
 - React's `FooterCopyright`, `FooterMeta`, `FooterLinks` and `FooterLink` parts are props here: `copyright` (the full line) or `owner` (builds "© {year} {owner}. Hak cipta terpelihara"), `meta`, and `links` with `linksLabel`. The `copyright`, `meta` and `links` slots replace those parts; the default slot goes before the links.
 - It renders a `<footer>`, the page's contentinfo landmark. Under a `SiteFooter`, pass `as="div"` so the page keeps one.
 - The links render as a `<nav>` labelled "Kaki laman" in BM (the default) or "Footer" in English, underlined on hover. A link with `newTab` opens in a new tab and says so to screen readers.
-- `tone` is `paper` (default) or `well`. One hairline sits on top; don't add more borders. `containerClass` styles the inner row, centred at 1280px. It is hidden when printing.
+- `tone` is `brand` (default: Biru Dalam with Kertas text), `paper` or `well`. One hairline sits on top; don't add more borders. `containerClass` styles the inner row, centred at 1280px. It is hidden when printing.

@@ -31,7 +31,7 @@ export const tabs_list_cva = cva(
 
 export const tabs_trigger_cva = cva(
   [
-    "relative flex shrink-0 cursor-pointer select-none items-center gap-2 whitespace-nowrap rounded-md font-semibold",
+    "relative flex shrink-0 cursor-pointer select-none items-center gap-2 whitespace-nowrap rounded-none font-semibold",
     "text-txt-black-700 hover:text-txt-black-900 data-[active]:text-txt-black-900 aria-selected:text-txt-black-900",
     "transition-colors duration-150 motion-reduce:transition-none",
     // Inset so the ring isn't clipped by the scrolling list
@@ -52,9 +52,9 @@ export const tabs_trigger_cva = cva(
   },
 );
 
-/** The 2px FTDS Blue underline, placed by `--active-tab-left` / `--active-tab-width`. */
+/** The 3px Biru Nota bar, placed by `--active-tab-left` / `--active-tab-width`. */
 export const tabs_indicator_cva = cva([
-  "bg-txt-primary absolute bottom-0 left-0 z-10 h-0.5 rounded-full",
+  "bg-bg-primary-600 absolute bottom-0 left-0 z-10 h-[3px]",
   "w-(--active-tab-width) translate-x-(--active-tab-left)",
   "transition-[translate,width] duration-200 ease-(--ease-standard) motion-reduce:transition-none",
 ]);

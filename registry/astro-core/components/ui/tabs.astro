@@ -115,7 +115,7 @@ const panels = await Promise.all(
         class="text-txt-black-900 text-content focus-ring rounded-md pt-(--space-stack-md)"
       >
         {/* Shown only without JavaScript, where every panel is visible */}
-        <h3 data-ftds-tabs-label class="text-txt-black-900 font-semibold">
+        <h3 data-ftds-tabs-label class="font-body text-txt-black-900 font-semibold">
           {item.label}
         </h3>
         <Fragment set:html={panels[i]} />

@@ -108,7 +108,7 @@ const MastheadTrigger: FunctionComponent<ComponentProps<"button">> = ({
 
   return (
     <CollapsiblePrimitive.Trigger
-      className="text-txt-primary focus-visible:ring-fr-primary bg-otl-gray-200 group flex items-center gap-0.5 rounded-md p-1 px-1 focus:outline-none focus-visible:ring focus-visible:ring-inset sm:bg-transparent sm:pl-1.5 xl:rounded-sm"
+      className="text-txt-primary focus-ring-inset bg-otl-gray-200 group flex items-center gap-0.5 rounded-md p-1 px-1 outline-none sm:bg-transparent sm:pl-1.5 xl:rounded-sm"
       tabIndex={0}
       onClick={handleToggle}
       {...props}

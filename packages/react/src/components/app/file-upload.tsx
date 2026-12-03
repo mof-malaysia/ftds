@@ -356,7 +356,7 @@ const FileUpload = forwardRef<HTMLInputElement, FileUploadProps>(
             // Inside an invalid Field
             "has-[input[data-invalid]]:border-bg-danger-600",
             // The hidden input owns focus; show the ring on the zone
-            "has-[input:focus-visible]:outline-fr-primary has-[input:focus-visible]:outline-2 has-[input:focus-visible]:outline-offset-2 has-[input:focus-visible]:outline-solid",
+            "has-[input:focus-visible]:outline-fr-primary has-[input:focus-visible]:outline-3 has-[input:focus-visible]:outline-offset-2 has-[input:focus-visible]:outline-solid has-[input:focus-visible]:shadow-[0_0_0_2px_rgb(var(--txt-black-900))]",
             "data-[disabled]:cursor-not-allowed",
           )}
         >

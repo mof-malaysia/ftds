@@ -155,7 +155,7 @@ const DialogBody: ForwardRefExoticComponent<
           className={cn(
             "z-overlay fixed inset-0",
             "h-full w-full",
-            "bg-scrim/40",
+            "bg-scrim/50",
             "data-[open]:animate-in data-[open]:fade-in-0",
             "data-[closed]:animate-out data-[closed]:fill-mode-forwards data-[closed]:fade-out-0",
             // Same duration as the popup, so neither finishes early and snaps back
@@ -170,7 +170,7 @@ const DialogBody: ForwardRefExoticComponent<
             "flex flex-col items-start",
             "rounded-lg",
             "shadow-dialog",
-            "bg-bg-white",
+            "bg-bg-dialog",
             // Fade and scale from the centre only. Tailwind v4 centres with the `translate`
             // property, so v3-style slide-in-from-left-1/2 offsets would add, not cancel.
             "data-[open]:animate-in data-[open]:fade-in-0 data-[open]:zoom-in-95",
@@ -322,10 +322,7 @@ const DialogTitle: ForwardRefExoticComponent<DialogTitleProps> = forwardRef(
   ({ className, ...props }, ref) => (
     <DialogPrimitive.Title
       ref={ref}
-      className={cn(
-        "text-body-lg text-txt-black-900 font-body font-semibold",
-        className,
-      )}
+      className={cn("text-subtitle text-txt-black-900", className)}
       {...props}
     />
   ),

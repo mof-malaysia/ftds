@@ -127,7 +127,7 @@ const TaskListItemTitle: ForwardRefExoticComponent<TaskListItemTitleProps> =
               "hover:decoration-2 [li:hover_&]:decoration-2",
               // Stretch the hit area over the row
               "after:absolute after:inset-0 after:content-['']",
-              "focus-visible:after:outline-fr-primary focus-visible:after:outline-2 focus-visible:after:-outline-offset-2 focus-visible:after:outline-solid",
+              "focus-visible:shadow-none focus-visible:after:outline-fr-primary focus-visible:after:outline-3 focus-visible:after:-outline-offset-5 focus-visible:after:outline-solid focus-visible:after:shadow-[inset_0_0_0_2px_rgb(var(--txt-black-900))]",
             ],
             className,
           ),

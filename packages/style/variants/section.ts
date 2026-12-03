@@ -41,7 +41,7 @@ export const container_cva = cva("mx-auto flex w-full flex-col gap-10", {
  * The item shows the focus ring; the link text underlines on hover.
  */
 export const linked_item_class =
-  "group relative has-[a:focus-visible]:ring-2 has-[a:focus-visible]:ring-fr-primary has-[a:focus-visible]:ring-offset-2";
+  "group relative has-[a:focus-visible]:outline-3 has-[a:focus-visible]:outline-solid has-[a:focus-visible]:outline-offset-2 has-[a:focus-visible]:outline-fr-primary has-[a:focus-visible]:shadow-[0_0_0_2px_rgb(var(--txt-black-900))]";
 export const stretched_link_class =
   "outline-none after:absolute after:inset-0 group-hover:underline group-hover:underline-offset-4";
 

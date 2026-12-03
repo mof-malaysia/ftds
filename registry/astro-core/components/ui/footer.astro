@@ -3,7 +3,13 @@ import type { HTMLAttributes } from "astro/types";
 import type { VariantProps } from "class-variance-authority";
 import { cn } from "@/lib/ftds/utils";
 import { label, resolveLang, type Lang } from "@/lib/ftds/i18n";
-import { footer_cva, footer_link_class } from "@/components/ui/footer.variants";
+import {
+  footer_cva,
+  footer_link_class,
+  footer_muted_class,
+  footer_strong_class,
+  footer_surface,
+} from "@/components/ui/footer.variants";
 import Link from "@/components/ui/link.astro";
 
 /**
@@ -82,7 +88,11 @@ const copyrightText =
 const hasLinks = links.length > 0 || slots.has("links");
 ---
 
-<Tag class={cn(footer_cva({ tone }), className)} {...props}>
+<Tag
+  {...footer_surface(tone)}
+  class={cn(footer_cva({ tone }), className)}
+  {...props}
+>
   <div
     class={cn(
       "gap-stack-sm py-surface mx-auto flex w-full max-w-[1280px] flex-col px-4 md:flex-row md:flex-wrap md:items-center md:gap-x-6 md:px-6",
@@ -92,14 +102,14 @@ const hasLinks = links.length > 0 || slots.has("links");
   >
     {
       (copyrightText || slots.has("copyright")) && (
-        <p class="text-txt-black-900 font-semibold">
+        <p class={cn(footer_strong_class, "font-semibold")}>
           <slot name="copyright">{copyrightText}</slot>
         </p>
       )
     }
     {
       (meta || slots.has("meta")) && (
-        <p class="text-txt-black-700 tabular-nums lining-nums">
+        <p class={cn(footer_muted_class, "tabular-nums lining-nums")}>
           <slot name="meta">{meta}</slot>
         </p>
       )

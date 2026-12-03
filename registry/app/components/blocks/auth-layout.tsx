@@ -67,7 +67,7 @@ const AuthLayout = forwardRef<HTMLElement, AuthLayoutProps>(
         <div
           className={cn(
             // Sheet on the Well: tone, not a shadow, lifts the panel (DESIGN.md, Elevation)
-            "bg-bg-white gap-stack-lg flex flex-col rounded-lg p-6 sm:p-8",
+            "bg-bg-white border border-otl-gray-200 gap-stack-lg flex flex-col rounded-lg p-6 sm:p-8",
             panelClassName,
           )}
         >

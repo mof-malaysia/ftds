@@ -37,7 +37,7 @@ const stat_cva = cva(
   {
     variants: {
       surface: {
-        sheet: "bg-bg-white p-surface",
+        sheet: "bg-bg-white border border-otl-gray-200 rounded-lg p-surface",
         well: "bg-bg-washed p-surface",
         none: "",
       },

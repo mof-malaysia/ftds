@@ -8,7 +8,7 @@ import { cva } from "class-variance-authority";
 
 export const card_cva = cva(
   [
-    "font-body text-txt-black-900 flex flex-col rounded-lg",
+    "font-body text-txt-black-900 flex flex-col rounded-lg border border-otl-gray-200",
     "gap-stack-lg p-surface",
   ],
   {

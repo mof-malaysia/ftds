@@ -242,9 +242,9 @@
         "@base-ui/react@^1.9.0"
       ],
       "registryDependencies": [
-        "mof-malaysia/ftds/footer",
         "mof-malaysia/ftds/link",
-        "mof-malaysia/ftds/utils"
+        "mof-malaysia/ftds/utils",
+        "mof-malaysia/ftds/variants-footer"
       ],
       "files": [
         {

@@ -81,7 +81,7 @@ const id = uniqueId("cookie-banner");
   >
     <Cross aria-hidden="true" />
   </Button>
-  <h2 id={`${id}-title`} class="text-body-md text-txt-black-900 pr-8 font-semibold">
+  <h2 id={`${id}-title`} class="text-subtitle text-txt-black-900 pr-8">
     <slot name="title">{title ?? label(lang, "cookieBannerTitle")}</slot>
   </h2>
   <div id={`${id}-description`} class="text-body-sm text-txt-black-900 font-normal">

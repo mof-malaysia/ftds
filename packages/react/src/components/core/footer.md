@@ -36,7 +36,7 @@ export function ServiceFooter() {
 }
 ```
 
-Under a `SiteFooter`, render the `Footer` as a `<div>` so the page keeps one footer landmark, and use the `well` tone if it sits on a Well:
+Under a `SiteFooter`, render the `Footer` as a `<div>` so the page keeps one footer landmark:
 
 ```tsx
 import {
@@ -48,7 +48,7 @@ import {
 
 export function LegalRow() {
   return (
-    <Footer render={<div />} tone="well">
+    <Footer render={<div />}>
       <FooterCopyright>© 2026 Ministry of Finance Malaysia</FooterCopyright>
       <FooterLinks aria-label="Legal">
         <FooterLink href="/privacy">Privacy policy</FooterLink>
@@ -62,7 +62,7 @@ export function LegalRow() {
 ## Notes
 
 - `Footer` renders a `<footer>`, the page's contentinfo landmark. Have only one per page.
-- `tone` is `paper` (default, `bg-bg-gray-50`) or `well` (`bg-bg-washed`). A single hairline sits on top; don't add more borders.
+- `tone` is `brand` (default: Biru Dalam with Kertas text), `paper` (`bg-bg-gray-50`) or `well` (`bg-bg-washed`). A single hairline sits on top; don't add more borders.
 - `FooterLinks` renders a `<nav>` with a list, labelled "Footer" by default; pass `aria-label` to name or translate it. Placed last, it aligns to the end of the row on wide screens.
 - `FooterLink` takes `Link` props (`href`, `newTab`, `render` for your router's link) and is underlined on hover.
 - `containerClassName` styles the inner row, which is centred at 1280px.

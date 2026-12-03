@@ -88,7 +88,7 @@ const drawer_viewport_cva = cva("fixed inset-0 z-modal flex", {
 
 const drawer_popup_cva = cva(
   [
-    "bg-bg-white text-txt-black-900 shadow-dialog font-body relative box-border flex flex-col overflow-hidden outline-none",
+    "bg-bg-dialog text-txt-black-900 shadow-dialog font-body relative box-border flex flex-col overflow-hidden outline-none",
     "transition-transform duration-200 ease-standard motion-reduce:transition-none",
     "data-[swiping]:select-none data-[swiping]:duration-0",
     // A fast swipe closes faster
@@ -136,7 +136,7 @@ interface DrawerContentProps extends WithClassName<DrawerPrimitive.Popup.Props> 
 }
 
 /**
- * Renders `Portal` → scrim (Ink at 40%) → `Viewport` → `Popup` (Sheet with the Lift shadow).
+ * Renders `Portal` → scrim (Biru Dalam at 50%) → `Viewport` → `Popup` (Kad with the Lift shadow).
  * The scrim fades as the drawer is swiped.
  */
 const DrawerContent = forwardRef<HTMLDivElement, DrawerContentProps>(
@@ -161,7 +161,7 @@ const DrawerContent = forwardRef<HTMLDivElement, DrawerContentProps>(
         <DrawerPrimitive.Backdrop
           className={cn(
             "bg-scrim z-overlay fixed inset-0 min-h-dvh",
-            "opacity-[calc(0.4*(1-var(--drawer-swipe-progress,0)))]",
+            "opacity-[calc(0.5*(1-var(--drawer-swipe-progress,0)))]",
             "ease-standard transition-opacity duration-200 motion-reduce:transition-none",
             "data-[ending-style]:opacity-0 data-[starting-style]:opacity-0",
             "data-[ending-style]:duration-[calc(var(--drawer-swipe-strength,1)*200ms)] data-[swiping]:duration-0",

@@ -517,7 +517,7 @@ const CarouselDots: ForwardRefExoticComponent<
             onClick={() => scrollTo(i)}
             className={cn(
               "group flex h-6 min-w-6 cursor-pointer items-center justify-center rounded-full outline-none",
-              "focus-visible:outline-fr-primary focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-solid",
+              "focus-ring ",
             )}
           >
             <span

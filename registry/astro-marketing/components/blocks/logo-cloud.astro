@@ -62,7 +62,7 @@ const imgClass = cn(
   >
     {
       hasTitle && (
-        <h2 id={titleId} class="text-txt-black-700 text-body-md text-center font-semibold">
+        <h2 id={titleId} class="font-body text-txt-black-700 text-body-md text-center font-semibold">
           <slot name="title">{title}</slot>
         </h2>
       )
@@ -74,7 +74,7 @@ const imgClass = cn(
             {logo.href ? (
               <a
                 href={logo.href}
-                class="group focus-visible:outline-fr-primary flex items-center rounded-md outline-none focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-solid"
+                class="focus-ring group flex items-center rounded-md outline-none "
               >
                 <img
                   src={logo.src}

@@ -31,16 +31,16 @@ type PanelVariant = "success" | "info" | "warning" | "danger";
 
 const panel_cva = cva(
   [
-    "group/panel font-body flex w-full flex-col items-start gap-stack-md rounded-lg p-6 md:p-8",
+    "group/panel font-body flex w-full flex-col items-start gap-stack-md rounded-lg border p-6 md:p-8",
     "in-data-[density=compact]:p-4 md:in-data-[density=compact]:p-6",
   ],
   {
     variants: {
       variant: {
-        success: "bg-bg-success-50",
-        info: "bg-bg-primary-50",
-        warning: "bg-bg-warning-50",
-        danger: "bg-bg-danger-50",
+        success: "bg-bg-success-50 border-otl-success-200",
+        info: "bg-bg-primary-100 border-otl-primary-200",
+        warning: "bg-bg-warning-50 border-otl-warning-200",
+        danger: "bg-bg-danger-50 border-otl-danger-200",
       },
     },
     defaultVariants: { variant: "success" },

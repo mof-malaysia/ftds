@@ -59,7 +59,7 @@ const LogoCloud: ForwardRefExoticComponent<
         {title && (
           <h2
             id={titleId}
-            className="text-txt-black-700 text-body-md text-center font-semibold"
+            className="font-body text-txt-black-700 text-body-md text-center font-semibold"
           >
             {title}
           </h2>
@@ -83,7 +83,7 @@ const LogoCloud: ForwardRefExoticComponent<
                     href={logo.href}
                     className={cn(
                       "group flex items-center rounded-md outline-none",
-                      "focus-visible:outline-fr-primary focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-solid",
+                      "focus-ring",
                     )}
                   >
                     {image}
