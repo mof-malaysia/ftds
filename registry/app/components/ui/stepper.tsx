@@ -225,7 +225,7 @@ const StepperItem = forwardRef<HTMLLIElement, StepperItemProps>(
         <span
           aria-hidden
           className={cn(
-            "h-0.5 min-w-4 flex-1 rounded-full group-last/step:hidden",
+            "h-0.5 min-w-4 flex-1 group-last/step:hidden",
             state === "complete" ? "bg-bg-primary-600" : "bg-bg-track",
           )}
         />

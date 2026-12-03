@@ -55,7 +55,7 @@ export const Combos = createRender(() => (
 
 /** On dark surfaces (tooltips, primary buttons) use `inverse`. */
 export const Inverse = createRender(() => (
-  <div className="bg-bg-black-900 text-txt-white inline-flex items-center gap-2 rounded-sm px-3 py-2 text-xs">
+  <div className="bg-bg-black-900 text-txt-white inline-flex items-center gap-2 rounded-sm px-3 py-2 text-sm">
     Go to cases <Kbd combo="g c" inverse />
   </div>
 ));

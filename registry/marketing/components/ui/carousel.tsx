@@ -523,7 +523,7 @@ const CarouselDots: ForwardRefExoticComponent<
             <span
               aria-hidden
               className={cn(
-                "ease-standard block h-2 rounded-full transition-[width,background-color] duration-200 motion-reduce:transition-none",
+                "ease-standard block h-2 rounded-xs transition-[width,background-color] duration-200 motion-reduce:transition-none",
                 current
                   ? "bg-bg-primary-600 w-5"
                   : "bg-bg-black-400 group-hover:bg-bg-black-500 w-2",

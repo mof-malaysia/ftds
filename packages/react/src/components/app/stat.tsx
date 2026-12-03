@@ -84,13 +84,13 @@ interface StatValueProps extends Omit<ComponentProps<"p">, "prefix"> {
   suffix?: ReactNode;
 }
 
-/** The figure: Headline size, 600, tabular numerals. */
+/** The figure: Spectral 500, tabular lining numerals. */
 const StatValue = forwardRef<HTMLParagraphElement, StatValueProps>(
   ({ className, prefix, suffix, children, ...props }, ref) => (
     <p
       ref={ref}
       className={cn(
-        "text-headline text-txt-black-900 flex flex-wrap items-baseline gap-x-1.5 tabular-nums lining-nums",
+        "font-heading text-txt-black-900 flex flex-wrap items-baseline gap-x-1.5 text-[1.75rem] leading-tight font-medium tracking-[-0.015em] tabular-nums lining-nums in-data-[density=compact]:text-[1.5rem]",
         className,
       )}
       {...props}

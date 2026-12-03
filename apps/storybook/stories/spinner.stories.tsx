@@ -81,7 +81,7 @@ export const WithButton: Story = {
   ...createStory({}),
   render: () => (
     <Button disabled>
-      <Spinner color="white"></Spinner>
+      <Spinner></Spinner>
       Button
     </Button>
   ),

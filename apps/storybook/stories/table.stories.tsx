@@ -118,7 +118,7 @@ const header = (
 
 const rows = payments.map((payment) => (
   <TableRow key={payment.ref}>
-    <TableCell className="font-medium">{payment.ref}</TableCell>
+    <TableCell className="font-semibold">{payment.ref}</TableCell>
     <TableCell>{payment.description}</TableCell>
     <TableCell>{payment.date}</TableCell>
     <TableCell numeric>{payment.amount}</TableCell>
@@ -222,7 +222,7 @@ export const SelectedRow: Story = createStory({
       <TableBody>
         {payments.map((payment, i) => (
           <TableRow key={payment.ref} data-selected={i === 2 || undefined}>
-            <TableCell className="font-medium">{payment.ref}</TableCell>
+            <TableCell className="font-semibold">{payment.ref}</TableCell>
             <TableCell>{payment.description}</TableCell>
             <TableCell>{payment.date}</TableCell>
             <TableCell numeric>{payment.amount}</TableCell>

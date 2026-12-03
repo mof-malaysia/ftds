@@ -20,7 +20,7 @@ import {
   media_cva,
   plate_band_class,
   plate_class,
-  plate_content_cva,
+  plate_content_class,
   plate_field_class,
   plate_rosette_class,
   plate_watermark_class,
@@ -151,15 +151,10 @@ const Hero: ForwardRefExoticComponent<HeroProps & RefAttributes<HTMLElement>> =
               </>
             )}
             <div
-              className={
-                plate
-                  ? cn(
-                      plate_content_cva({ align }),
-                      content_cva({ layout, align, mediaPosition, tone }),
-                      "max-w-none md:max-w-[60%]",
-                    )
-                  : content_cva({ layout, align, mediaPosition, tone })
-              }
+              className={cn(
+                content_cva({ layout, align, mediaPosition, tone }),
+                plate && plate_content_class,
+              )}
             >
               {eyebrow &&
                 (typeof eyebrow === "string" ? (

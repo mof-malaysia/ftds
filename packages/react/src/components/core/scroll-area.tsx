@@ -57,7 +57,7 @@ const ScrollAreaThumb = forwardRef<
   <ScrollAreaPrimitive.Thumb
     ref={ref}
     className={cn(
-      "bg-bg-primary-600 hover:bg-bg-primary-700 rounded-full",
+      "bg-bg-primary-600 hover:bg-bg-primary-700 rounded-xs",
       "data-[orientation=vertical]:w-full data-[orientation=horizontal]:h-full",
       className,
     )}

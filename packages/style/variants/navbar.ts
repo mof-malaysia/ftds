@@ -35,14 +35,14 @@ export const navbar_brand_image_class =
 /** The site title beside the logo; a long one is set smaller over two lines. */
 export const navbar_logo_cva = cva(
   [
-    "font-semibold max-w-[200px] font-heading text-txt-black-900 line-clamp-2",
+    "font-medium max-w-[200px] font-heading text-txt-black-900 line-clamp-2",
     "in-data-[surface=brand]:text-txt-on-brand",
   ],
   {
     variants: {
       too_long: {
         false: "text-body-lg max-md:text-body-md max-md:leading-tight",
-        true: "text-body-xs leading-[14px] line-clamp-2",
+        true: "text-label-compact leading-[15px] line-clamp-2",
       },
     },
     defaultVariants: {

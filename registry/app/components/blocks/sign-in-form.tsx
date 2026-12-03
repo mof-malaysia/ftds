@@ -193,14 +193,7 @@ const SignInForm = forwardRef<HTMLDivElement, SignInFormProps>(
           onClick={onClick}
           className="w-full justify-center"
         >
-          {isPending(method) ? (
-            <Spinner
-              color={isPrimary(method) ? "white" : "gray"}
-              label={null}
-            />
-          ) : (
-            icon
-          )}
+          {isPending(method) ? <Spinner label={null} /> : icon}
           {label}
         </Button>
         <p className="text-content text-txt-black-700 text-center">{hint}</p>
@@ -282,12 +275,7 @@ const SignInForm = forwardRef<HTMLDivElement, SignInFormProps>(
             disabled={busy}
             className="w-full justify-center"
           >
-            {isPending("password") && (
-              <Spinner
-                color={isPrimary("password") ? "white" : "gray"}
-                label={null}
-              />
-            )}
+            {isPending("password") && <Spinner label={null} />}
             {isPending("password") ? labels.pending : labels.submit}
           </Button>
         </form>

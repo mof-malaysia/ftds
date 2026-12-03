@@ -62,7 +62,7 @@ const Filters = ({ side, label }: { side?: DrawerSide; label: string }) => {
         </DrawerHeader>
         <DrawerBody>
           <fieldset className="flex flex-col gap-3">
-            <legend className="text-txt-black-900 mb-2 font-medium">
+            <legend className="text-txt-black-900 mb-2 font-semibold">
               Status
             </legend>
             {statuses.map((status, i) => (
@@ -128,7 +128,7 @@ const ControlledDrawer = () => {
           <DrawerBody>
             <dl className="grid grid-cols-[auto_1fr] gap-x-6 gap-y-2">
               <dt className="text-txt-black-700">Amount</dt>
-              <dd className="font-medium lining-nums tabular-nums">
+              <dd className="font-semibold lining-nums tabular-nums">
                 RM 1,240.00
               </dd>
               <dt className="text-txt-black-700">Officer</dt>

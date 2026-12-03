@@ -45,7 +45,7 @@ const Live = (props: Partial<React.ComponentProps<typeof OtpVerify>>) => {
   const [verified, setVerified] = React.useState(false);
   if (verified)
     return (
-      <p role="status" className="text-txt-success text-content font-medium">
+      <p role="status" className="text-txt-success text-content font-semibold">
         Verified. You can continue.
       </p>
     );

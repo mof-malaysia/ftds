@@ -57,11 +57,11 @@ const Officer = () => (
         </div>
         <dl className="mt-3 grid grid-cols-[auto_1fr] gap-x-3 gap-y-1">
           <dt className="text-txt-black-700">Open cases</dt>
-          <dd className="text-txt-black-900 font-medium lining-nums tabular-nums">
+          <dd className="text-txt-black-900 font-semibold lining-nums tabular-nums">
             14
           </dd>
           <dt className="text-txt-black-700">Extension</dt>
-          <dd className="text-txt-black-900 font-medium lining-nums tabular-nums">
+          <dd className="text-txt-black-900 font-semibold lining-nums tabular-nums">
             03-8882 3000
           </dd>
         </dl>

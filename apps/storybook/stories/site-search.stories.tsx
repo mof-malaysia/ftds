@@ -81,7 +81,7 @@ const InPage = () => {
       {searched !== null && (
         <p className="text-txt-black-700 text-content">
           Showing results for{" "}
-          <span className="text-txt-black-900 font-medium">
+          <span className="text-txt-black-900 font-semibold">
             {searched || "everything"}
           </span>
           .

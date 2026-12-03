@@ -22,7 +22,7 @@ import { cn } from "@/lib/ftds/utils";
 // small (16px) is too small to tap comfortably on its own
 const switch_cva = cva(
   [
-    "relative inline-flex shrink-0 cursor-pointer items-center rounded-full p-[3px] outline-none",
+    "relative inline-flex shrink-0 cursor-pointer items-center rounded-md p-[3px] outline-none",
     "bg-otl-control hover:bg-otl-control-hover transition-colors duration-200 ease-standard",
     "data-[checked]:bg-bg-primary-600 data-[checked]:hover:bg-bg-primary-700",
     "focus-ring",

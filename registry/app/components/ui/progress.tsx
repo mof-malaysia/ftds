@@ -66,7 +66,7 @@ const Progress = forwardRef<
 Progress.displayName = "Progress";
 
 const progress_track_cva = cva(
-  "bg-bg-track relative col-span-full block w-full overflow-hidden rounded-full",
+  "bg-bg-track relative col-span-full block w-full overflow-hidden rounded-xs",
   {
     variants: {
       size: {
@@ -88,7 +88,7 @@ interface ProgressTrackProps
 
 /** Shared with Meter. */
 const progress_indicator_base_class = cn(
-  "block h-full rounded-full",
+  "block h-full rounded-xs",
   "transition-[width,background-color] duration-200 ease-standard motion-reduce:transition-none",
 );
 const progress_label_class =

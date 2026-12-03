@@ -124,7 +124,9 @@ export const CASES: OfficerCase[] = Array.from({ length: 36 }, (_, i) => {
 });
 
 export const DueCell = ({ item }: { item: OfficerCase }) => (
-  <span className={item.dueIn < 0 ? "text-txt-danger font-medium" : undefined}>
+  <span
+    className={item.dueIn < 0 ? "text-txt-danger font-semibold" : undefined}
+  >
     {item.due}
     {item.dueIn < 0 && " · Overdue"}
     {item.dueIn === 0 && " · Today"}
@@ -220,8 +222,9 @@ export const EVENTS: ActivityEvent[] = [
     actor: { name: ME, role: "Reviewing officer" },
     action: (
       <>
-        changed the status from <strong className="font-medium">Pending</strong>{" "}
-        to <strong className="font-medium">In review</strong>
+        changed the status from{" "}
+        <strong className="font-semibold">Pending</strong> to{" "}
+        <strong className="font-semibold">In review</strong>
       </>
     ),
     at: "2026-10-27T09:40:00+08:00",
@@ -232,7 +235,7 @@ export const EVENTS: ActivityEvent[] = [
     actor: { name: "Lim Wei Jie", role: "Supervisor" },
     action: (
       <>
-        assigned the case to <strong className="font-medium">{ME}</strong>
+        assigned the case to <strong className="font-semibold">{ME}</strong>
       </>
     ),
     at: "2026-10-24T14:10:00+08:00",

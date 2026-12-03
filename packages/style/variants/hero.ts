@@ -150,14 +150,9 @@ export const plate_band_class = "px-4 pt-7 pb-2 md:px-6";
 export const plate_class =
   "relative isolate mx-auto flex w-full max-w-[1280px] flex-col overflow-hidden rounded-lg border border-otl-gray-200 bg-bg-white lg:min-h-[min(41.6vw,520px)] lg:justify-center";
 
-export const plate_content_cva = cva(
-  "flex flex-col items-start gap-6 px-5 py-8 md:max-w-[60%] md:p-12 lg:p-16",
-  {
-    variants: {
-      align: { start: "", center: "" },
-    },
-  },
-);
+/** Added to the stacked `content_cva`: the text keeps to the left 60%. */
+export const plate_content_class =
+  "max-w-none px-5 py-8 md:max-w-[60%] md:p-12 lg:p-16";
 
 export const plate_field_class =
   "pointer-events-none absolute inset-0 -z-10 size-full text-brand-line opacity-40 [mask-image:linear-gradient(to_right,transparent_0_60%,#000)] max-md:hidden";

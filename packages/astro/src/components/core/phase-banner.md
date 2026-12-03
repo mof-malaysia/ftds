@@ -19,7 +19,7 @@ import Link from "@/components/ui/link.astro";
 ---
 
 <PhaseBanner phase="Beta">
-  Ini perkhidmatan baharu. <Link href="/maklum-balas" primary class="font-medium">Maklum balas</Link>
+  Ini perkhidmatan baharu. <Link href="/maklum-balas" primary class="font-semibold">Maklum balas</Link>
   anda membantu kami menambah baiknya.
 </PhaseBanner>
 ```
@@ -28,5 +28,5 @@ import Link from "@/components/ui/link.astro";
 
 - `phase` is the tag text ("Beta" by default; the `phase` slot overrides it), and `tagVariant` its colour: `primary` (default) for Alpha and Beta, `warning` for Maintenance.
 - The default slot is the message, wrapped in a `<p>`, so pass inline content only. Without it, the dictionary's message shows in the page's language.
-- For the feedback link use `<Link primary class="font-medium">`, as React's `PhaseBannerLink` does.
+- For the feedback link use `<Link primary class="font-semibold">`, as React's `PhaseBannerLink` does.
 - `class` styles the full-width bar and `containerClass` the inner row, centred at 1280px. It scrolls away with the page; don't make it sticky.

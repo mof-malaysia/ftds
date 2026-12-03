@@ -55,7 +55,7 @@ OTPFieldSlot.displayName = "OTPFieldSlot";
 /** Visual divider between groups of slots, e.g. `123 – 456`. */
 const OTPFieldSeparator = ({ className }: { className?: string }) => (
   <OTPFieldPrimitive.Separator
-    className={cn("bg-otl-control h-0.5 w-3 rounded-full", className)}
+    className={cn("bg-otl-control h-0.5 w-3", className)}
   />
 );
 OTPFieldSeparator.displayName = "OTPFieldSeparator";

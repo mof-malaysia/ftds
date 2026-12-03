@@ -81,7 +81,7 @@ export const ProfilePage = () => {
             ["Nationality", "Malaysian"],
           ].map(([term, value]) => (
             <div key={term}>
-              <dt className="text-label-compact text-txt-black-700 font-medium">
+              <dt className="text-label-compact text-txt-black-700 font-semibold">
                 {term}
               </dt>
               <dd className="text-content text-txt-black-900 m-0 mt-0.5">

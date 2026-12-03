@@ -310,7 +310,7 @@ export function ReceiptPage() {
         onPrint={() => window.print()}
         onDownload={() => {}}
         actions={
-          <Link href="#" primary className="text-label-md font-medium">
+          <Link href="#" primary className="text-label-md font-semibold">
             Go to your dashboard
           </Link>
         }
@@ -442,7 +442,7 @@ export function DashboardPage({ empty = false }: { empty?: boolean }) {
                       <Link
                         href="#"
                         underline="hover"
-                        className="text-content font-medium"
+                        className="text-content font-semibold"
                       >
                         {payment.what}
                       </Link>
@@ -450,7 +450,7 @@ export function DashboardPage({ empty = false }: { empty?: boolean }) {
                         {payment.when}
                       </span>
                     </div>
-                    <span className="text-content shrink-0 font-medium lining-nums tabular-nums">
+                    <span className="text-content shrink-0 font-semibold lining-nums tabular-nums">
                       {payment.amount}
                     </span>
                   </li>

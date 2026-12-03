@@ -529,7 +529,7 @@ const ComboboxChip = forwardRef<
   <ComboboxPrimitive.Chip
     ref={ref}
     className={cn(
-      "bg-bg-washed-active text-txt-black-900 inline-flex max-w-full items-center gap-0.5 rounded-full py-0.5 pr-0.5 pl-2.5",
+      "bg-bg-washed-active text-txt-black-900 inline-flex max-w-full items-center gap-0.5 rounded-tag py-0.5 pr-0.5 pl-2.5",
       "font-body text-body-sm in-data-[density=compact]:text-label-compact font-semibold",
       "focus-ring outline-none",
       "data-[disabled]:text-txt-black-disabled",
@@ -549,7 +549,7 @@ const ComboboxChipRemove = forwardRef<
     ref={ref}
     aria-label="Remove"
     className={cn(
-      "text-txt-black-700 inline-flex size-5 shrink-0 cursor-pointer items-center justify-center rounded-full outline-none",
+      "text-txt-black-700 inline-flex size-5 shrink-0 cursor-pointer items-center justify-center rounded-sm outline-none",
       "hover:bg-bg-black-300 hover:text-txt-black-900 transition-colors duration-150 motion-reduce:transition-none",
       "focus-ring",
       "[&>svg]:size-3.5",

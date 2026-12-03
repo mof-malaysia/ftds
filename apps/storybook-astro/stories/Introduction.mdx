@@ -10,7 +10,7 @@ import { tag_cva } from "@mof-malaysia/ftds-style/variants/tag";
 
 export const Section = ({ title, children }) => (
   <section className="mt-12">
-    <h2 className="text-txt-black-900 mb-4 text-lg font-semibold tracking-tight">
+    <h2 className="text-txt-black-900 text-subtitle mb-4">
       {title}
     </h2>
     {children}
@@ -51,7 +51,7 @@ export const StoryLink = ({ id, className, children }) => (
 export const TierCard = ({ name, components, unit = "components", stories, id, children, examples }) => (
   <StoryLink
     id={id}
-    className="bg-bg-washed hover:bg-bg-washed-active group flex flex-col gap-2 rounded-xl p-5 no-underline transition-colors"
+    className="bg-bg-washed hover:bg-bg-washed-active group flex flex-col gap-2 rounded-lg p-5 no-underline transition-colors"
   >
     <div className="flex items-baseline justify-between">
       <span className="text-txt-black-900 font-semibold">{name}</span>
@@ -60,7 +60,7 @@ export const TierCard = ({ name, components, unit = "components", stories, id, c
       </span>
     </div>
     <p className="text-txt-black-700 text-sm leading-relaxed">{children}</p>
-    <p className="text-txt-black-500 mt-auto pt-2 text-xs">{examples}</p>
+    <p className="text-txt-black-500 mt-auto pt-2 text-label-compact">{examples}</p>
   </StoryLink>
 );
 
@@ -70,7 +70,7 @@ export const Principle = ({ index, title, children }) => (
       {index}
     </span>
     <div>
-      <p className="text-txt-black-900 font-medium">{title}</p>
+      <p className="text-txt-black-900 font-semibold">{title}</p>
       <p className="text-txt-black-700 mt-1 text-sm leading-relaxed">
         {children}
       </p>
@@ -79,26 +79,26 @@ export const Principle = ({ index, title, children }) => (
 );
 
 export const Tip = ({ title, children }) => (
-  <div className="bg-bg-washed rounded-xl p-4">
-    <p className="text-txt-black-900 text-sm font-medium">{title}</p>
+  <div className="bg-bg-washed rounded-lg p-4">
+    <p className="text-txt-black-900 text-sm font-semibold">{title}</p>
     <p className="text-txt-black-700 mt-1 text-sm leading-relaxed">{children}</p>
   </div>
 );
 
 export const Code = ({ children }) => (
-  <code className="bg-bg-washed rounded px-1 py-0.5 text-xs">{children}</code>
+  <code className="bg-bg-washed rounded px-1 py-0.5 text-label-compact">{children}</code>
 );
 
 {/* The page lives in an export so MDX leaves its JSX alone: in the MDX body,
     text lines become markdown paragraphs and <a> becomes Storybook's docs link. */}
 
 export const IntroPage = () => (
-  <div className="text-txt-black-900 mx-auto max-w-3xl px-6 py-12 font-sans">
+  <div className="text-txt-black-900 mx-auto max-w-3xl px-6 py-12 font-body">
     <header>
-      <p className="text-txt-primary text-sm font-medium">
+      <p className="text-txt-primary text-sm font-semibold">
         Ministry of Finance Malaysia
       </p>
-      <h1 className="mt-2 text-4xl font-semibold tracking-tight">
+      <h1 className="text-headline mt-2">
         FTDS for Astro
       </h1>
       <p className="text-txt-black-700 mt-4 max-w-2xl text-lg leading-relaxed">
@@ -122,6 +122,20 @@ export const IntroPage = () => (
         </StoryLink>
       </div>
     </header>
+    <Section title="The look: Ringgit">
+      <p className="text-txt-black-700 mb-4 text-sm leading-relaxed">
+        FTDS is built like the ringgit note: warm note paper (Kertas), intaglio
+        ink, one navy for the brand and the primary action, Spectral for
+        headings and Source Sans 3 for everything you read, fill in or count.
+        Flag red and yellow appear only as shape, never as a status. It is
+        light only, in two densities.
+      </p>
+      <p className="text-txt-black-700 text-sm leading-relaxed">
+        The brand pieces are the Mark, Hem, Microtext, Rosette, Watermark and
+        SuccessSeal. They are loudest on a homepage, quietest on an officer's
+        screen, and never sit behind text, forms or tables.
+      </p>
+    </Section>
     <Section title="Astro or React?">
       <p className="text-txt-black-700 mb-4 text-sm leading-relaxed">
         FTDS for Astro sits beside the React library. It does not replace it,
@@ -143,26 +157,26 @@ export const IntroPage = () => (
       <p className="text-txt-black-700 mb-4 text-sm leading-relaxed">
         A selective subset of core and the marketing tier. There are no App
         components, and Astro can have marketing components React doesn't.{" "}
-        <strong className="font-medium">Blocks</strong> are ready-made page
+        <strong className="font-semibold">Blocks</strong> are ready-made page
         sections installed to <Code>components/blocks</Code>.{" "}
-        <strong className="font-medium">Templates</strong> are full pages
+        <strong className="font-semibold">Templates</strong> are full pages
         built from them: pick one, copy it and the blocks it uses from{" "}
         <Code>packages/astro/src/templates</Code>, and swap in your content.
       </p>
       <div className="grid gap-4 sm:grid-cols-2">
         <TierCard
           name="Core"
-          components={17}
-          stories={75}
+          components={22}
+          stories={87}
           id="core-masthead--default"
-          examples="Masthead, Button, Tabs, Breadcrumb, CookieBanner"
+          examples="Masthead, Button, Tabs, Breadcrumb, CookieBanner, Mark"
         >
           Government chrome and the primitives marketing pages need.
         </TierCard>
         <TierCard
           name="Marketing"
-          components={29}
-          stories={92}
+          components={32}
+          stories={111}
           id="marketing-navbar--expressive"
           examples="Navbar, Hero, FeatureGrid, FAQ, Carousel, SiteFooter"
         >

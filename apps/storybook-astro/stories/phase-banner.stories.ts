@@ -11,7 +11,7 @@ export const WithLink = {
   args: {
     phase: "Beta",
     slots: {
-      default: `Ini perkhidmatan baharu. <a href="#" class="${link_cva({ primary: true })} font-medium">Maklum balas</a> anda membantu kami menambah baiknya.`,
+      default: `Ini perkhidmatan baharu. <a href="#" class="${link_cva({ primary: true })} font-semibold">Maklum balas</a> anda membantu kami menambah baiknya.`,
     },
   },
 };

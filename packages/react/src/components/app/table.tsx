@@ -187,7 +187,7 @@ const TableSkeleton: ForwardRefExoticComponent<ComponentProps<"div">> =
   forwardRef(({ className, ...props }, ref) => (
     <Skeleton
       ref={ref}
-      className={cn("h-3 max-w-40 rounded-full", className)}
+      className={cn("h-3 max-w-40 rounded-xs", className)}
       {...props}
     />
   ));

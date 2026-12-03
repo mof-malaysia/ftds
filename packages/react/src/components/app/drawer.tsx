@@ -176,7 +176,7 @@ const DrawerContent = forwardRef<HTMLDivElement, DrawerContentProps>(
             {showHandle && (
               <div
                 aria-hidden
-                className="bg-bg-black-300 mx-auto mt-3 h-1.5 w-12 shrink-0 rounded-full"
+                className="bg-bg-black-300 mx-auto mt-3 h-1.5 w-12 shrink-0 rounded-xs"
               />
             )}
             <DrawerPrimitive.Content className="flex min-h-0 flex-1 flex-col">

@@ -95,7 +95,6 @@ const RadioButton = React.forwardRef<
         "data-[checked]:border-bg-primary-600 data-[checked]:hover:border-bg-primary-700",
         "data-[disabled]:bg-bg-washed data-[disabled]:border-otl-gray-200 data-[disabled]:cursor-not-allowed",
         "data-[checked]:data-[disabled]:border-bg-primary-disabled",
-        "[--radio-dot:rgb(var(--bg-primary-600))] data-[disabled]:[--radio-dot:rgb(var(--bg-primary-disabled))]",
         size === "small" && "size-4",
         size === "medium" && "size-5",
         size === "large" && "size-6",
@@ -106,7 +105,7 @@ const RadioButton = React.forwardRef<
     >
       <RadioPrimitive.Indicator className="flex size-full items-center justify-center">
         <div
-          className="aspect-square w-1/2 rounded-full bg-(--radio-dot)"
+          className="bg-bg-primary-600 in-data-[disabled]:bg-bg-primary-disabled aspect-square w-1/2 rounded-full"
           aria-hidden="true"
         />
       </RadioPrimitive.Indicator>

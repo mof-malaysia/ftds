@@ -25,7 +25,7 @@ export default meta;
 
 const Example = () => (
   <div className="font-body text-txt-black-900 w-80">
-    <p className="text-body-md font-medium">Payment history</p>
+    <p className="text-body-md font-semibold">Payment history</p>
     <p className="text-body-sm text-txt-black-700">
       Your last 12 months of payments.
     </p>

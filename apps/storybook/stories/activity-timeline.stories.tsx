@@ -97,7 +97,8 @@ export const WithDecision = createRender(() => (
           actor: { name: ME, role: "Reviewing officer" },
           action: (
             <>
-              <strong className="font-medium">approved</strong> the application
+              <strong className="font-semibold">approved</strong> the
+              application
             </>
           ),
           at: "2026-10-29T14:30:00+08:00",

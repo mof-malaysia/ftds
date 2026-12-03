@@ -36,7 +36,7 @@ export const CitizenChrome = ({
             <span className="text-txt-black-700 hidden sm:inline">
               Nur Aisyah binti Ahmad
             </span>
-            <Link href="#" underline="hover" primary className="font-medium">
+            <Link href="#" underline="hover" primary className="font-semibold">
               Sign out
             </Link>
           </div>

@@ -25,7 +25,7 @@ export function AssignedOfficer({ photo }: { photo?: string }) {
         <AvatarFallback delay={300}>AY</AvatarFallback>
       </Avatar>
       <div className="flex flex-col">
-        <span className="text-content text-txt-black-900 font-medium">
+        <span className="text-content text-txt-black-900 font-semibold">
           Aminah binti Yusof
         </span>
         <span className="text-content text-txt-black-700">

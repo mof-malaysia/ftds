@@ -89,7 +89,7 @@ const columns: ColumnDef<Record<string, any>>[] = [
     id: "ref",
     header: "Reference",
     accessorKey: "ref",
-    meta: { sortable: true, className: { cell: "font-medium" } },
+    meta: { sortable: true, className: { cell: "font-semibold" } },
   },
   {
     id: "applicant",

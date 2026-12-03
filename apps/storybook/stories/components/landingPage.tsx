@@ -168,7 +168,7 @@ const LatestUpdates = () => (
               className="basis-[85%] md:basis-1/2 lg:basis-1/3"
             >
               <article className="bg-bg-white flex h-full flex-col gap-3 rounded-lg p-6">
-                <p className="text-txt-primary text-body-sm font-medium">
+                <p className="text-txt-primary text-body-sm font-semibold">
                   {u.tag}
                 </p>
                 <h3 className="text-txt-black-900 text-body-lg font-semibold">

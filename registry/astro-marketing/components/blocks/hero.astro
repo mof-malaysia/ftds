@@ -18,7 +18,7 @@ import {
   media_cva,
   plate_band_class,
   plate_class,
-  plate_content_cva,
+  plate_content_class,
   plate_field_class,
   plate_rosette_class,
   plate_watermark_class,
@@ -140,15 +140,10 @@ const secondary = secondary_action(tone, layout);
       )
     }
     <div
-      class={
-        plate
-          ? cn(
-              plate_content_cva({ align }),
-              content_cva({ layout, align, mediaPosition, tone }),
-              "max-w-none md:max-w-[60%]",
-            )
-          : content_cva({ layout, align, mediaPosition, tone })
-      }
+      class={cn(
+                content_cva({ layout, align, mediaPosition, tone }),
+                plate && plate_content_class,
+              )}
     >
       <slot name="eyebrow">
         {eyebrow && <Tag variant="primary" size="medium">{eyebrow}</Tag>}
