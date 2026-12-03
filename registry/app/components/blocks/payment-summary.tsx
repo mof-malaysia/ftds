@@ -71,6 +71,27 @@ function formatAmount(amount: Amount, locale: string, currency: string) {
   );
 }
 
+/**
+ * The one headline amount (DESIGN.md, Amount display): the currency as a raised
+ * small cap and the sen in Dakwat Kedua. A string amount is shown as given.
+ */
+function displayAmount(amount: Amount, locale: string, currency: string) {
+  if (typeof amount === "string") return amount;
+  return new Intl.NumberFormat(locale, { style: "currency", currency })
+    .formatToParts(amount)
+    .map(({ type, value }, i) => (
+      <span
+        key={i}
+        className={cn(
+          type === "currency" && "align-[0.9em] text-[0.42em] tracking-wide",
+          (type === "decimal" || type === "fraction") && "text-txt-black-700",
+        )}
+      >
+        {value}
+      </span>
+    ));
+}
+
 interface MoneyOptions {
   /** @default "MYR" */
   currency?: string;
@@ -457,7 +478,7 @@ const PaymentReceipt = forwardRef<HTMLElement, PaymentReceiptProps>(
               {labels.amountPaid}
             </p>
             <p className="font-heading text-[3rem] leading-none font-medium tracking-[-0.02em] break-all lining-nums tabular-nums sm:text-[4rem]">
-              {formatAmount(amount, locale, currency)}
+              {displayAmount(amount, locale, currency)}
             </p>
           </div>
 
