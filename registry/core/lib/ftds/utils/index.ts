@@ -33,7 +33,7 @@ const twMergeConfig = extendTailwindMerge<"control" | "focus">({
         // DESIGN.md type hierarchy
         "text-display",
         "text-headline",
-        "text-subtitle",
+        "text-title",
         "text-subtitle",
         "text-label-compact",
       ],
