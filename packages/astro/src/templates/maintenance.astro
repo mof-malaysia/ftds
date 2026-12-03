@@ -11,15 +11,21 @@ import Masthead from "@/components/ui/masthead.astro";
 import StatusPage from "@/components/blocks/status-page.astro";
 import Footer from "@/components/ui/footer.astro";
 import Hem from "@/components/ui/hem.astro";
+import Mark from "@/components/ui/mark.astro";
 import Link from "@/components/ui/link.astro";
-import { agency, jataNegara } from "./site";
+import {
+  navbar_service_class,
+  navbar_wordmark_class,
+} from "@mof-malaysia/ftds-style/variants/navbar";
+import { agency } from "./site";
 ---
 
 <Masthead />
 <header class="bg-bg-brand text-txt-on-brand">
   <div class="mx-auto flex w-full max-w-[1280px] items-center gap-3 px-4 py-4 md:px-6">
-    <img src={jataNegara} width="46" height="36" alt="" class="h-9 w-auto" />
-    <p class="text-body-md font-semibold">{agency.name}</p>
+    <Mark />
+    <span class={navbar_wordmark_class}>ftds</span>
+    <p class={navbar_service_class}>{agency.shortName}</p>
   </div>
   <Hem class="text-brand-gold" />
 </header>

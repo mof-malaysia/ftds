@@ -29,9 +29,7 @@ import { SearchIcon } from "@/components/ui/icons/search";
 export function SiteNavbar() {
   return (
     <Navbar>
-      <NavbarLogo src="/images/jata-negara.png" alt="Jata Negara">
-        Ministry of Finance
-      </NavbarLogo>
+      <NavbarLogo>Ministry of Finance</NavbarLogo>
       <NavbarMenu>
         <NavbarMenuItem href="/about">About</NavbarMenuItem>
         <NavbarMenuItem href="/budget" active>
@@ -88,9 +86,7 @@ import { MoneyIcon } from "@/components/ui/icons/money";
 export function AgencyNavbar() {
   return (
     <Navbar>
-      <NavbarLogo src="/images/jata-negara.png" alt="Jata Negara">
-        Ministry of Finance
-      </NavbarLogo>
+      <NavbarLogo>Ministry of Finance</NavbarLogo>
       <NavbarMenu>
         <NavbarMenuDropdown title="I want to" active>
           <NavbarMenuItem

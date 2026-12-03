@@ -232,12 +232,7 @@ export const NavbarCustomFtds = createStory({
 export const NavbarAgencySite = createStory({
   children: (
     <>
-      <NavbarLogo
-        src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Coat_of_arms_of_Malaysia.svg/500px-Coat_of_arms_of_Malaysia.svg.png"
-        alt="Kementerian Kewangan Malaysia"
-      >
-        Ministry of Finance
-      </NavbarLogo>
+      <NavbarLogo>Ministry of Finance</NavbarLogo>
       <NavbarMenu>
         <NavbarMenuItem href="/menu1">Ministry Profile</NavbarMenuItem>
         <NavbarMenuItem href="/menu2">Budget</NavbarMenuItem>
@@ -306,9 +301,6 @@ export const NavbarAgencySite = createStory({
 
 /*========================================================================================================================*/
 /* Expressive submenus: described items, groups, one feature, a footer link, and one shared panel that resizes. */
-
-const MOF_LOGO =
-  "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Coat_of_arms_of_Malaysia.svg/500px-Coat_of_arms_of_Malaysia.svg.png";
 
 const Actions = () => (
   <NavbarAction>
@@ -432,9 +424,7 @@ const AboutDescribed = () => (
 
 const Shell = ({ children }: { children: React.ReactNode }) => (
   <Navbar>
-    <NavbarLogo src={MOF_LOGO} alt="Kementerian Kewangan Malaysia">
-      Ministry of Finance
-    </NavbarLogo>
+    <NavbarLogo>Ministry of Finance</NavbarLogo>
     <NavbarMenu>{children}</NavbarMenu>
     <Actions />
   </Navbar>

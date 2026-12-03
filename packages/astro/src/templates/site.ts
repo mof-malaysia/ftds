@@ -14,14 +14,6 @@ import type NewsList from "@/components/blocks/news-list.astro";
 import type PartnerGrid from "@/components/blocks/partner-grid.astro";
 import type ContactLocations from "@/components/blocks/contact-locations.astro";
 import type PeopleGrid from "@/components/blocks/people-grid.astro";
-// The Jata Negara at twice its 36px display height, inlined as a data URI so
-// the templates need no asset path. In your site, put your crest in public/
-// and point `jataNegara` at it, e.g. "/jata-negara.png".
-import jataNegara from "./jata-negara.png?inline";
-
-/** The agency's logo: the Jata Negara. Use your own crest or wordmark. */
-export { jataNegara };
-
 type NavbarItem = NonNullable<ComponentProps<typeof Navbar>["items"]>[number];
 type FooterGroup = NonNullable<
   ComponentProps<typeof SiteFooter>["groups"]
@@ -43,15 +35,8 @@ export const agency = {
     "Kompleks Kementerian Kewangan, No. 5 Persiaran Perdana, Presint 2, 62592 Putrajaya",
 };
 
-export const brand = {
-  title: agency.shortName,
-  // The title beside it names the site, so the logo is decorative
-  logo: { src: jataNegara, alt: "" },
-  // "Kementerian Kewangan" is 20 characters, one over the default of 19: keep
-  // it at full title size, like the React examples. It wraps to two lines on
-  // a phone.
-  maxChars: 20,
-};
+/** The navbar shows the FTDS lockup with the agency's name; add `logo` for your own. */
+export const brand = { title: agency.shortName };
 
 /** Top navigation. Pass the label of the current section to underline it. */
 export const navItems = (current?: string): NavbarItem[] =>

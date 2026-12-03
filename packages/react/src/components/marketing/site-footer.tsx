@@ -33,7 +33,7 @@ import {
  * <SiteFooter>
  *   <SiteFooterSection>
  *     <SiteFooterInfo>
- *       <SiteFooterLogo logo={<img src="/jata.png" alt="" />} logoTitle="Kementerian Kewangan" />
+ *       <SiteFooterLogo logo={<Mark />} logoTitle="Kementerian Kewangan" />
  *       <p>No. 5 Persiaran Perdana, Presint 2, 62592 Putrajaya</p>
  *     </SiteFooterInfo>
  *     <SiteFooterLinkGroup groupTitle="About us">

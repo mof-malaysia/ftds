@@ -18,6 +18,7 @@ Wrap both in one `<footer>` and pass `as="div"` to each, so the page has a singl
 import SiteFooter from "@/components/ui/site-footer.astro";
 import Footer from "@/components/ui/footer.astro";
 import Link from "@/components/ui/link.astro";
+import Mark from "@/components/ui/mark.astro";
 import Facebook from "@/components/ui/icons/facebook.astro";
 import Youtube from "@/components/ui/icons/youtube.astro";
 
@@ -48,7 +49,7 @@ const socials = [
       },
     ]}
   >
-    <img slot="logo" src="/jata-negara.png" width="46" height="36" alt="" class="h-9 w-auto" />
+    <Mark slot="logo" />
     <p>Kompleks Kementerian Kewangan, No. 5 Persiaran Perdana, Presint 2, 62592 Putrajaya</p>
     <div class="flex gap-1">
       {

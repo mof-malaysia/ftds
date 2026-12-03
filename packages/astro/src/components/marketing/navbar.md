@@ -23,7 +23,7 @@ import Search from "@/components/ui/icons/search.astro";
 ---
 
 <Navbar
-  brand={{ title: "Kementerian Kewangan", logo: { src: "/jata-negara.png", alt: "Jata Negara" } }}
+  brand={{ title: "Kementerian Kewangan" }}
   items={[
     { label: "Utama", href: "/", current: true },
     { label: "Mengenai kami", href: "/mengenai" },
@@ -60,7 +60,7 @@ import Navbar from "@/components/ui/navbar.astro";
 import Money from "@/components/ui/icons/money.astro";
 import Document from "@/components/ui/icons/document.astro";
 
-const brand = { title: "Kementerian Kewangan", logo: { src: "/jata-negara.png", alt: "Jata Negara" } };
+const brand = { title: "Kementerian Kewangan" };
 ---
 
 <Navbar

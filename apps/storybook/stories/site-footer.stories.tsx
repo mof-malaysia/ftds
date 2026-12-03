@@ -1,3 +1,4 @@
+import { Mark } from "@mof-malaysia/ftds-react/mark";
 import type { Meta } from "@storybook/react-vite";
 import { createRender } from "../utils";
 import {
@@ -45,7 +46,7 @@ import {
  * <SiteFooter>
  *   <SiteFooterSection>
  *     <SiteFooterInfo>
- *       <SiteFooterLogo logo={<img src="/jata.png" alt="" />} logoTitle="Kementerian Kewangan" />
+ *       <SiteFooterLogo logo={<Mark />} logoTitle="Kementerian Kewangan" />
  *     </SiteFooterInfo>
  *     <SiteFooterLinkGroup groupTitle="About us">
  *       <SiteFooterLink href="/profile">Ministry profile</SiteFooterLink>
@@ -76,14 +77,7 @@ const Full = () => (
         <SiteFooterInfo>
           <SiteFooterLogo
             logoTitle="Kementerian Kewangan Malaysia"
-            logo={
-              <img
-                src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Coat_of_arms_of_Malaysia.svg/500px-Coat_of_arms_of_Malaysia.svg.png"
-                width={36}
-                alt=""
-                className="select-none"
-              />
-            }
+            logo={<Mark />}
           />
           <p>
             Kompleks Kementerian Kewangan, No. 5 Persiaran Perdana, Presint 2,

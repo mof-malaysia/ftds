@@ -1,3 +1,4 @@
+import { Mark } from "@mof-malaysia/ftds-react/mark";
 import { Button } from "@mof-malaysia/ftds-react/button";
 import {
   Carousel,
@@ -64,9 +65,6 @@ import { Skiplink } from "@mof-malaysia/ftds-react/skiplink";
 import { StatsBand } from "@mof-malaysia/ftds-react/stats-band";
 import { Testimonial } from "@mof-malaysia/ftds-react/testimonial";
 
-const JATA =
-  "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Coat_of_arms_of_Malaysia.svg/500px-Coat_of_arms_of_Malaysia.svg.png";
-
 // Placeholder images so the example has no other external dependency.
 const svg = (markup: string) =>
   `data:image/svg+xml;utf8,${encodeURIComponent(markup)}`;
@@ -106,9 +104,7 @@ const DemoMasthead = () => (
 
 const DemoNavbar = () => (
   <Navbar>
-    <NavbarLogo src={JATA} alt="Jata Negara">
-      MyBayar
-    </NavbarLogo>
+    <NavbarLogo>MyBayar</NavbarLogo>
     <NavbarMenu>
       <NavbarMenuItem href="#">Pay a bill</NavbarMenuItem>
       <NavbarMenuItem href="#">Track a payment</NavbarMenuItem>
@@ -205,7 +201,7 @@ const DemoFooter = () => (
         <SiteFooterInfo>
           <SiteFooterLogo
             logoTitle="Kementerian Kewangan Malaysia"
-            logo={<img src={JATA} width={36} alt="" className="select-none" />}
+            logo={<Mark />}
           />
           <p>
             Kompleks Kementerian Kewangan, No. 5 Persiaran Perdana, Presint 2,

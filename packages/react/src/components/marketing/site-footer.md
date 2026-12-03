@@ -22,6 +22,7 @@ import {
   FooterMeta,
 } from "@/components/ui/footer";
 import { Link } from "@/components/ui/link";
+import { Mark } from "@/components/ui/mark";
 import {
   SiteFooter,
   SiteFooterInfo,
@@ -60,7 +61,7 @@ export function AgencyFooter() {
           <SiteFooterInfo>
             <SiteFooterLogo
               logoTitle="Kementerian Kewangan Malaysia"
-              logo={<img src="/images/jata-negara.png" width={36} alt="" />}
+              logo={<Mark />}
             />
             <p>
               Kompleks Kementerian Kewangan, No. 5 Persiaran Perdana, Presint 2,

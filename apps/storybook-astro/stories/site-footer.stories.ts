@@ -1,5 +1,5 @@
 import SiteFooter from "@/components/ui/site-footer.astro";
-import { jataNegara } from "./_logo";
+import { markImage } from "./_logo";
 
 const groups = [
   {
@@ -48,7 +48,7 @@ export const Default = {
     logoTitle: "Kementerian Kewangan Malaysia",
     groups,
     slots: {
-      logo: `<img src="${jataNegara}" width="46" height="36" alt="" class="h-9 w-auto" />`,
+      logo: `<img src="${markImage}" width="36" height="36" alt="" />`,
       default: address,
     },
   },

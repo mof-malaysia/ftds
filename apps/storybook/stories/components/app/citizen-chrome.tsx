@@ -2,11 +2,9 @@ import React, { ReactNode } from "react";
 import { GovFooter, GovMasthead, SERVICE_NAME } from "./gov-chrome";
 import { Skiplink } from "@mof-malaysia/ftds-react/skiplink";
 import { Link } from "@mof-malaysia/ftds-react/link";
+import { Mark } from "@mof-malaysia/ftds-react/mark";
 
 /** Shared frame for the citizen example pages: masthead, service header, footer. */
-
-const JATA =
-  "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Coat_of_arms_of_Malaysia.svg/500px-Coat_of_arms_of_Malaysia.svg.png";
 
 export const CitizenChrome = ({
   children,
@@ -24,7 +22,7 @@ export const CitizenChrome = ({
 
     <header className="border-otl-gray-200 bg-bg-white border-b">
       <div className="mx-auto flex h-16 max-w-screen-lg items-center gap-3 px-4 sm:px-6">
-        <img src={JATA} alt="" width={32} className="select-none" />
+        <Mark size={32} />
         <div className="flex min-w-0 flex-col leading-tight">
           <span className="text-content font-semibold">{SERVICE_NAME}</span>
           <span className="text-txt-black-700 text-label-compact">

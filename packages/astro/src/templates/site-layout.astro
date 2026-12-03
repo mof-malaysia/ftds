@@ -16,10 +16,11 @@ import LanguageSwitcher from "@/components/ui/language-switcher.astro";
 import SiteFooter from "@/components/ui/site-footer.astro";
 import Footer from "@/components/ui/footer.astro";
 import Link from "@/components/ui/link.astro";
+import Mark from "@/components/ui/mark.astro";
 import FacebookIcon from "@/components/ui/icons/facebook.astro";
 import TwitterXIcon from "@/components/ui/icons/twitter-x.astro";
 import YoutubeIcon from "@/components/ui/icons/youtube.astro";
-import { agency, brand, footerGroups, jataNegara, legalLinks, navItems } from "./site";
+import { agency, brand, footerGroups, legalLinks, navItems } from "./site";
 
 interface Props {
   /** Label of the current top-level section, e.g. "Media". */
@@ -55,7 +56,7 @@ const socials = [
 </main>
 <footer>
   <SiteFooter as="div" logoTitle={agency.name} groups={footerGroups}>
-    <img slot="logo" src={jataNegara} width="46" height="36" alt="" class="h-9 w-auto" />
+    <Mark slot="logo" />
     <p>{agency.address}</p>
     <div class="flex gap-1">
       {
