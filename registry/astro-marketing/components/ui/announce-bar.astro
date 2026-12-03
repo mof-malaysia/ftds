@@ -39,14 +39,14 @@ const {
 
 <div
   class={cn(
-    "bg-bg-primary-100 text-bg-primary-600 mx-[18px] my-2 flex flex-row gap-2 rounded-md px-3 py-2 md:mx-6",
+    "bg-bg-primary-100 text-bg-primary-600 mx-[18px] my-2 flex flex-row flex-wrap gap-2 rounded-md px-3 py-2 md:mx-6",
     border && "border-otl-primary-200 border",
     className,
   )}
   {...props}
 >
   <slot name="tag">{tag && <Tag variant={tagVariant}>{tag}</Tag>}</slot>
-  <div class="font-body text-content flex min-h-[28px] items-center">
+  <div class="font-body text-content flex min-h-[28px] min-w-0 flex-1 basis-48 items-center">
     <slot />
   </div>
 </div>
