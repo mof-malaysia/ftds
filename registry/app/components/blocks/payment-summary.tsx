@@ -497,10 +497,7 @@ const PaymentReceipt = forwardRef<HTMLElement, PaymentReceiptProps>(
           </dl>
 
           {items && items.length > 0 && (
-            <>
-              <Hem height={10} className="text-brand-line" />
-              <LineItems items={items} currency={currency} locale={locale} />
-            </>
+            <LineItems items={items} currency={currency} locale={locale} />
           )}
         </div>
 
