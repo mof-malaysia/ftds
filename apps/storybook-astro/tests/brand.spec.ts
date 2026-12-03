@@ -52,6 +52,8 @@ test("mark: a title makes it an image with that name", async ({ page }) => {
   await openStory(page, "core-mark--titled");
   const mark = page.getByRole("img", { name: "FTDS", exact: true });
   await expect(mark).toBeVisible();
+  // Said outright: some browsers infer a role for any labelled <svg>
+  await expect(mark).toHaveAttribute("role", "img");
   await expect(mark).not.toHaveAttribute("aria-hidden", "true");
 });
 
