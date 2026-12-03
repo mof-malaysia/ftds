@@ -172,7 +172,7 @@ const channelHref = (channel: Channel) =>
                 <h3 class="text-txt-black-700 text-label-md font-medium">
                   {channel.label ?? kindLabel}
                 </h3>
-                <p class="text-txt-black-900 text-title font-semibold break-words">
+                <p class="text-txt-black-900 text-subtitle break-words">
                   {href ? (
                     <Link href={href} primary underline="hover">
                       {channel.value}
@@ -193,12 +193,12 @@ const channelHref = (channel: Channel) =>
     offices.length > 0 && (
       <div class="flex flex-col gap-6">
         {officesHeading && (
-          <h3 class="text-txt-black-900 text-headline font-semibold">{officesTitle}</h3>
+          <h3 class="text-txt-black-900 text-headline">{officesTitle}</h3>
         )}
         <ul class="grid grid-cols-1 gap-4 md:grid-cols-2 md:gap-6 lg:grid-cols-3">
           {offices.map((office) => (
               <li class="bg-bg-white flex flex-col gap-4 rounded-lg p-surface">
-                <OfficeHeading class="text-txt-black-900 text-title font-semibold">
+                <OfficeHeading class="text-txt-black-900 text-subtitle">
                   {office.name}
                 </OfficeHeading>
                 <address class="text-txt-black-700 text-content flex flex-col gap-3 not-italic">

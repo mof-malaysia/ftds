@@ -138,7 +138,7 @@ const ForgotPasswordForm = forwardRef<HTMLDivElement, ForgotPasswordFormProps>(
           <div className="bg-bg-primary-50 text-txt-primary grid size-12 place-content-center rounded-full">
             <EmailIcon aria-hidden className="size-6" />
           </div>
-          <h2 className="text-title text-txt-black-900 font-semibold">
+          <h2 className="text-subtitle text-txt-black-900">
             {labels.sentTitle}
           </h2>
           <p className="text-content text-txt-black-700">

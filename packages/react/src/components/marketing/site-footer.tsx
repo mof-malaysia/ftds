@@ -154,7 +154,7 @@ const SiteFooterLogo: ForwardRefExoticComponent<SiteFooterLogoProps> =
   forwardRef(({ logoTitle, logo, className, ...props }, ref) => {
     const titleElement =
       typeof logoTitle === "string" ? (
-        <p className="text-title font-semibold">{logoTitle}</p>
+        <p className="text-subtitle">{logoTitle}</p>
       ) : (
         logoTitle
       );

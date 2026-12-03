@@ -7,6 +7,7 @@ const twMergeConfig = extendTailwindMerge<"control">({
     theme: {
       spacing: ["surface", "stack-lg", "stack-md", "stack-sm"],
       ease: ["standard"],
+      radius: ["tag"],
     },
     classGroups: {
       "font-size": [
@@ -32,7 +33,8 @@ const twMergeConfig = extendTailwindMerge<"control">({
         // DESIGN.md type hierarchy
         "text-display",
         "text-headline",
-        "text-title",
+        "text-subtitle",
+        "text-subtitle",
         "text-label-compact",
       ],
       // Density-aware control box (height + horizontal padding)

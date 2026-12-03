@@ -134,7 +134,7 @@ export function TaxpayerSearch({
               onSelect={() => onOpen(taxpayer.tin)}
             >
               {taxpayer.name}
-              <span className="text-txt-black-500 ml-auto tabular-nums">
+              <span className="text-txt-black-500 ml-auto lining-nums tabular-nums">
                 {taxpayer.tin}
               </span>
             </CommandItem>

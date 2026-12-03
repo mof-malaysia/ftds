@@ -200,7 +200,7 @@ const ApplicationList = forwardRef<HTMLElement, ApplicationListProps>(
         {...props}
       >
         {heading && (
-          <Heading id={titleId} className="text-title font-semibold">
+          <Heading id={titleId} className="text-subtitle">
             {heading}
           </Heading>
         )}
@@ -239,7 +239,7 @@ const ApplicationList = forwardRef<HTMLElement, ApplicationListProps>(
                         {item.reference && (
                           <span>
                             {labels.reference}{" "}
-                            <span className="text-txt-black-900 tabular-nums">
+                            <span className="text-txt-black-900 lining-nums tabular-nums">
                               {item.reference}
                             </span>
                           </span>

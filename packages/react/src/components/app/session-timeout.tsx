@@ -149,7 +149,7 @@ const SessionTimeoutDialog = ({
           {labels.body}{" "}
           <span
             aria-hidden
-            className="text-txt-black-900 font-semibold tabular-nums"
+            className="text-txt-black-900 font-semibold lining-nums tabular-nums"
           >
             {formatClock(remaining)}
           </span>

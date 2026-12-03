@@ -26,7 +26,7 @@ import {
 export function GrantApplicationTasks() {
   return (
     <section className="gap-stack-sm flex flex-col">
-      <h2 className="text-title text-txt-black-900 font-semibold">
+      <h2 className="text-subtitle text-txt-black-900">
         Prepare your application
       </h2>
       <TaskList>

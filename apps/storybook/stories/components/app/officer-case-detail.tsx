@@ -136,7 +136,7 @@ export const OfficerCaseDetail = ({
                 </SummaryListRow>
                 <SummaryListRow>
                   <SummaryListTerm>Amount claimed</SummaryListTerm>
-                  <SummaryListDetail className="tabular-nums">
+                  <SummaryListDetail className="lining-nums tabular-nums">
                     {item.amount}
                   </SummaryListDetail>
                 </SummaryListRow>

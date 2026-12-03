@@ -120,7 +120,7 @@ const ConfirmationPanel = forwardRef<HTMLElement, ConfirmationPanelProps>(
               aria-hidden
               className="text-txt-success mt-1 size-7 shrink-0"
             />
-            <h1 className="text-headline font-semibold text-balance">
+            <h1 className="text-headline text-balance">
               {title ?? labels.title}
             </h1>
           </div>
@@ -129,7 +129,7 @@ const ConfirmationPanel = forwardRef<HTMLElement, ConfirmationPanelProps>(
               {labels.referenceLabel}
             </p>
             <div className="flex flex-wrap items-center gap-2">
-              <p className="text-headline font-semibold tracking-wide tabular-nums">
+              <p className="text-headline tracking-wide lining-nums tabular-nums">
                 {reference}
               </p>
               <Button
@@ -166,9 +166,7 @@ const ConfirmationPanel = forwardRef<HTMLElement, ConfirmationPanelProps>(
 
         {nextSteps && nextSteps.length > 0 && (
           <section className="flex flex-col gap-3">
-            <h2 className="text-title font-semibold">
-              {labels.nextStepsTitle}
-            </h2>
+            <h2 className="text-subtitle">{labels.nextStepsTitle}</h2>
             <ol className="text-txt-black-700 text-content m-0 flex max-w-prose list-decimal flex-col gap-2 pl-5">
               {nextSteps.map((item, i) => (
                 <li key={i} className="pl-1">

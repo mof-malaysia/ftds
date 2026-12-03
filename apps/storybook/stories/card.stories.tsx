@@ -59,7 +59,9 @@ const Summary = ({ tone }: { tone?: "sheet" | "well" }) => (
         {rows.map(([label, amount]) => (
           <div key={label} className="flex justify-between gap-4">
             <dt className="text-txt-black-700">{label}</dt>
-            <dd className="font-medium tabular-nums">RM {amount}</dd>
+            <dd className="font-medium lining-nums tabular-nums">
+              RM {amount}
+            </dd>
           </div>
         ))}
       </dl>

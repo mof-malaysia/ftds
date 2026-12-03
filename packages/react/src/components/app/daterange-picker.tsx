@@ -466,7 +466,7 @@ const DateRangePicker = ({
           <CalendarIcon />
         </ButtonIcon>
         {range?.from ? (
-          <span className="tabular-nums">
+          <span className="lining-nums tabular-nums">
             {fmt(range.from)} – {range.to ? fmt(range.to) : "…"}
           </span>
         ) : (
@@ -673,7 +673,7 @@ const DateRangePicker = ({
             <div className="flex min-h-11 items-center justify-between gap-3 px-3 pb-3">
               <span
                 aria-live="polite"
-                className="text-txt-black-700 text-label-sm text-pretty tabular-nums"
+                className="text-txt-black-700 text-label-sm text-pretty lining-nums tabular-nums"
               >
                 {summary}
               </span>

@@ -45,7 +45,7 @@ const columns: WorkQueueColumn<Case>[] = [
     id: "amount",
     header: "Amount (RM)",
     cell: (c) => c.amount.toLocaleString("en-MY", { minimumFractionDigits: 2 }),
-    className: "text-right tabular-nums",
+    className: "text-right tabular-nums lining-nums",
   },
   { id: "status", header: "Status", cell: (c) => statusTag[c.status] },
 ];

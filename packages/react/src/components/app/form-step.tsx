@@ -170,7 +170,7 @@ const FormStep = forwardRef<HTMLFormElement, FormStepProps>(
               {caption}
             </p>
           )}
-          <h1 className="text-headline text-txt-black-900 font-semibold text-balance">
+          <h1 className="text-headline text-txt-black-900 text-balance">
             {title}
           </h1>
           {description && (

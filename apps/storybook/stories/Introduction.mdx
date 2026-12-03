@@ -21,7 +21,7 @@ export const TierCard = ({ name, count, href, children, examples }) => (
   >
     <div className="flex items-baseline justify-between">
       <span className="text-txt-black-900 font-semibold">{name}</span>
-      <span className="text-txt-black-500 text-sm tabular-nums">
+      <span className="text-txt-black-500 text-sm tabular-nums lining-nums">
         {count} stories
       </span>
     </div>
@@ -32,7 +32,7 @@ export const TierCard = ({ name, count, href, children, examples }) => (
 
 export const Principle = ({ index, title, children }) => (
   <li className="flex gap-4">
-    <span className="text-txt-primary w-5 shrink-0 font-semibold tabular-nums">
+    <span className="text-txt-primary w-5 shrink-0 font-semibold tabular-nums lining-nums">
       {index}
     </span>
     <div>

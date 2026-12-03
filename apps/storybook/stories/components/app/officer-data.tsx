@@ -130,7 +130,7 @@ export const CASE_COLUMNS: WorkQueueColumn<OfficerCase>[] = [
   {
     id: "amount",
     header: "Amount",
-    cell: (c) => <span className="tabular-nums">{c.amount}</span>,
+    cell: (c) => <span className="lining-nums tabular-nums">{c.amount}</span>,
     className: "text-right",
   },
   {

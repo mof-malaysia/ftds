@@ -60,7 +60,7 @@ const CardTitle = forwardRef<HTMLHeadingElement, CardTitleProps>(
   ({ className, as: Comp = "h3", ...props }, ref) => (
     <Comp
       ref={ref}
-      className={cn("text-title text-txt-black-900 font-semibold", className)}
+      className={cn("text-subtitle text-txt-black-900", className)}
       {...props}
     />
   ),

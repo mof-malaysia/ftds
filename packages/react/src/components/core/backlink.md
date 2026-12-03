@@ -21,7 +21,7 @@ export function DependantsStepHeader() {
   return (
     <div className="gap-stack-md flex flex-col">
       <Backlink href="/apply/income" />
-      <h1 className="text-headline text-txt-black-900 font-semibold">
+      <h1 className="text-headline text-txt-black-900">
         Do you have any dependants?
       </h1>
     </div>

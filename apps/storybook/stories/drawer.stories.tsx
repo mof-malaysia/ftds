@@ -128,7 +128,9 @@ const ControlledDrawer = () => {
           <DrawerBody>
             <dl className="grid grid-cols-[auto_1fr] gap-x-6 gap-y-2">
               <dt className="text-txt-black-700">Amount</dt>
-              <dd className="font-medium tabular-nums">RM 1,240.00</dd>
+              <dd className="font-medium lining-nums tabular-nums">
+                RM 1,240.00
+              </dd>
               <dt className="text-txt-black-700">Officer</dt>
               <dd>Nur Aisyah binti Rahman</dd>
             </dl>

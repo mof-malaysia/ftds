@@ -42,7 +42,7 @@ const OTPFieldSlot = forwardRef<
     ref={ref}
     className={cn(
       combobox_field_box_class,
-      "text-center font-medium tabular-nums",
+      "text-center font-medium tabular-nums lining-nums",
       // Taller than a text field: the digits are the whole task
       "h-14 w-12 text-heading-xs in-data-[density=compact]:h-11 in-data-[density=compact]:w-10 in-data-[density=compact]:text-body-xl",
       className,

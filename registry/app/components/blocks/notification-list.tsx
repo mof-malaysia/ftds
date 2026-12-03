@@ -250,7 +250,7 @@ const NotificationList = forwardRef<HTMLDivElement, NotificationListProps>(
               <Toggle value="unread">
                 {labels.unread}
                 {unreadCount > 0 && (
-                  <span className="text-txt-black-700 tabular-nums">
+                  <span className="text-txt-black-700 lining-nums tabular-nums">
                     {unreadCount}
                   </span>
                 )}
@@ -343,7 +343,7 @@ const NotificationList = forwardRef<HTMLDivElement, NotificationListProps>(
                             <span className="flex shrink-0 items-center gap-2 pt-0.5">
                               <time
                                 dateTime={date.toISOString()}
-                                className="text-label-compact text-txt-black-700 tabular-nums"
+                                className="text-label-compact text-txt-black-700 lining-nums tabular-nums"
                               >
                                 {timeFormat.format(date)}
                               </time>

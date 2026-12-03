@@ -110,7 +110,7 @@ const TableHead: ForwardRefExoticComponent<
     ref={ref}
     className={cn(
       "bg-bg-gray-50 text-txt-black-700 text-label-compact h-10 px-3 py-1.5 text-left align-middle font-medium",
-      numeric && "text-right tabular-nums",
+      numeric && "text-right tabular-nums lining-nums",
       selection_cell,
       className,
     )}
@@ -130,7 +130,7 @@ const TableCell: ForwardRefExoticComponent<
       // (4px above the button, 3px below plus the Hairline).
       "text-txt-black-900 text-content h-(--row-h) px-3 py-1.5 align-middle",
       "[&:has(button)]:pt-1 [&:has(button)]:pb-[3px]",
-      numeric && "text-right tabular-nums",
+      numeric && "text-right tabular-nums lining-nums",
       selection_cell,
       className,
     )}

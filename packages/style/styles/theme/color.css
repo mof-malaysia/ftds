@@ -1,65 +1,78 @@
 * {
   --_white: 255 255 255;
   --_black: 0 0 0;
-  --_gray-50: 250 250 250;
-  --_gray-100: 244 244 245;
-  --_gray-200: 228 228 231;
-  --_gray-300: 212 212 216;
-  --_gray-400: 161 161 170;
-  --_gray-500: 107 107 116;
-  --_gray-600: 82 82 91;
-  --_gray-700: 63 63 70;
-  --_gray-800: 39 39 42;
-  --_gray-850: 29 29 33;
-  --_gray-900: 24 24 27;
-  --_gray-930: 22 22 25;
-  --_gray-950: 9 9 11;
 
-  --_primary-50: 239 246 255;
-  --_primary-100: 219 234 254;
-  --_primary-200: 194 213 255;
-  --_primary-300: 150 183 255;
-  --_primary-400: 99 148 255;
-  --_primary-500: 58 117 246;
-  --_primary-600: 37 99 235;
-  --_primary-700: 29 78 216;
-  --_primary-800: 30 64 175;
-  --_primary-900: 30 58 138;
-  --_primary-950: 23 37 84;
+  /* Neutrals, warm: note paper (Kertas) down to intaglio ink (Dakwat) */
+  --_gray-50: 244 241 232;
+  --_gray-100: 235 230 216;
+  --_gray-200: 230 225 211;
+  --_gray-300: 207 200 181;
+  --_gray-400: 157 156 154;
+  --_gray-500: 107 113 128;
+  --_gray-600: 94 101 115;
+  --_gray-700: 77 85 97;
+  --_gray-800: 49 54 63;
+  --_gray-900: 21 23 28;
+  --_gray-950: 12 14 18;
 
-  --_danger-50: 254 242 242;
-  --_danger-100: 254 226 226;
-  --_danger-200: 254 202 202;
-  --_danger-300: 252 165 165;
-  --_danger-400: 248 113 113;
-  --_danger-500: 239 68 68;
-  --_danger-600: 220 38 38;
-  --_danger-700: 185 28 28;
-  --_danger-800: 153 27 27;
-  --_danger-900: 127 29 29;
-  --_danger-950: 69 10 10;
+  /* Biru Nota */
+  --_primary-50: 230 236 243;
+  --_primary-100: 225 232 241;
+  --_primary-200: 165 184 208;
+  --_primary-300: 119 149 185;
+  --_primary-400: 73 114 161;
+  --_primary-500: 27 79 138;
+  --_primary-600: 18 53 91;
+  --_primary-700: 12 35 64;
+  --_primary-800: 9 28 52;
+  --_primary-900: 7 22 41;
+  --_primary-950: 4 14 27;
 
-  --_success-50: 240 253 244;
-  --_success-100: 220 252 231;
-  --_success-200: 187 247 208;
-  --_success-300: 131 218 163;
-  --_success-400: 74 222 128;
-  --_success-500: 34 197 94;
-  --_success-600: 22 163 74;
-  --_success-700: 21 128 61;
-  --_success-800: 22 101 52;
-  --_success-900: 20 83 45;
-  --_success-950: 5 46 22;
+  /* Ditolak (Merah Saga) */
+  --_danger-50: 247 225 224;
+  --_danger-100: 234 193 194;
+  --_danger-200: 221 160 163;
+  --_danger-300: 204 127 131;
+  --_danger-400: 188 94 99;
+  --_danger-500: 171 61 67;
+  --_danger-600: 154 28 36;
+  --_danger-700: 126 22 29;
+  --_danger-800: 101 18 23;
+  --_danger-900: 77 13 18;
+  --_danger-950: 51 8 12;
 
-  --_warning-50: 254 252 232;
-  --_warning-100: 254 249 195;
-  --_warning-200: 254 240 138;
-  --_warning-300: 253 224 71;
-  --_warning-400: 250 204 21;
-  --_warning-500: 234 179 8;
-  --_warning-600: 202 138 4;
-  --_warning-700: 161 98 7;
-  --_warning-800: 133 77 14;
-  --_warning-900: 113 63 18;
-  --_warning-950: 66 32 6;
+  /* Berjaya */
+  --_success-50: 226 239 230;
+  --_success-100: 206 229 213;
+  --_success-200: 156 195 170;
+  --_success-300: 131 174 149;
+  --_success-400: 106 154 128;
+  --_success-500: 80 133 108;
+  --_success-600: 55 113 87;
+  --_success-700: 30 92 66;
+  --_success-800: 24 74 53;
+  --_success-900: 18 56 40;
+  --_success-950: 11 37 26;
+
+  /* Menunggu (turmeric brown) */
+  --_warning-50: 247 234 203;
+  --_warning-100: 240 221 170;
+  --_warning-200: 221 184 106;
+  --_warning-300: 201 162 85;
+  --_warning-400: 181 141 64;
+  --_warning-500: 162 119 42;
+  --_warning-600: 142 98 21;
+  --_warning-700: 122 76 0;
+  --_warning-800: 98 61 0;
+  --_warning-900: 74 46 0;
+  --_warning-950: 49 31 0;
+
+  /* Brand: paper for raised content, the flag colours and the note keys. Merah
+     Nota and Emas are shape only (DESIGN.md, The Flag Is Not a Status Rule) */
+  --_kad: 251 249 243;
+  --_emas: 233 185 73;
+  --_merah-nota: 179 38 58;
+  --_ungu-nota: 90 61 122;
+  --_hijau-nota: 46 125 91;
+  --_nila-laut: 20 107 122;
 }

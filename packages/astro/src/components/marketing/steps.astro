@@ -98,12 +98,12 @@ const details = await Promise.all(
           )}
           <span
             aria-hidden="true"
-            class="bg-bg-primary-50 text-txt-primary text-body-md flex size-10 shrink-0 items-center justify-center rounded-full font-semibold tabular-nums"
+            class="bg-bg-primary-50 text-txt-primary text-body-md flex size-10 shrink-0 items-center justify-center rounded-full font-semibold tabular-nums lining-nums"
           >
             {i + 1}
           </span>
           <div class="flex min-w-0 flex-col gap-2 pt-1.5">
-            <h3 class="text-txt-black-900 text-title font-semibold">{step.title}</h3>
+            <h3 class="text-txt-black-900 text-subtitle">{step.title}</h3>
             {details[i] ? (
               <div class="text-txt-black-700 text-content [&_a]:text-txt-primary flex flex-col gap-2 [&_a]:underline [&_ul]:list-disc [&_ul]:pl-5">
                 <Fragment set:html={details[i]} />

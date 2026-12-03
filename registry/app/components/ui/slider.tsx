@@ -117,7 +117,7 @@ const SliderValue = forwardRef<
   <SliderPrimitive.Value
     ref={ref}
     className={cn(
-      "font-body text-content text-txt-black-900 font-medium tabular-nums",
+      "font-body text-content text-txt-black-900 font-medium tabular-nums lining-nums",
       className,
     )}
     {...props}

@@ -21,7 +21,7 @@ export function AppointmentDay() {
   const [day, setDay] = useState<Date | undefined>();
   return (
     <section className="gap-stack-sm flex flex-col">
-      <h2 className="text-title text-txt-black-900 font-semibold">
+      <h2 className="text-subtitle text-txt-black-900">
         Choose a day for your appointment
       </h2>
       <Calendar

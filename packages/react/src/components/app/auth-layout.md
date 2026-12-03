@@ -31,7 +31,7 @@ export function SignInPage({
   return (
     <AuthLayout
       brand={
-        <span className="text-title text-txt-black-900 font-semibold">
+        <span className="text-subtitle text-txt-black-900">
           Ministry of Finance Malaysia
         </span>
       }

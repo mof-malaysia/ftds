@@ -45,7 +45,7 @@ const updates = [
     {
       updates.map((update) => (
         <article class="bg-bg-white p-surface flex h-full flex-col gap-3 rounded-lg">
-          <h3 class="text-title text-txt-black-900 font-semibold">
+          <h3 class="text-subtitle text-txt-black-900">
             <Link href={update.href} underline="hover">{update.title}</Link>
           </h3>
           <p class="text-content text-txt-black-700">{update.text}</p>

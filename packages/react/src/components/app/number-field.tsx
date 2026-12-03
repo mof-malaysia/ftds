@@ -114,7 +114,7 @@ const NumberField = forwardRef<HTMLDivElement, NumberFieldProps>(
               padding: "tight",
               align: resolvedAlign,
               className: cn(
-                "tabular-nums",
+                "tabular-nums lining-nums",
                 !steppers && "px-2.5",
                 inputClassName,
               ),

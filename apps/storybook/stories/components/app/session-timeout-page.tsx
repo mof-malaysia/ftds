@@ -20,7 +20,7 @@ const SessionTimeoutPage = () => {
         <h1 className="text-heading-2xs font-semibold">
           Tax relief claim 2025
         </h1>
-        <div className="bg-bg-white shadow-card flex flex-col gap-3 rounded-xl p-6">
+        <div className="bg-bg-white shadow-context-menu flex flex-col gap-3 rounded-xl p-6">
           <p className="text-content text-txt-black-700">
             Section 3 of 5: Medical expenses
           </p>

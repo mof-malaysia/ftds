@@ -120,14 +120,14 @@ const initials = (name: string) =>
                   aria-hidden="true"
                   class={cn(
                     "bg-bg-primary-50 text-txt-primary flex shrink-0 items-center justify-center rounded-lg font-semibold",
-                    isFeatured ? "text-heading-xs aspect-[4/5] w-32 sm:w-40" : "text-title size-24",
+                    isFeatured ? "text-heading-xs aspect-[4/5] w-32 sm:w-40" : "text-subtitle size-24",
                   )}
                 >
                   {initials(person.name)}
                 </span>
               )}
               <div class="flex flex-col gap-1.5">
-                <Heading class="text-txt-black-900 text-title font-semibold text-pretty">
+                <Heading class="text-txt-black-900 text-subtitle text-pretty">
                   {person.href ? (
                     <a
                       href={person.href}

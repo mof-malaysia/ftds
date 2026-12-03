@@ -60,7 +60,7 @@ export function LatestUpdates() {
               className="basis-4/5 md:basis-1/2 lg:basis-1/3"
             >
               <article className="bg-bg-white p-surface flex h-full flex-col gap-3 rounded-lg">
-                <h3 className="text-title text-txt-black-900 font-semibold">
+                <h3 className="text-subtitle text-txt-black-900">
                   <Link href={update.href} underline="hover">
                     {update.title}
                   </Link>

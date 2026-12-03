@@ -157,7 +157,7 @@ const TabsCounter: ForwardRefExoticComponent<ComponentProps<"span">> =
     <span
       ref={ref}
       className={cn(
-        "bg-bg-washed-active text-txt-black-700 text-label-compact inline-flex min-w-5 justify-center rounded-full px-1.5 font-medium tabular-nums",
+        "bg-bg-washed-active text-txt-black-700 text-label-compact inline-flex min-w-5 justify-center rounded-full px-1.5 font-medium tabular-nums lining-nums",
         className,
       )}
       {...props}

@@ -1,21 +1,21 @@
 :root {
   /* Background - White */
-  --bg-white: var(--_white);
+  --bg-white: var(--_kad);
   --bg-white-hover: var(--_gray-50);
   --bg-white-disabled: var(--_gray-100) / 0.4;
 
   /* Background - Washed */
   --bg-washed: var(--_gray-100);
-  --bg-washed-active: var(--_gray-100);
+  --bg-washed-active: var(--_gray-200);
   --bg-contrast: var(--_white);
 
   /* Background - Dialog */
-  --bg-dialog: var(--_white);
-  --bg-dialog-active: var(--_white);
-  /* A surface lifted off a Well (pressed segment, hover on the sidebar) */
-  --bg-raised: var(--_white);
-  /* Unfilled part of progress, meter, slider and step connectors; visible on Sheet and Well */
-  --bg-track: var(--_gray-200);
+  --bg-dialog: var(--_kad);
+  --bg-dialog-active: var(--_kad);
+  /* A surface lifted off Kertas Tua (pressed segment, hover on the sidebar) */
+  --bg-raised: var(--_kad);
+  /* Unfilled part of progress, meter, slider and step connectors; visible on Kad and Kertas Tua */
+  --bg-track: var(--_gray-300);
 
   /* Background - Black */
   --bg-black-50: var(--_gray-50);
@@ -97,15 +97,15 @@
   /* Text - Black */
   --txt-black-900: var(--_gray-900);
   --txt-black-700: var(--_gray-700);
-  --txt-black-500: var(--_gray-500);
-  --txt-black-disabled: var(--_gray-600) / 0.4;
+  --txt-black-500: var(--_gray-600);
+  --txt-black-disabled: var(--_gray-700) / 0.5;
 
   /* Text - Primary */
-  --txt-primary: var(--_primary-600);
-  --txt-primary-disabled: var(--_primary-600) / 0.4;
+  --txt-primary: var(--_primary-500);
+  --txt-primary-disabled: var(--_primary-500) / 0.4;
 
   /* Text - Danger */
-  --txt-danger: var(--_danger-700);
+  --txt-danger: var(--_danger-600);
   --txt-danger-disabled: var(--_danger-600) / 0.4;
 
   /* Text - Success */
@@ -117,14 +117,14 @@
   --txt-warning-disabled: var(--_warning-700) / 0.4;
 
   /* Outline - Divider */
-  --otl-divider: var(--_gray-100);
-  --otl-gray-200: var(--_gray-200);
-  --otl-gray-300: var(--_gray-300);
+  --otl-divider: var(--_gray-200);
+  --otl-gray-200: var(--_gray-300);
+  --otl-gray-300: var(--_gray-400);
   /* --otl-gray-600-20: var(--_gray-600) / 0.2; */
 
   /* Outline - Control: the stroke that identifies inputs, checkboxes, radios (WCAG 1.4.11, >= 3:1) */
-  --otl-control: var(--_gray-500) / 0.8;
-  --otl-control-hover: var(--_gray-500);
+  --otl-control: var(--_gray-500);
+  --otl-control-hover: var(--_gray-700);
 
   /* Outline - Primary */
   --otl-primary-disabled: var(--_primary-200) / 0.4;
@@ -147,12 +147,32 @@
   /* Outline - Warning */
   --otl-warning-disabled: var(--_warning-200) / 0.4;
   --otl-warning-200: var(--_warning-200);
-  --otl-warning-300: var(--_danger-300);
+  --otl-warning-300: var(--_warning-300);
   /* --otl-warning-700-20: var(--_warning-700) / 0.2; */
 
-  /* Ring - Primary: solid so focus stays visible (>= 3:1, WCAG 2.4.11) */
-  --fr-primary: var(--_primary-500);
+  /* Ring - Primary: Emas, always drawn with a Dakwat inner edge (focus-ring) */
+  --fr-primary: var(--_emas);
 
   /* Ring - Danger */
-  --fr-danger: var(--_danger-500);
+  --fr-danger: var(--_danger-600);
+
+  /* Fields: the white you type into or pick from; also the officer table */
+  --bg-field: var(--_white);
+
+  /* Brand bars (header, footer) and the text on them */
+  --bg-brand: var(--_primary-700);
+  --txt-on-brand: var(--_gray-50);
+
+  /* The mark, the hem and guilloché only */
+  --brand-gold: var(--_emas);
+  --brand-red: var(--_merah-nota);
+  --brand-line: var(--_primary-600);
+
+  /* Category keys: for key squares and chips, never text or status */
+  --key-1: var(--_primary-600);
+  --key-2: var(--_merah-nota);
+  --key-3: var(--_ungu-nota);
+  --key-4: var(--_hijau-nota);
+  --key-5: var(--_emas);
+  --key-6: var(--_nila-laut);
 }

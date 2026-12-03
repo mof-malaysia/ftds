@@ -42,17 +42,21 @@
   --text-body-xs--line-height: 1.125rem;
 
   /* === Border Radius === */
-  --radius-xs: 4px;
-  --radius-sm: 6px;
-  --radius: 8px;
-  --radius-md: 8px;
-  --radius-lg: 12px;
+  --radius-xs: 3px;
+  --radius-sm: 4px;
+  --radius: 4px;
+  --radius-tag: 3px;
+  --radius-md: 4px;
+  --radius-lg: 8px;
   --radius-xl: 14px;
   --radius-full: 9999px;
 
   /* === Font Families === */
-  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
-  --font-heading: "Inter", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-body: "Source Sans 3", system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  /* Headings only: never a label, table cell, button or input */
+  --font-heading: Spectral, Georgia, serif;
+  /* The lowercase small-caps `ftds` wordmark */
+  --font-wordmark: "Spectral SC", Spectral, Georgia, serif;
   --font-mono: "Roboto Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
 
   /* === Colors (using CSS variables from color.css) === */
@@ -70,9 +74,7 @@
   --color-gray-600: rgb(var(--_gray-600));
   --color-gray-700: rgb(var(--_gray-700));
   --color-gray-800: rgb(var(--_gray-800));
-  --color-gray-850: rgb(var(--_gray-850));
   --color-gray-900: rgb(var(--_gray-900));
-  --color-gray-930: rgb(var(--_gray-930));
   --color-gray-950: rgb(var(--_gray-950));
 
   /* Primary */
@@ -204,6 +206,20 @@
   --color-bg-warning-950: rgb(var(--bg-warning-950));
   --color-bg-warning-disabled: rgb(var(--bg-warning-disabled));
 
+  /* Fields, brand bars, the brand's own colours and the category keys */
+  --color-bg-field: rgb(var(--bg-field));
+  --color-bg-brand: rgb(var(--bg-brand));
+  --color-txt-on-brand: rgb(var(--txt-on-brand));
+  --color-brand-gold: rgb(var(--brand-gold));
+  --color-brand-red: rgb(var(--brand-red));
+  --color-brand-line: rgb(var(--brand-line));
+  --color-key-1: rgb(var(--key-1));
+  --color-key-2: rgb(var(--key-2));
+  --color-key-3: rgb(var(--key-3));
+  --color-key-4: rgb(var(--key-4));
+  --color-key-5: rgb(var(--key-5));
+  --color-key-6: rgb(var(--key-6));
+
   /* Semantic text colors */
   --color-txt-white: rgb(var(--txt-white));
   --color-txt-white-disabled: rgb(var(--txt-white-disabled));
@@ -243,9 +259,9 @@
   --color-fr-primary: rgb(var(--fr-primary));
   --color-fr-danger: rgb(var(--fr-danger));
 
-  /* Scrim behind dialogs, sheets and drawers: Ink, used at 40% (DESIGN.md,
-     Elevation). */
-  --color-scrim: rgb(var(--_gray-900));
+  /* Scrim behind dialogs, sheets and drawers: Biru Dalam, used at 50% (DESIGN.md,
+     Elevation) */
+  --color-scrim: rgb(var(--_primary-700));
 
   /* === Density-aware spacing (values set per density below) === */
   --spacing-surface: var(--space-surface);
@@ -262,10 +278,10 @@
   --duration-600: 600ms;
 
   /* === Box Shadows === */
-  /* Flat at rest: shadows only for layers that float (DESIGN.md, Elevation) */
-  --shadow-card: 0 1px 2px rgba(22, 27, 34, 0.06), 0 8px 24px rgba(22, 27, 34, 0.08);
-  --shadow-context-menu: 0 1px 2px rgba(22, 27, 34, 0.06), 0 8px 24px rgba(22, 27, 34, 0.08);
-  --shadow-dialog: 0 2px 4px rgba(22, 27, 34, 0.06), 0 24px 48px rgba(22, 27, 34, 0.14);
+  /* Flat at rest: shadows only for layers that float (DESIGN.md, Elevation).
+     Float for menus, popovers and toasts; Lift for dialogs and sheets */
+  --shadow-context-menu: 0 1px 2px rgba(12, 35, 64, 0.08), 0 8px 24px rgba(12, 35, 64, 0.12);
+  --shadow-dialog: 0 24px 48px -12px rgba(12, 35, 64, 0.35);
 
   /* === Transform Origins === */
   --transform-origin-tooltip-origin: var(--transform-origin);
@@ -335,12 +351,12 @@
   --ctl-px-sm: 16px;
   --ctl-px-md: 20px;
   --ctl-px-lg: 24px;
-  --ctl-label-sm: 0.875rem;
-  --ctl-label-md: 0.875rem;
-  --ctl-label-lg: 1rem;
-  --ctl-field-sm: 1rem;
-  --ctl-field-md: 1rem;
-  --ctl-field-lg: 1.125rem;
+  --ctl-label-sm: 1rem;
+  --ctl-label-md: 1rem;
+  --ctl-label-lg: 1.125rem;
+  --ctl-field-sm: 1.0625rem;
+  --ctl-field-md: 1.0625rem;
+  --ctl-field-lg: 1.0625rem;
   --content-text: 1rem;
   --content-leading: 1.5rem;
   /* Table row height (DESIGN.md, Data Table); rows with controls grow to fit */
@@ -448,37 +464,59 @@
   line-height: var(--content-leading);
 }
 
-/* DESIGN.md type hierarchy (fixed sizes; weight is set separately) */
+/* DESIGN.md type hierarchy: headings in Spectral 500 */
 @utility text-display {
-  font-size: 2rem;
-  line-height: 1.25;
-  letter-spacing: -0.02em;
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: clamp(3.5rem, 7vw, 6rem);
+  line-height: 0.95;
+  letter-spacing: -0.03em;
 }
 @utility text-headline {
-  font-size: 1.5rem;
-  line-height: 1.33;
-  letter-spacing: -0.015em;
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: 3rem;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  @variant max-sm {
+    font-size: 2rem;
+  }
 }
 @utility text-title {
-  font-size: 1.125rem;
-  line-height: 1.45;
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: 2rem;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+}
+@utility text-subtitle {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: 1.375rem;
+  line-height: 1.25;
   letter-spacing: -0.01em;
 }
 /* The smallest size in the system: compact-density labels, badges, captions */
 @utility text-label-compact {
   font-size: 0.8125rem;
-  line-height: 1.38;
+  font-weight: 600;
+  line-height: 1.3;
 }
 
-/* Focus ring for every interactive element: solid, offset 2px (DESIGN.md: Buttons) */
+/*
+ * Focus ring for every interactive element (DESIGN.md, Inputs): a 3px Emas
+ * outline 2px outside a 2px Dakwat edge, like the rim of a coin. Emas alone is
+ * invisible on paper; never drop the inner edge.
+ */
 @utility focus-ring {
   /* Set at rest too: with transition-colors, an outline-color that only changes on
-     focus would fade in from the text colour instead of appearing in Focus Blue */
+     focus would fade in from the text colour instead of appearing in Emas */
   outline-color: rgb(var(--fr-primary));
   &:focus-visible {
     /* rgb(var(--fr-primary)), not --color-fr-primary: resolves per element */
-    outline: 2px solid rgb(var(--fr-primary));
+    outline: 3px solid rgb(var(--fr-primary));
     outline-offset: 2px;
+    box-shadow: 0 0 0 2px rgb(var(--txt-black-900));
   }
 }
 
@@ -486,7 +524,18 @@
 @utility focus-ring-inset {
   outline-color: rgb(var(--fr-primary));
   &:focus-visible {
-    outline: 2px solid rgb(var(--fr-primary));
-    outline-offset: -2px;
+    outline: 3px solid rgb(var(--fr-primary));
+    outline-offset: -5px;
+    box-shadow: inset 0 0 0 2px rgb(var(--txt-black-900));
+  }
+}
+
+/* Fields (inputs, selects): the stroke turns Dakwat inside an Emas outline */
+@utility focus-field {
+  outline-color: rgb(var(--fr-primary));
+  &:focus-visible {
+    border-color: rgb(var(--txt-black-900));
+    outline: 3px solid rgb(var(--fr-primary));
+    outline-offset: 0;
   }
 }

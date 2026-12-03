@@ -96,7 +96,7 @@ const FeatureGrid: ForwardRefExoticComponent<
                   </span>
                 )}
                 <div className="flex flex-col gap-2">
-                  <h3 className="text-txt-black-900 text-title font-semibold">
+                  <h3 className="text-txt-black-900 text-subtitle">
                     {feature.title}
                   </h3>
                   {feature.description && (

@@ -24,7 +24,7 @@ const slides = updates
   .map(
     ([title, text], i) => `
 <div class="bg-bg-washed p-surface flex h-full flex-col gap-3 rounded-lg">
-  <h3 class="text-title text-txt-black-900 font-semibold"><a href="#update-${i + 1}" class="hover:underline">${title}</a></h3>
+  <h3 class="text-subtitle text-txt-black-900"><a href="#update-${i + 1}" class="hover:underline">${title}</a></h3>
   <p class="text-content text-txt-black-700">${text}</p>
 </div>`,
   )

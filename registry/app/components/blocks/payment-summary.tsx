@@ -205,9 +205,7 @@ const PaymentSummary = forwardRef<HTMLFormElement, PaymentSummaryProps>(
         )}
         {...props}
       >
-        <h1 className="text-headline font-semibold text-balance">
-          {labels.title}
-        </h1>
+        <h1 className="text-headline text-balance">{labels.title}</h1>
 
         {methodError && (
           <ErrorSummary
@@ -223,7 +221,9 @@ const PaymentSummary = forwardRef<HTMLFormElement, PaymentSummaryProps>(
             {reference && (
               <>
                 <dt className="text-txt-black-700">{labels.reference}</dt>
-                <dd className="m-0 font-medium tabular-nums">{reference}</dd>
+                <dd className="m-0 font-medium lining-nums tabular-nums">
+                  {reference}
+                </dd>
               </>
             )}
           </dl>
@@ -242,7 +242,7 @@ const PaymentSummary = forwardRef<HTMLFormElement, PaymentSummaryProps>(
                     </span>
                   )}
                 </div>
-                <span className="shrink-0 tabular-nums">
+                <span className="shrink-0 lining-nums tabular-nums">
                   {formatAmount(item.amount, locale, currency)}
                 </span>
               </li>
@@ -250,8 +250,8 @@ const PaymentSummary = forwardRef<HTMLFormElement, PaymentSummaryProps>(
           </ul>
 
           <div className="flex items-baseline justify-between gap-4">
-            <span className="text-title font-semibold">{labels.total}</span>
-            <span className="text-headline font-semibold tabular-nums">
+            <span className="text-subtitle">{labels.total}</span>
+            <span className="text-headline lining-nums tabular-nums">
               {totalText}
             </span>
           </div>
@@ -263,7 +263,7 @@ const PaymentSummary = forwardRef<HTMLFormElement, PaymentSummaryProps>(
           className="gap-3"
           render={<fieldset />}
         >
-          <legend id={methodTitleId} className="text-title mb-3 font-semibold">
+          <legend id={methodTitleId} className="text-subtitle mb-3">
             {labels.methodTitle}
           </legend>
           <Radio
@@ -436,7 +436,7 @@ const PaymentReceipt = forwardRef<HTMLElement, PaymentReceiptProps>(
               aria-hidden
               className="text-txt-success mt-1 size-7 shrink-0"
             />
-            <h1 className="text-headline font-semibold text-balance">
+            <h1 className="text-headline text-balance">
               {title ?? labels.title}
             </h1>
           </div>
@@ -444,7 +444,7 @@ const PaymentReceipt = forwardRef<HTMLElement, PaymentReceiptProps>(
             <p className="text-txt-black-700 text-content">
               {labels.amountPaid}
             </p>
-            <p className="text-display font-semibold tabular-nums">
+            <p className="text-display lining-nums tabular-nums">
               {formatAmount(amount, locale, currency)}
             </p>
           </div>
@@ -457,7 +457,9 @@ const PaymentReceipt = forwardRef<HTMLElement, PaymentReceiptProps>(
               className="border-otl-gray-200 grid gap-x-6 gap-y-0.5 border-b py-3 sm:grid-cols-[minmax(0,1fr)_minmax(0,2fr)]"
             >
               <dt className="text-txt-black-700 font-medium">{term}</dt>
-              <dd className="m-0 break-words tabular-nums">{value}</dd>
+              <dd className="m-0 break-words lining-nums tabular-nums">
+                {value}
+              </dd>
             </div>
           ))}
         </dl>
@@ -477,7 +479,7 @@ const PaymentReceipt = forwardRef<HTMLElement, PaymentReceiptProps>(
                     </span>
                   )}
                 </div>
-                <span className="shrink-0 tabular-nums">
+                <span className="shrink-0 lining-nums tabular-nums">
                   {formatAmount(item.amount, locale, currency)}
                 </span>
               </li>

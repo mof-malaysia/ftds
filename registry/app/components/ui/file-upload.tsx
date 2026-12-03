@@ -167,7 +167,7 @@ const FileUploadItem = forwardRef<HTMLLIElement, FileUploadItemProps>(
               </span>
             )}
             {file.size !== undefined && !uploading && (
-              <span className="text-txt-black-700 text-label-sm tabular-nums">
+              <span className="text-txt-black-700 text-label-sm lining-nums tabular-nums">
                 {formatFileSize(file.size)}
               </span>
             )}

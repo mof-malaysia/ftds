@@ -18,7 +18,7 @@ const SummaryListHeader: FunctionComponent<
   }
 > = ({ children, className, as: Heading = "h2", ...props }) => (
   <Heading
-    className={cn("text-title text-txt-black-900 font-semibold", className)}
+    className={cn("text-subtitle text-txt-black-900", className)}
     {...props}
   >
     {children}

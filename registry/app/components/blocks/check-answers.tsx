@@ -130,9 +130,7 @@ const CheckAnswers = forwardRef<HTMLFormElement, CheckAnswersProps>(
         {...props}
       >
         <header className="flex flex-col gap-2">
-          <h1 className="text-headline font-semibold text-balance">
-            {labels.title}
-          </h1>
+          <h1 className="text-headline text-balance">{labels.title}</h1>
           {labels.description && (
             <p className="text-txt-black-700 text-content max-w-prose">
               {labels.description}
@@ -150,7 +148,7 @@ const CheckAnswers = forwardRef<HTMLFormElement, CheckAnswersProps>(
         {sections.map((section, i) => (
           <section key={i} className="flex flex-col gap-2">
             {section.title && (
-              <h2 className="text-title font-semibold">{section.title}</h2>
+              <h2 className="text-subtitle">{section.title}</h2>
             )}
             {/* A grid rather than SummaryList's table, so long answers wrap under the label on phones */}
             <dl className="text-content m-0">
@@ -197,9 +195,7 @@ const CheckAnswers = forwardRef<HTMLFormElement, CheckAnswersProps>(
 
         {declaration && (
           <section className="flex flex-col gap-3">
-            <h2 className="text-title font-semibold">
-              {labels.declarationTitle}
-            </h2>
+            <h2 className="text-subtitle">{labels.declarationTitle}</h2>
             <div className="text-txt-black-700 text-content max-w-prose">
               {declaration}
             </div>

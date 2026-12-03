@@ -39,10 +39,10 @@ Installing straight from GitHub also works and needs no namespace, but always pi
 
 ## 3. Import the styles
 
-`ftds-init` writes `styles/ftds.css` (colour tokens, the light theme, the Tailwind theme and base styles) and installs `tw-animate-css`. Import them in the global CSS file, in this order, and load the Inter font:
+`ftds-init` writes `styles/ftds.css` (colour tokens, the light theme, the Tailwind theme and base styles) and installs `tw-animate-css`. Import them in the global CSS file, in this order, and load the Source Sans 3, Spectral and Spectral SC fonts:
 
 ```css
-@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Spectral:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Spectral+SC:wght@600&display=swap");
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "../styles/ftds.css";
@@ -77,4 +77,4 @@ export function OfficerArea({ children }: { children: ReactNode }) {
 
 ## 6. Check the install
 
-Install `@ftds/button`, render `<Button>Continue</Button>`, and check it is a blue, 44px tall button with rounded corners in the Inter font. If it is unstyled, the CSS imports are missing or out of order; if imports fail, check the `@/` alias in `tsconfig.json` and `components.json`.
+Install `@ftds/button`, render `<Button>Continue</Button>`, and check it is a navy, 44px tall button with slightly rounded corners in Source Sans 3. If it is unstyled, the CSS imports are missing or out of order; if imports fail, check the `@/` alias in `tsconfig.json` and `components.json`.

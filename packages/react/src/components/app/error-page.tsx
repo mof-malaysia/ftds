@@ -180,7 +180,7 @@ const ErrorPage = forwardRef<HTMLElement, ErrorPageProps>(
             {labels.code.replace("{code}", shownCode)}
           </p>
         )}
-        <h1 className="text-headline text-txt-black-900 mt-2 font-semibold text-balance">
+        <h1 className="text-headline text-txt-black-900 mt-2 text-balance">
           {title ?? defaults.title}
         </h1>
         <p className="text-content text-txt-black-700 mt-3 max-w-prose">

@@ -83,7 +83,7 @@ const hasLogo = slots.has("logo") || Boolean(logoTitle) || slots.has("logoTitle"
           <div class="text-txt-black-900 flex items-center gap-x-3">
             <slot name="logo" />
             <slot name="logoTitle">
-              {logoTitle && <p class="text-title font-semibold">{logoTitle}</p>}
+              {logoTitle && <p class="text-subtitle">{logoTitle}</p>}
             </slot>
           </div>
         )

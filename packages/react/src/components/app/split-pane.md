@@ -42,7 +42,7 @@ export function CaseReview({ cases }: { cases: Case[] }) {
                   onClick={() => setSelected(item)}
                   className="border-otl-gray-200 hover:bg-bg-washed aria-[current]:bg-bg-primary-50 focus-ring-inset flex w-full flex-col items-start border-b px-3 py-2 text-left"
                 >
-                  <span className="text-txt-black-700 text-label-compact tabular-nums">
+                  <span className="text-txt-black-700 text-label-compact lining-nums tabular-nums">
                     {item.ref}
                   </span>
                   <span className="text-txt-black-900 text-content">
@@ -56,7 +56,7 @@ export function CaseReview({ cases }: { cases: Case[] }) {
         end={
           selected ? (
             <div className="p-surface gap-stack-sm flex flex-col">
-              <h2 className="text-title text-txt-black-900 font-semibold">
+              <h2 className="text-subtitle text-txt-black-900">
                 {selected.ref}
               </h2>
               <p className="text-content text-txt-black-700">

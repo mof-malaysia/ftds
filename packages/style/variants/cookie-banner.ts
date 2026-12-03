@@ -10,7 +10,7 @@ import { cva } from "class-variance-authority";
  * `data-open` / `data-closed`; the Astro banner just shows.
  */
 export const cookie_content_cva = cva([
-  "bg-bg-white p-4.5 shadow-card border-otl-gray-200 fixed bottom-0 right-0 z-banner max-w-[500px]",
+  "bg-bg-white p-4.5 shadow-context-menu border-otl-gray-200 fixed bottom-0 right-0 z-banner max-w-[500px]",
   "space-y-1 rounded-lg border outline-none",
   "sm:mb-4 sm:mr-4 sm:p-6",
 ]);

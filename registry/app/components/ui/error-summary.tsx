@@ -156,10 +156,7 @@ const ErrorSummaryTitle = forwardRef<
 >(({ className, as: Tag = "h2", ...props }, ref) => (
   <Tag
     ref={ref}
-    className={cn(
-      "font-heading text-txt-black-900 text-title font-semibold",
-      className,
-    )}
+    className={cn("font-heading text-txt-black-900 text-subtitle", className)}
     {...props}
   />
 ));

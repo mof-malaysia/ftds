@@ -2,89 +2,102 @@
 * {
   --_white: 255 255 255;
   --_black: 0 0 0;
-  --_gray-50: 250 250 250;
-  --_gray-100: 244 244 245;
-  --_gray-200: 228 228 231;
-  --_gray-300: 212 212 216;
-  --_gray-400: 161 161 170;
-  --_gray-500: 107 107 116;
-  --_gray-600: 82 82 91;
-  --_gray-700: 63 63 70;
-  --_gray-800: 39 39 42;
-  --_gray-850: 29 29 33;
-  --_gray-900: 24 24 27;
-  --_gray-930: 22 22 25;
-  --_gray-950: 9 9 11;
 
-  --_primary-50: 239 246 255;
-  --_primary-100: 219 234 254;
-  --_primary-200: 194 213 255;
-  --_primary-300: 150 183 255;
-  --_primary-400: 99 148 255;
-  --_primary-500: 58 117 246;
-  --_primary-600: 37 99 235;
-  --_primary-700: 29 78 216;
-  --_primary-800: 30 64 175;
-  --_primary-900: 30 58 138;
-  --_primary-950: 23 37 84;
+  /* Neutrals, warm: note paper (Kertas) down to intaglio ink (Dakwat) */
+  --_gray-50: 244 241 232;
+  --_gray-100: 235 230 216;
+  --_gray-200: 230 225 211;
+  --_gray-300: 207 200 181;
+  --_gray-400: 157 156 154;
+  --_gray-500: 107 113 128;
+  --_gray-600: 94 101 115;
+  --_gray-700: 77 85 97;
+  --_gray-800: 49 54 63;
+  --_gray-900: 21 23 28;
+  --_gray-950: 12 14 18;
 
-  --_danger-50: 254 242 242;
-  --_danger-100: 254 226 226;
-  --_danger-200: 254 202 202;
-  --_danger-300: 252 165 165;
-  --_danger-400: 248 113 113;
-  --_danger-500: 239 68 68;
-  --_danger-600: 220 38 38;
-  --_danger-700: 185 28 28;
-  --_danger-800: 153 27 27;
-  --_danger-900: 127 29 29;
-  --_danger-950: 69 10 10;
+  /* Biru Nota */
+  --_primary-50: 230 236 243;
+  --_primary-100: 225 232 241;
+  --_primary-200: 165 184 208;
+  --_primary-300: 119 149 185;
+  --_primary-400: 73 114 161;
+  --_primary-500: 27 79 138;
+  --_primary-600: 18 53 91;
+  --_primary-700: 12 35 64;
+  --_primary-800: 9 28 52;
+  --_primary-900: 7 22 41;
+  --_primary-950: 4 14 27;
 
-  --_success-50: 240 253 244;
-  --_success-100: 220 252 231;
-  --_success-200: 187 247 208;
-  --_success-300: 131 218 163;
-  --_success-400: 74 222 128;
-  --_success-500: 34 197 94;
-  --_success-600: 22 163 74;
-  --_success-700: 21 128 61;
-  --_success-800: 22 101 52;
-  --_success-900: 20 83 45;
-  --_success-950: 5 46 22;
+  /* Ditolak (Merah Saga) */
+  --_danger-50: 247 225 224;
+  --_danger-100: 234 193 194;
+  --_danger-200: 221 160 163;
+  --_danger-300: 204 127 131;
+  --_danger-400: 188 94 99;
+  --_danger-500: 171 61 67;
+  --_danger-600: 154 28 36;
+  --_danger-700: 126 22 29;
+  --_danger-800: 101 18 23;
+  --_danger-900: 77 13 18;
+  --_danger-950: 51 8 12;
 
-  --_warning-50: 254 252 232;
-  --_warning-100: 254 249 195;
-  --_warning-200: 254 240 138;
-  --_warning-300: 253 224 71;
-  --_warning-400: 250 204 21;
-  --_warning-500: 234 179 8;
-  --_warning-600: 202 138 4;
-  --_warning-700: 161 98 7;
-  --_warning-800: 133 77 14;
-  --_warning-900: 113 63 18;
-  --_warning-950: 66 32 6;
+  /* Berjaya */
+  --_success-50: 226 239 230;
+  --_success-100: 206 229 213;
+  --_success-200: 156 195 170;
+  --_success-300: 131 174 149;
+  --_success-400: 106 154 128;
+  --_success-500: 80 133 108;
+  --_success-600: 55 113 87;
+  --_success-700: 30 92 66;
+  --_success-800: 24 74 53;
+  --_success-900: 18 56 40;
+  --_success-950: 11 37 26;
+
+  /* Menunggu (turmeric brown) */
+  --_warning-50: 247 234 203;
+  --_warning-100: 240 221 170;
+  --_warning-200: 221 184 106;
+  --_warning-300: 201 162 85;
+  --_warning-400: 181 141 64;
+  --_warning-500: 162 119 42;
+  --_warning-600: 142 98 21;
+  --_warning-700: 122 76 0;
+  --_warning-800: 98 61 0;
+  --_warning-900: 74 46 0;
+  --_warning-950: 49 31 0;
+
+  /* Brand: paper for raised content, the flag colours and the note keys. Merah
+     Nota and Emas are shape only (DESIGN.md, The Flag Is Not a Status Rule) */
+  --_kad: 251 249 243;
+  --_emas: 233 185 73;
+  --_merah-nota: 179 38 58;
+  --_ungu-nota: 90 61 122;
+  --_hijau-nota: 46 125 91;
+  --_nila-laut: 20 107 122;
 }
 
 
 /* FTDS Light Theme */
 :root {
   /* Background - White */
-  --bg-white: var(--_white);
+  --bg-white: var(--_kad);
   --bg-white-hover: var(--_gray-50);
   --bg-white-disabled: var(--_gray-100) / 0.4;
 
   /* Background - Washed */
   --bg-washed: var(--_gray-100);
-  --bg-washed-active: var(--_gray-100);
+  --bg-washed-active: var(--_gray-200);
   --bg-contrast: var(--_white);
 
   /* Background - Dialog */
-  --bg-dialog: var(--_white);
-  --bg-dialog-active: var(--_white);
-  /* A surface lifted off a Well (pressed segment, hover on the sidebar) */
-  --bg-raised: var(--_white);
-  /* Unfilled part of progress, meter, slider and step connectors; visible on Sheet and Well */
-  --bg-track: var(--_gray-200);
+  --bg-dialog: var(--_kad);
+  --bg-dialog-active: var(--_kad);
+  /* A surface lifted off Kertas Tua (pressed segment, hover on the sidebar) */
+  --bg-raised: var(--_kad);
+  /* Unfilled part of progress, meter, slider and step connectors; visible on Kad and Kertas Tua */
+  --bg-track: var(--_gray-300);
 
   /* Background - Black */
   --bg-black-50: var(--_gray-50);
@@ -166,15 +179,15 @@
   /* Text - Black */
   --txt-black-900: var(--_gray-900);
   --txt-black-700: var(--_gray-700);
-  --txt-black-500: var(--_gray-500);
-  --txt-black-disabled: var(--_gray-600) / 0.4;
+  --txt-black-500: var(--_gray-600);
+  --txt-black-disabled: var(--_gray-700) / 0.5;
 
   /* Text - Primary */
-  --txt-primary: var(--_primary-600);
-  --txt-primary-disabled: var(--_primary-600) / 0.4;
+  --txt-primary: var(--_primary-500);
+  --txt-primary-disabled: var(--_primary-500) / 0.4;
 
   /* Text - Danger */
-  --txt-danger: var(--_danger-700);
+  --txt-danger: var(--_danger-600);
   --txt-danger-disabled: var(--_danger-600) / 0.4;
 
   /* Text - Success */
@@ -186,14 +199,14 @@
   --txt-warning-disabled: var(--_warning-700) / 0.4;
 
   /* Outline - Divider */
-  --otl-divider: var(--_gray-100);
-  --otl-gray-200: var(--_gray-200);
-  --otl-gray-300: var(--_gray-300);
+  --otl-divider: var(--_gray-200);
+  --otl-gray-200: var(--_gray-300);
+  --otl-gray-300: var(--_gray-400);
   /* --otl-gray-600-20: var(--_gray-600) / 0.2; */
 
   /* Outline - Control: the stroke that identifies inputs, checkboxes, radios (WCAG 1.4.11, >= 3:1) */
-  --otl-control: var(--_gray-500) / 0.8;
-  --otl-control-hover: var(--_gray-500);
+  --otl-control: var(--_gray-500);
+  --otl-control-hover: var(--_gray-700);
 
   /* Outline - Primary */
   --otl-primary-disabled: var(--_primary-200) / 0.4;
@@ -216,14 +229,34 @@
   /* Outline - Warning */
   --otl-warning-disabled: var(--_warning-200) / 0.4;
   --otl-warning-200: var(--_warning-200);
-  --otl-warning-300: var(--_danger-300);
+  --otl-warning-300: var(--_warning-300);
   /* --otl-warning-700-20: var(--_warning-700) / 0.2; */
 
-  /* Ring - Primary: solid so focus stays visible (>= 3:1, WCAG 2.4.11) */
-  --fr-primary: var(--_primary-500);
+  /* Ring - Primary: Emas, always drawn with a Dakwat inner edge (focus-ring) */
+  --fr-primary: var(--_emas);
 
   /* Ring - Danger */
-  --fr-danger: var(--_danger-500);
+  --fr-danger: var(--_danger-600);
+
+  /* Fields: the white you type into or pick from; also the officer table */
+  --bg-field: var(--_white);
+
+  /* Brand bars (header, footer) and the text on them */
+  --bg-brand: var(--_primary-700);
+  --txt-on-brand: var(--_gray-50);
+
+  /* The mark, the hem and guilloché only */
+  --brand-gold: var(--_emas);
+  --brand-red: var(--_merah-nota);
+  --brand-line: var(--_primary-600);
+
+  /* Category keys: for key squares and chips, never text or status */
+  --key-1: var(--_primary-600);
+  --key-2: var(--_merah-nota);
+  --key-3: var(--_ungu-nota);
+  --key-4: var(--_hijau-nota);
+  --key-5: var(--_emas);
+  --key-6: var(--_nila-laut);
 }
 
 
@@ -272,17 +305,21 @@
   --text-body-xs--line-height: 1.125rem;
 
   /* === Border Radius === */
-  --radius-xs: 4px;
-  --radius-sm: 6px;
-  --radius: 8px;
-  --radius-md: 8px;
-  --radius-lg: 12px;
+  --radius-xs: 3px;
+  --radius-sm: 4px;
+  --radius: 4px;
+  --radius-tag: 3px;
+  --radius-md: 4px;
+  --radius-lg: 8px;
   --radius-xl: 14px;
   --radius-full: 9999px;
 
   /* === Font Families === */
-  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
-  --font-heading: "Inter", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-body: "Source Sans 3", system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  /* Headings only: never a label, table cell, button or input */
+  --font-heading: Spectral, Georgia, serif;
+  /* The lowercase small-caps `ftds` wordmark */
+  --font-wordmark: "Spectral SC", Spectral, Georgia, serif;
   --font-mono: "Roboto Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
 
   /* === Colors (using CSS variables from color.css) === */
@@ -300,9 +337,7 @@
   --color-gray-600: rgb(var(--_gray-600));
   --color-gray-700: rgb(var(--_gray-700));
   --color-gray-800: rgb(var(--_gray-800));
-  --color-gray-850: rgb(var(--_gray-850));
   --color-gray-900: rgb(var(--_gray-900));
-  --color-gray-930: rgb(var(--_gray-930));
   --color-gray-950: rgb(var(--_gray-950));
 
   /* Primary */
@@ -434,6 +469,20 @@
   --color-bg-warning-950: rgb(var(--bg-warning-950));
   --color-bg-warning-disabled: rgb(var(--bg-warning-disabled));
 
+  /* Fields, brand bars, the brand's own colours and the category keys */
+  --color-bg-field: rgb(var(--bg-field));
+  --color-bg-brand: rgb(var(--bg-brand));
+  --color-txt-on-brand: rgb(var(--txt-on-brand));
+  --color-brand-gold: rgb(var(--brand-gold));
+  --color-brand-red: rgb(var(--brand-red));
+  --color-brand-line: rgb(var(--brand-line));
+  --color-key-1: rgb(var(--key-1));
+  --color-key-2: rgb(var(--key-2));
+  --color-key-3: rgb(var(--key-3));
+  --color-key-4: rgb(var(--key-4));
+  --color-key-5: rgb(var(--key-5));
+  --color-key-6: rgb(var(--key-6));
+
   /* Semantic text colors */
   --color-txt-white: rgb(var(--txt-white));
   --color-txt-white-disabled: rgb(var(--txt-white-disabled));
@@ -473,9 +522,9 @@
   --color-fr-primary: rgb(var(--fr-primary));
   --color-fr-danger: rgb(var(--fr-danger));
 
-  /* Scrim behind dialogs, sheets and drawers: Ink, used at 40% (DESIGN.md,
-     Elevation). */
-  --color-scrim: rgb(var(--_gray-900));
+  /* Scrim behind dialogs, sheets and drawers: Biru Dalam, used at 50% (DESIGN.md,
+     Elevation) */
+  --color-scrim: rgb(var(--_primary-700));
 
   /* === Density-aware spacing (values set per density below) === */
   --spacing-surface: var(--space-surface);
@@ -492,10 +541,10 @@
   --duration-600: 600ms;
 
   /* === Box Shadows === */
-  /* Flat at rest: shadows only for layers that float (DESIGN.md, Elevation) */
-  --shadow-card: 0 1px 2px rgba(22, 27, 34, 0.06), 0 8px 24px rgba(22, 27, 34, 0.08);
-  --shadow-context-menu: 0 1px 2px rgba(22, 27, 34, 0.06), 0 8px 24px rgba(22, 27, 34, 0.08);
-  --shadow-dialog: 0 2px 4px rgba(22, 27, 34, 0.06), 0 24px 48px rgba(22, 27, 34, 0.14);
+  /* Flat at rest: shadows only for layers that float (DESIGN.md, Elevation).
+     Float for menus, popovers and toasts; Lift for dialogs and sheets */
+  --shadow-context-menu: 0 1px 2px rgba(12, 35, 64, 0.08), 0 8px 24px rgba(12, 35, 64, 0.12);
+  --shadow-dialog: 0 24px 48px -12px rgba(12, 35, 64, 0.35);
 
   /* === Transform Origins === */
   --transform-origin-tooltip-origin: var(--transform-origin);
@@ -565,12 +614,12 @@
   --ctl-px-sm: 16px;
   --ctl-px-md: 20px;
   --ctl-px-lg: 24px;
-  --ctl-label-sm: 0.875rem;
-  --ctl-label-md: 0.875rem;
-  --ctl-label-lg: 1rem;
-  --ctl-field-sm: 1rem;
-  --ctl-field-md: 1rem;
-  --ctl-field-lg: 1.125rem;
+  --ctl-label-sm: 1rem;
+  --ctl-label-md: 1rem;
+  --ctl-label-lg: 1.125rem;
+  --ctl-field-sm: 1.0625rem;
+  --ctl-field-md: 1.0625rem;
+  --ctl-field-lg: 1.0625rem;
   --content-text: 1rem;
   --content-leading: 1.5rem;
   /* Table row height (DESIGN.md, Data Table); rows with controls grow to fit */
@@ -678,37 +727,59 @@
   line-height: var(--content-leading);
 }
 
-/* DESIGN.md type hierarchy (fixed sizes; weight is set separately) */
+/* DESIGN.md type hierarchy: headings in Spectral 500 */
 @utility text-display {
-  font-size: 2rem;
-  line-height: 1.25;
-  letter-spacing: -0.02em;
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: clamp(3.5rem, 7vw, 6rem);
+  line-height: 0.95;
+  letter-spacing: -0.03em;
 }
 @utility text-headline {
-  font-size: 1.5rem;
-  line-height: 1.33;
-  letter-spacing: -0.015em;
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: 3rem;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  @variant max-sm {
+    font-size: 2rem;
+  }
 }
 @utility text-title {
-  font-size: 1.125rem;
-  line-height: 1.45;
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: 2rem;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+}
+@utility text-subtitle {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: 1.375rem;
+  line-height: 1.25;
   letter-spacing: -0.01em;
 }
 /* The smallest size in the system: compact-density labels, badges, captions */
 @utility text-label-compact {
   font-size: 0.8125rem;
-  line-height: 1.38;
+  font-weight: 600;
+  line-height: 1.3;
 }
 
-/* Focus ring for every interactive element: solid, offset 2px (DESIGN.md: Buttons) */
+/*
+ * Focus ring for every interactive element (DESIGN.md, Inputs): a 3px Emas
+ * outline 2px outside a 2px Dakwat edge, like the rim of a coin. Emas alone is
+ * invisible on paper; never drop the inner edge.
+ */
 @utility focus-ring {
   /* Set at rest too: with transition-colors, an outline-color that only changes on
-     focus would fade in from the text colour instead of appearing in Focus Blue */
+     focus would fade in from the text colour instead of appearing in Emas */
   outline-color: rgb(var(--fr-primary));
   &:focus-visible {
     /* rgb(var(--fr-primary)), not --color-fr-primary: resolves per element */
-    outline: 2px solid rgb(var(--fr-primary));
+    outline: 3px solid rgb(var(--fr-primary));
     outline-offset: 2px;
+    box-shadow: 0 0 0 2px rgb(var(--txt-black-900));
   }
 }
 
@@ -716,8 +787,19 @@
 @utility focus-ring-inset {
   outline-color: rgb(var(--fr-primary));
   &:focus-visible {
-    outline: 2px solid rgb(var(--fr-primary));
-    outline-offset: -2px;
+    outline: 3px solid rgb(var(--fr-primary));
+    outline-offset: -5px;
+    box-shadow: inset 0 0 0 2px rgb(var(--txt-black-900));
+  }
+}
+
+/* Fields (inputs, selects): the stroke turns Dakwat inside an Emas outline */
+@utility focus-field {
+  outline-color: rgb(var(--fr-primary));
+  &:focus-visible {
+    border-color: rgb(var(--txt-black-900));
+    outline: 3px solid rgb(var(--fr-primary));
+    outline-offset: 0;
   }
 }
 
@@ -728,6 +810,9 @@
     box-sizing: border-box;
     scroll-behavior: smooth;
     scroll-padding-top: 65px;
+    background: rgb(var(--bg-gray-50));
+    color: rgb(var(--txt-black-900));
+    font-family: var(--font-body);
   }
 
   *,
@@ -738,6 +823,28 @@
 
   :focus:not(:focus-visible) {
     @apply outline-none;
+  }
+
+  /* Spectral speaks: headings. Amounts use tabular-nums lining-nums */
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-heading);
+    font-weight: 500;
+  }
+
+  /* Pilihan Teks */
+  ::selection {
+    background: #f5de9e;
+    color: rgb(var(--txt-black-900));
+  }
+
+  /* The focus ring for anything without its own (utilities: focus-ring) */
+  :focus-visible {
+    outline: 3px solid rgb(var(--fr-primary));
+    outline-offset: 2px;
+    box-shadow: 0 0 0 2px rgb(var(--txt-black-900));
   }
 }
 

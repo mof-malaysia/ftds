@@ -20,9 +20,7 @@ import { SiteSearch } from "@/components/ui/site-search";
 export function HelpSearch() {
   return (
     <div className="gap-stack-md bg-bg-washed p-surface flex flex-col rounded-lg">
-      <h1 className="text-display text-txt-black-900 font-semibold">
-        How can we help?
-      </h1>
+      <h1 className="text-display text-txt-black-900">How can we help?</h1>
       <SiteSearch
         action="/search"
         size="large"

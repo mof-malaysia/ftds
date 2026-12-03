@@ -93,7 +93,7 @@ const FooterMeta: ForwardRefExoticComponent<
 > = forwardRef(({ className, ...props }, ref) => (
   <p
     ref={ref}
-    className={cn("text-txt-black-700 tabular-nums", className)}
+    className={cn("text-txt-black-700 tabular-nums lining-nums", className)}
     {...props}
   />
 ));

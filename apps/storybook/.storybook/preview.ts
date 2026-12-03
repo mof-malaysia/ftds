@@ -31,7 +31,7 @@ const preview: Preview = {
   parameters: {
     backgrounds: {
       options: {
-        light: { name: "light", value: "#FFFFFF" },
+        light: { name: "light", value: "#F4F1E8" },
       },
     },
     options: {

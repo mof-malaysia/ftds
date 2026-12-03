@@ -11,7 +11,7 @@ category: Utilities
 
 ## Usage
 
-`cn` takes anything clsx does (strings, falsy values, arrays and `{ class: condition }` objects), joins them, and resolves Tailwind conflicts so the last class wins. It knows FTDS's own utilities (`text-title`, `gap-stack-md`, `p-surface`, `control-sm`, ...), so these merge correctly too:
+`cn` takes anything clsx does (strings, falsy values, arrays and `{ class: condition }` objects), joins them, and resolves Tailwind conflicts so the last class wins. It knows FTDS's own utilities (`text-subtitle`, `gap-stack-md`, `p-surface`, `control-sm`, ...), so these merge correctly too:
 
 ```tsx
 import type { ReactNode } from "react";

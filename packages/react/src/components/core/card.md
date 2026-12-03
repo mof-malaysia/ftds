@@ -37,7 +37,7 @@ export function TaxPayable() {
         </CardAction>
       </CardHeader>
       <CardContent>
-        <p className="text-headline text-txt-black-900 font-semibold tabular-nums">
+        <p className="text-headline text-txt-black-900 lining-nums tabular-nums">
           RM 2,481.50
         </p>
         <p className="text-txt-black-700">

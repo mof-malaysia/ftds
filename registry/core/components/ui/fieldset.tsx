@@ -34,9 +34,9 @@ Fieldset.displayName = "Fieldset";
 
 const fieldset_legend_sizes = {
   // Title: form section headings
-  medium: "text-title font-semibold",
+  medium: "text-subtitle",
   // Headline: a question that is the whole page ("What is your income?")
-  large: "text-headline font-semibold",
+  large: "text-headline",
 };
 
 interface FieldsetLegendProps extends WithClassName<FieldsetPrimitive.Legend.Props> {

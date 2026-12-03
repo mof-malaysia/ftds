@@ -29,7 +29,7 @@ export function RecentPayments({ payments }: { payments: Payment[] }) {
             className="text-content flex justify-between gap-4"
           >
             <span className="text-txt-black-700">{payment.date}</span>
-            <span className="text-txt-black-900 tabular-nums">
+            <span className="text-txt-black-900 lining-nums tabular-nums">
               RM {payment.amount}
             </span>
           </li>

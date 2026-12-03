@@ -71,7 +71,7 @@ const StatsBand: ForwardRefExoticComponent<
                 <dt className="text-txt-black-700 text-body-md order-2 font-medium">
                   {stat.label}
                 </dt>
-                <dd className="text-txt-black-900 text-heading-md lg:text-heading-lg order-1 [font-feature-settings:'tnum'_1,'cv11'_1] font-semibold tracking-[-0.02em] tabular-nums">
+                <dd className="text-txt-black-900 text-heading-md lg:text-heading-lg order-1 [font-feature-settings:'tnum'_1,'cv11'_1] font-semibold tracking-[-0.02em] lining-nums tabular-nums">
                   {stat.value}
                 </dd>
                 {stat.footnote && (

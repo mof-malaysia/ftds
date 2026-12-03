@@ -227,7 +227,7 @@ const DrawerTitle = forwardRef<
 >(({ className, ...props }, ref) => (
   <DrawerPrimitive.Title
     ref={ref}
-    className={cn("text-txt-black-900 text-title font-semibold", className)}
+    className={cn("text-txt-black-900 text-subtitle", className)}
     {...props}
   />
 ));

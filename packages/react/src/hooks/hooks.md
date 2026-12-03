@@ -81,7 +81,7 @@ export function ApplicationReference({ reference }: { reference: string }) {
 
   return (
     <div className="flex items-center gap-3">
-      <span className="text-title text-txt-black-900 font-semibold tabular-nums">
+      <span className="text-subtitle text-txt-black-900 lining-nums tabular-nums">
         {reference}
       </span>
       <Button variant="default-outline" onClick={copy}>

@@ -84,9 +84,7 @@ export function NotifikasiTerkini({
 }) {
   return (
     <section className="gap-stack-md flex flex-col">
-      <h2 className="text-title text-txt-black-900 font-semibold">
-        Notifikasi
-      </h2>
+      <h2 className="text-subtitle text-txt-black-900">Notifikasi</h2>
       <NotificationList
         items={items}
         hideToolbar

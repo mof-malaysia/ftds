@@ -94,9 +94,7 @@ const SettingsLayout = forwardRef<HTMLDivElement, SettingsLayoutProps>(
         {(title || description) && (
           <header className="mb-stack-lg">
             {title && (
-              <h1 className="text-headline text-txt-black-900 font-semibold">
-                {title}
-              </h1>
+              <h1 className="text-headline text-txt-black-900">{title}</h1>
             )}
             {description && (
               <p className="text-content text-txt-black-700 mt-2 max-w-prose">
@@ -265,10 +263,7 @@ const SettingsSection = forwardRef<HTMLElement, SettingsSectionProps>(
         {...props}
       >
         <div className="mb-stack-md">
-          <h2
-            id={titleId}
-            className="text-title text-txt-black-900 font-semibold"
-          >
+          <h2 id={titleId} className="text-subtitle text-txt-black-900">
             {title}
           </h2>
           {description && (

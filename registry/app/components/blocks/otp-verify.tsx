@@ -86,7 +86,7 @@ const ResendButton = forwardRef<HTMLButtonElement, ResendButtonProps>(
         }}
         {...props}
       >
-        <span className="tabular-nums">
+        <span className="lining-nums tabular-nums">
           {waiting
             ? waitingLabel.replace("{seconds}", String(remaining))
             : label}

@@ -424,7 +424,7 @@ export function DashboardPage({ empty = false }: { empty?: boolean }) {
             aria-labelledby="recent-payments"
             className="flex flex-col gap-3"
           >
-            <h2 id="recent-payments" className="text-title font-semibold">
+            <h2 id="recent-payments" className="text-subtitle">
               Recent payments
             </h2>
             {empty ? (
@@ -450,7 +450,7 @@ export function DashboardPage({ empty = false }: { empty?: boolean }) {
                         {payment.when}
                       </span>
                     </div>
-                    <span className="text-content shrink-0 font-medium tabular-nums">
+                    <span className="text-content shrink-0 font-medium lining-nums tabular-nums">
                       {payment.amount}
                     </span>
                   </li>

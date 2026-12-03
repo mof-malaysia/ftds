@@ -2,7 +2,7 @@
 @import "@mof-malaysia/ftds-style/color.css";
 @import "@mof-malaysia/ftds-style/light.css";
 
-@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Spectral:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Spectral+SC:wght@600&display=swap");
 
 @import "tailwindcss";
 @import "tw-animate-css";
@@ -16,6 +16,9 @@
     box-sizing: border-box;
     scroll-behavior: smooth;
     scroll-padding-top: 65px;
+    background: rgb(var(--bg-gray-50));
+    color: rgb(var(--txt-black-900));
+    font-family: var(--font-body);
   }
 
   *,
@@ -26,6 +29,28 @@
 
   :focus:not(:focus-visible) {
     @apply outline-none;
+  }
+
+  /* Spectral speaks: headings. Amounts use tabular-nums lining-nums */
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-heading);
+    font-weight: 500;
+  }
+
+  /* Pilihan Teks */
+  ::selection {
+    background: #f5de9e;
+    color: rgb(var(--txt-black-900));
+  }
+
+  /* The focus ring for anything without its own (utilities: focus-ring) */
+  :focus-visible {
+    outline: 3px solid rgb(var(--fr-primary));
+    outline-offset: 2px;
+    box-shadow: 0 0 0 2px rgb(var(--txt-black-900));
   }
 }
 

@@ -62,9 +62,7 @@ export const Default: Story = createStory({});
 /** A hero search: large, with a visible label and "/" to focus from anywhere. */
 export const Hero: Story = createRender(() => (
   <div className="bg-bg-washed flex flex-col gap-4 rounded-xl p-8">
-    <h1 className="text-txt-black-900 text-display font-semibold">
-      How can we help?
-    </h1>
+    <h1 className="text-txt-black-900 text-display">How can we help?</h1>
     <SiteSearch
       action="#"
       size="large"

@@ -87,7 +87,7 @@ const StatValue = forwardRef<HTMLParagraphElement, StatValueProps>(
     <p
       ref={ref}
       className={cn(
-        "text-headline text-txt-black-900 flex flex-wrap items-baseline gap-x-1.5 font-semibold tabular-nums",
+        "text-headline text-txt-black-900 flex flex-wrap items-baseline gap-x-1.5 tabular-nums lining-nums",
         className,
       )}
       {...props}
@@ -109,7 +109,7 @@ const StatValue = forwardRef<HTMLParagraphElement, StatValueProps>(
 StatValue.displayName = "StatValue";
 
 const stat_delta_cva = cva(
-  "text-label-md inline-flex items-center gap-1 font-medium tabular-nums",
+  "text-label-md inline-flex items-center gap-1 font-medium tabular-nums lining-nums",
   {
     variants: {
       tone: {

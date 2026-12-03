@@ -350,7 +350,7 @@ export const NotificationsPage = () => {
   return (
     <AccountChrome unread={unread}>
       <div className="mx-auto max-w-3xl">
-        <h1 className="text-headline text-txt-black-900 mb-stack-lg font-semibold">
+        <h1 className="text-headline text-txt-black-900 mb-stack-lg">
           Notifications
         </h1>
         <NotificationList

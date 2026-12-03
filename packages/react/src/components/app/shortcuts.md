@@ -112,7 +112,9 @@ export function CaseList({
             onClick={() => onOpen(item)}
             className="hover:bg-bg-washed aria-[current]:bg-bg-primary-50 focus-ring text-content flex w-full gap-3 px-3 py-2 text-left"
           >
-            <span className="text-txt-black-700 tabular-nums">{item.id}</span>
+            <span className="text-txt-black-700 lining-nums tabular-nums">
+              {item.id}
+            </span>
             <span className="text-txt-black-900">{item.title}</span>
           </button>
         </li>

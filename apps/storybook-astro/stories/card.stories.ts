@@ -15,7 +15,7 @@ export const Default = {
     slots: {
       action: `<a href="#" class="${button_cva({ variant: "default-ghost" })}">Lihat penyata</a>`,
       default:
-        '<p class="text-headline text-txt-black-900 font-semibold tabular-nums">RM 2,481.50</p><p class="text-txt-black-700">Bayar sebelum 30 April 2026 untuk mengelakkan penalti.</p>',
+        '<p class="text-headline text-txt-black-900 tabular-nums lining-nums">RM 2,481.50</p><p class="text-txt-black-700">Bayar sebelum 30 April 2026 untuk mengelakkan penalti.</p>',
       footer: `<a href="#" class="${button_cva()}">Bayar sekarang</a>`,
     },
   },

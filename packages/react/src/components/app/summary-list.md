@@ -57,7 +57,7 @@ export function ApplicationDetails() {
         </SummaryListRow>
         <SummaryListRow>
           <SummaryListTerm>Amount claimed</SummaryListTerm>
-          <SummaryListDetail className="tabular-nums">
+          <SummaryListDetail className="lining-nums tabular-nums">
             RM 2,500.00
           </SummaryListDetail>
           <SummaryListAction />

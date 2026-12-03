@@ -132,7 +132,7 @@ Stepper.displayName = "Stepper";
 
 const stepper_circle_cva = cva(
   [
-    "flex size-8 shrink-0 items-center justify-center rounded-full tabular-nums",
+    "flex size-8 shrink-0 items-center justify-center rounded-full tabular-nums lining-nums",
     "font-body text-label-md font-semibold in-data-[density=compact]:size-6 in-data-[density=compact]:text-label-compact",
     "transition-colors duration-150 ease-standard motion-reduce:transition-none",
   ],
