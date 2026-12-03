@@ -14,6 +14,12 @@ import React, {
 } from "react";
 import { useRender } from "@base-ui/react/use-render";
 import { mergeProps } from "@base-ui/react/merge-props";
+import {
+  brand_bar_class,
+  brand_bar_microtext_class,
+} from "@/components/ui/guilloche.variants";
+import { Mark } from "@/components/ui/mark";
+import { Microtext } from "@/components/ui/microtext";
 import { cva } from "class-variance-authority";
 import { Button, type ButtonProps } from "@/components/ui/button";
 import { Kbd } from "@/components/ui/kbd";
@@ -53,7 +59,7 @@ import { cn } from "@/lib/ftds/utils";
  * @example
  * <DeskShell>
  *   <DeskRail>
- *     <DeskRailBrand>F</DeskRailBrand>
+ *     <DeskRailBrand />
  *     <DeskRailItem label="Cases" combo="g c" render={<a href="/cases" />} isActive>
  *       <FolderIcon />
  *     </DeskRailItem>
@@ -193,7 +199,7 @@ const DeskShell = forwardRef<HTMLDivElement, DeskShellProps>(
             className={cn(
               // Rail spans all three rows of column 1; top bar, page and status bar stack in column 2.
               // On narrow screens the rail is a drawer, so column 1 collapses to nothing.
-              "bg-bg-white text-txt-black-900 font-body grid h-dvh w-full overflow-hidden",
+              "bg-bg-field text-txt-black-900 font-body grid h-dvh w-full overflow-hidden",
               "grid-cols-[auto_minmax(0,1fr)] grid-rows-[auto_minmax(0,1fr)_auto]",
               className,
             )}
@@ -213,14 +219,14 @@ interface DeskRailProps extends ComponentProps<"nav"> {}
 const desk_rail_cva = cva("flex min-h-0 flex-col overflow-y-auto", {
   variants: {
     layout: {
-      rail: "bg-bg-washed border-otl-gray-200 col-start-1 row-span-3 row-start-1 h-full w-12 items-center gap-1 border-r py-2",
+      rail: "bg-bg-white border-otl-gray-200 col-start-1 row-span-3 row-start-1 h-full w-12 items-center gap-1 border-r pb-2",
       drawer: "flex-1 gap-0.5 p-2",
     },
   },
 });
 
 /**
- * The icon rail on the Well, with a Hairline rule on its right. Items stack from the
+ * The icon rail on Kad, with a Garis rule on its right. Items stack from the
  * top; put a `DeskSpacer` before the ones that belong at the bottom (settings, help).
  * On narrow screens the same children render as labelled rows in a left drawer.
  */
@@ -255,7 +261,7 @@ const DeskRail = forwardRef<HTMLElement, DeskRailProps>(
           aria-label={label}
           handle={false}
           hideClose
-          className="bg-bg-washed w-[min(16rem,calc(100vw-3rem))]"
+          className="bg-bg-white w-[min(16rem,calc(100vw-3rem))]"
         >
           {nav}
         </DrawerContent>
@@ -267,9 +273,14 @@ DeskRail.displayName = "DeskRail";
 
 interface DeskRailBrandProps extends useRender.ComponentProps<"div"> {}
 
-/** A 28px mark at the top of the rail: an initial or a logo. Pass `render={<a href="/" />}` to link home. */
+/**
+ * The mark at the top of the rail, on a Biru Dalam cell level with the top bar,
+ * so the bar reads the full width. It shows the FTDS mark; pass children to put
+ * your service's initial or logo there instead. Pass `render={<a href="/" />}`
+ * with an `aria-label` to link home.
+ */
 const DeskRailBrand = forwardRef<HTMLDivElement, DeskRailBrandProps>(
-  ({ className, render, ...props }, ref) => {
+  ({ className, render, children, ...props }, ref) => {
     const layout = useContext(RailLayoutContext);
     return useRender({
       defaultTagName: "div",
@@ -278,11 +289,21 @@ const DeskRailBrand = forwardRef<HTMLDivElement, DeskRailBrandProps>(
       props: mergeProps<"div">(
         {
           className: cn(
-            "bg-bg-primary-600 text-txt-white mb-2 grid size-7 shrink-0 place-content-center overflow-hidden rounded-md",
-            "text-label-md font-semibold no-underline focus-ring",
-            "[&>img]:size-full [&>img]:object-contain",
-            layout === "drawer" && "mx-2 mt-1",
+            "bg-bg-brand text-txt-on-brand relative grid shrink-0 place-items-center overflow-hidden",
+            "text-label-md font-semibold no-underline focus-ring-inset",
+            "[&>img]:size-7 [&>img]:object-contain",
+            layout === "rail"
+              ? "mb-2 h-[66px] w-full pb-[10px]"
+              : "mx-2 mt-1 mb-2 size-11 rounded-md",
             className,
+          ),
+          children: (
+            <>
+              {children ?? <Mark size={28} />}
+              {layout === "rail" && (
+                <Microtext className={brand_bar_microtext_class} />
+              )}
+            </>
           ),
         },
         props,
@@ -359,19 +380,15 @@ const desk_rail_item_cva = cva(
   [
     "relative flex shrink-0 cursor-pointer select-none items-center rounded-md no-underline",
     "text-txt-black-700 text-label-md font-semibold outline-none transition-colors duration-150 motion-reduce:transition-none",
-    "hover:bg-bg-raised hover:text-txt-black-900 focus-ring",
-    "data-[active]:bg-bg-primary-50 data-[active]:text-txt-primary",
+    "hover:bg-bg-washed hover:text-txt-black-900 focus-ring",
+    "data-[active]:bg-bg-primary-50 data-[active]:text-txt-black-900",
     "[&>svg]:size-[1.125rem] [&>svg]:shrink-0",
   ],
   {
     variants: {
       layout: {
-        // A 32px square; the accent bar sits on the rail's left edge
-        rail: [
-          "size-8 justify-center",
-          "data-[active]:before:absolute data-[active]:before:inset-y-1.5 data-[active]:before:-left-2 data-[active]:before:w-0.5",
-          "data-[active]:before:bg-txt-primary data-[active]:before:rounded-full data-[active]:before:content-['']",
-        ],
+        // A 32px square
+        rail: "size-8 justify-center",
         // A labelled row
         drawer: "h-[var(--ctl-h-sm)] w-full gap-3 px-3",
       },
@@ -382,7 +399,7 @@ const desk_rail_item_cva = cva(
 interface DeskRailItemProps extends useRender.ComponentProps<"button"> {
   /** The destination's name: the tooltip, the accessible name, and the row label in the drawer. */
   label: string;
-  /** Marks the current section: Blue Wash, an accent bar and `aria-current="page"`. */
+  /** Marks the current section: a Pilihan fill and `aria-current="page"`. */
   isActive?: boolean;
   /** Shortcut that presses this item, e.g. `g c`. Also lists it in the palette and cheat sheet. */
   combo?: string;
@@ -533,19 +550,25 @@ DeskRailTrigger.displayName = "DeskRailTrigger";
 /*========================================================================================================================*/
 
 /**
- * The 40px top bar on Paper with one Hairline rule. Holds breadcrumbs, `DeskTabs`,
- * a `DeskSpacer` and the `DeskSearchTrigger`, in that order.
+ * The top bar: Biru Dalam, with a line of microtext beneath it. Holds
+ * breadcrumbs, `DeskTabs`, a `DeskSpacer` and the `DeskSearchTrigger`, in that
+ * order.
  */
 const DeskTopBar = forwardRef<HTMLElement, ComponentProps<"header">>(
-  ({ className, ...props }, ref) => (
+  ({ className, children, ...props }, ref) => (
     <header
       ref={ref}
+      data-surface="brand"
       className={cn(
-        "bg-bg-gray-50 border-otl-gray-200 col-start-2 row-start-1 flex h-10 min-w-0 shrink-0 items-center gap-3 border-b px-3",
+        brand_bar_class,
+        "col-start-2 row-start-1 flex min-w-0 shrink-0 items-center gap-3 px-3",
         className,
       )}
       {...props}
-    />
+    >
+      {children}
+      <Microtext className={brand_bar_microtext_class} />
+    </header>
   ),
 );
 DeskTopBar.displayName = "DeskTopBar";
@@ -625,10 +648,11 @@ const DeskTab = forwardRef<HTMLAnchorElement, DeskTabProps>(
             "text-txt-black-700 text-label-md font-semibold whitespace-nowrap",
             "hover:text-txt-black-900 transition-colors duration-150 motion-reduce:transition-none focus-ring",
             "data-[active]:text-txt-primary",
+            "in-data-[surface=brand]:text-txt-on-brand in-data-[surface=brand]:hover:underline in-data-[surface=brand]:data-[active]:text-txt-on-brand",
             // The wrapper carries the underline when there is a ✕
             onClose
               ? "self-stretch pr-1"
-              : "border-b-2 border-transparent data-[active]:border-txt-primary",
+              : "border-b-[3px] border-transparent data-[active]:border-txt-primary in-data-[surface=brand]:data-[active]:border-brand-gold",
             className,
           ),
           ...(isActive && {
@@ -653,7 +677,7 @@ const DeskTab = forwardRef<HTMLAnchorElement, DeskTabProps>(
     return (
       <span
         data-active={isActive ? "" : undefined}
-        className="data-[active]:border-txt-primary flex shrink-0 items-center border-b-2 border-transparent"
+        className="data-[active]:border-txt-primary in-data-[surface=brand]:data-[active]:border-brand-gold flex shrink-0 items-center border-b-[3px] border-transparent"
       >
         {link}
         {/* 24px, the WCAG 2.2 minimum target; it fills the wrapper's end padding */}
@@ -663,7 +687,7 @@ const DeskTab = forwardRef<HTMLAnchorElement, DeskTabProps>(
             closeLabel ??
             (label ? labels.closeTab.replace("{label}", label) : "Close")
           }
-          className="text-txt-black-500 hover:text-txt-black-900 hover:bg-bg-washed-active focus-ring inline-flex size-6 shrink-0 cursor-pointer items-center justify-center rounded-sm transition-colors duration-150 motion-reduce:transition-none"
+          className="text-txt-black-500 hover:text-txt-black-900 hover:bg-bg-washed-active in-data-[surface=brand]:text-txt-on-brand in-data-[surface=brand]:hover:bg-txt-on-brand/10 focus-ring inline-flex size-6 shrink-0 cursor-pointer items-center justify-center rounded-sm transition-colors duration-150 motion-reduce:transition-none"
           onClick={onClose}
         >
           <CrossIcon className="size-3.5" aria-hidden />
@@ -689,8 +713,10 @@ const DeskSearchTrigger = forwardRef<HTMLButtonElement, DeskSearchTriggerProps>(
         type="button"
         aria-keyshortcuts="Meta+K Control+K"
         className={cn(
-          "border-otl-gray-200 bg-bg-white text-txt-black-500 flex h-7 shrink-0 cursor-pointer items-center gap-2 rounded-md border px-2",
+          "border-otl-gray-200 bg-bg-field text-txt-black-500 flex h-8 shrink-0 cursor-pointer items-center gap-2 rounded-md border px-2",
           "text-label-md hover:border-otl-gray-300 hover:text-txt-black-700 focus-ring transition-colors duration-150 motion-reduce:transition-none",
+          "in-data-[surface=brand]:border-txt-on-brand/60 in-data-[surface=brand]:text-txt-on-brand in-data-[surface=brand]:bg-transparent",
+          "in-data-[surface=brand]:hover:border-txt-on-brand in-data-[surface=brand]:hover:text-txt-on-brand",
           "[&>svg]:size-4 [&>svg]:shrink-0",
           className,
         )}
@@ -702,7 +728,11 @@ const DeskSearchTrigger = forwardRef<HTMLButtonElement, DeskSearchTriggerProps>(
       >
         <SearchIcon aria-hidden />
         <span className="min-w-24 text-left max-sm:sr-only">{text}</span>
-        <Kbd combo="mod+k" aria-hidden className="hidden sm:inline-flex" />
+        <Kbd
+          combo="mod+k"
+          aria-hidden
+          className="in-data-[surface=brand]:border-txt-on-brand/40 in-data-[surface=brand]:text-txt-on-brand hidden in-data-[surface=brand]:bg-transparent sm:inline-flex"
+        />
       </button>
     );
   },
@@ -720,7 +750,7 @@ const DeskPage = forwardRef<HTMLElement, ComponentProps<"main">>(
     <main
       ref={ref}
       className={cn(
-        "bg-bg-white p-surface col-start-2 row-start-2 min-h-0 min-w-0 overflow-y-auto",
+        "bg-bg-field p-surface col-start-2 row-start-2 min-h-0 min-w-0 overflow-y-auto",
         className,
       )}
       {...props}

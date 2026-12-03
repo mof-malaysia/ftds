@@ -9,12 +9,12 @@ import React, {
 } from "react";
 import { Button } from "../core/button";
 import { Link } from "../core/link";
-import { CheckCircleIcon } from "../../icons/check-circle";
 import { CopyIcon } from "../../icons/copy";
 import { CheckIcon } from "../../icons/check";
 import { PrinterIcon } from "../../icons/printer";
 import { useCopy } from "../../hooks";
 import { cn } from "../../utils";
+import { SuccessSeal } from "../core/success-seal";
 
 /**
  * ConfirmationPanel ends a submission: a calm success panel with the reference
@@ -114,48 +114,42 @@ const ConfirmationPanel = forwardRef<HTMLElement, ConfirmationPanelProps>(
         )}
         {...props}
       >
-        <div className="bg-bg-success-50 p-surface flex flex-col gap-4 rounded-lg">
-          <div className="flex items-start gap-3">
-            <CheckCircleIcon
-              aria-hidden
-              className="text-txt-success mt-1 size-7 shrink-0"
-            />
-            <h1 className="text-headline text-balance">
-              {title ?? labels.title}
-            </h1>
-          </div>
-          <div className="flex flex-col gap-1 sm:pl-10">
-            <p className="text-txt-black-700 text-content">
-              {labels.referenceLabel}
+        <div className="flex flex-col items-center gap-3 text-center">
+          <SuccessSeal />
+          <h1 className="text-headline text-balance">
+            {title ?? labels.title}
+          </h1>
+        </div>
+
+        <div className="bg-bg-white border-otl-gray-200 p-surface flex flex-col gap-1 rounded-lg border">
+          <p className="text-txt-black-700 text-content">
+            {labels.referenceLabel}
+          </p>
+          <div className="flex flex-wrap items-center gap-2">
+            <p className="text-[1.375rem] font-semibold tracking-wide break-all lining-nums tabular-nums">
+              {reference}
             </p>
-            <div className="flex flex-wrap items-center gap-2">
-              <p className="text-headline tracking-wide lining-nums tabular-nums">
-                {reference}
-              </p>
-              <Button
-                type="button"
-                variant="default-ghost"
-                size="small"
-                iconOnly
-                aria-label={labels.copy}
-                onClick={copy}
-              >
-                {copied ? (
-                  <CheckIcon aria-hidden className="text-txt-success size-4" />
-                ) : (
-                  <CopyIcon aria-hidden className="size-4" />
-                )}
-              </Button>
-              <span role="status" className="text-txt-success text-content">
-                {copied ? labels.copied : ""}
-              </span>
-            </div>
-            {description && (
-              <div className="text-txt-black-700 text-content">
-                {description}
-              </div>
-            )}
+            <Button
+              type="button"
+              variant="default-ghost"
+              size="small"
+              iconOnly
+              aria-label={labels.copy}
+              onClick={copy}
+            >
+              {copied ? (
+                <CheckIcon aria-hidden className="text-txt-success size-4" />
+              ) : (
+                <CopyIcon aria-hidden className="size-4" />
+              )}
+            </Button>
+            <span role="status" className="text-txt-success text-content">
+              {copied ? labels.copied : ""}
+            </span>
           </div>
+          {description && (
+            <div className="text-txt-black-700 text-content">{description}</div>
+          )}
         </div>
 
         {emailNote && (

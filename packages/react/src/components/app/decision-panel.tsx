@@ -191,10 +191,7 @@ const DecisionPanel = forwardRef<HTMLFormElement, DecisionPanelProps>(
         {...props}
       >
         <div>
-          <h2
-            id={`${id}-title`}
-            className="text-txt-black-900 text-heading-2xs font-semibold"
-          >
+          <h2 id={`${id}-title`} className="text-txt-black-900 text-subtitle">
             {labels.title}
           </h2>
           <p className="text-txt-black-700 text-content mt-1">

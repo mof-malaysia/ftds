@@ -289,7 +289,7 @@ const NotificationList = forwardRef<HTMLDivElement, NotificationListProps>(
           <div className="gap-stack-lg flex flex-col">
             {groups.map((group) => (
               <section key={group.key} aria-label={group.label}>
-                <GroupHeading className="text-label-compact text-txt-black-700 mb-1 px-3 font-semibold">
+                <GroupHeading className="font-body text-label-compact text-txt-black-700 mb-1 px-3">
                   {group.label}
                 </GroupHeading>
                 <ul className="m-0 flex list-none flex-col p-0">

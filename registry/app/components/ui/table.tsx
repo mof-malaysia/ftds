@@ -42,7 +42,7 @@ const Table: ForwardRefExoticComponent<TableProps> = forwardRef(
       <table
         ref={ref}
         className={cn(
-          "font-body w-full caption-bottom border-separate border-spacing-0",
+          "font-body bg-bg-field w-full caption-bottom border-separate border-spacing-0",
           className,
         )}
         {...props}
@@ -56,7 +56,8 @@ const TableHeader: ForwardRefExoticComponent<ComponentProps<"thead">> =
   forwardRef(({ className, ...props }, ref) => (
     <thead
       ref={ref}
-      className={cn("sticky top-0 z-10", className)}
+      // Header cells sit above a 1px Dakwat rule, as on a printed ledger
+      className={cn("sticky top-0 z-10 [&_th]:border-txt-black-900", className)}
       {...props}
     />
   ));
@@ -86,8 +87,9 @@ const TableRow: ForwardRefExoticComponent<ComponentProps<"tr">> = forwardRef(
     <tr
       ref={ref}
       className={cn(
-        // One Hairline per row, header included (DESIGN.md, Data Table)
-        "*:border-otl-gray-200 *:border-b",
+        // One rule per row (DESIGN.md, Data table)
+        "*:border-otl-divider *:border-b",
+        "hover:bg-bg-gray-50 transition-colors duration-100 motion-reduce:transition-none",
         "data-[selected]:bg-bg-primary-50",
         className,
       )}
@@ -112,7 +114,7 @@ const TableHead: ForwardRefExoticComponent<
   <th
     ref={ref}
     className={cn(
-      "bg-bg-gray-50 text-txt-black-700 text-label-compact h-10 px-3 py-1.5 text-left align-middle font-semibold",
+      "bg-bg-field text-txt-black-700 text-label-compact h-10 px-3 py-1.5 text-left align-middle",
       numeric && "text-right tabular-nums lining-nums",
       selection_cell,
       className,

@@ -160,7 +160,7 @@ const pinning = <TData extends Record<string, any>>(
         ? "before:absolute before:inset-y-0 before:-left-px before:w-px before:bg-inherit before:content-['']"
         : "after:absolute after:inset-y-0 after:-right-px after:w-px after:bg-inherit after:content-['']",
       body &&
-        "bg-bg-white group-hover/row:bg-bg-washed group-data-[selected]/row:bg-bg-primary-50",
+        "bg-bg-field group-hover/row:bg-bg-gray-50 group-data-[selected]/row:bg-bg-primary-50",
       last &&
         (side === "left"
           ? "border-r border-r-otl-gray-200"
@@ -334,7 +334,7 @@ const DataTableHeader: FunctionComponent = () => {
                   <td
                     key={header.id}
                     colSpan={header.colSpan}
-                    className={cn("bg-bg-gray-50", pin.className)}
+                    className={cn("bg-bg-field", pin.className)}
                     style={pin.style}
                   />
                 );
@@ -460,7 +460,7 @@ const DataTableBody: FunctionComponent = () => {
               key={row.id}
               data-selected={row.getIsSelected() || undefined}
               className={cn(
-                "group/row hover:bg-bg-washed transition-colors duration-100 motion-reduce:transition-none",
+                "group/row hover:bg-bg-gray-50 transition-colors duration-100 motion-reduce:transition-none",
                 "data-[selected]:hover:bg-bg-primary-50",
               )}
             >
@@ -615,8 +615,8 @@ const SelectRowRadio = <TData extends Record<string, any>>({
       disabled={!row.getCanSelect()}
       onChange={() => row.toggleSelected(true)}
       className={cn(
-        // Matches Checkbox: Control Edge stroke, FTDS Blue when checked
-        "border-otl-control hover:border-otl-control-hover bg-bg-white block size-4 shrink-0 cursor-pointer appearance-none rounded-full border-[1.5px]",
+        // Matches Radio: Tepi Kawalan stroke, Biru Nota when checked
+        "border-otl-control hover:border-otl-control-hover bg-bg-field block size-4 shrink-0 cursor-pointer appearance-none rounded-full border-2",
         "checked:border-bg-primary-600 checked:hover:border-bg-primary-700 checked:border-[5px]",
         "transition-[border] duration-150 motion-reduce:transition-none",
         "focus-ring",

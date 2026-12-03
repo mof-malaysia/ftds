@@ -118,7 +118,7 @@ const PanelTitle: ForwardRefExoticComponent<PanelTitleProps> = forwardRef(
         {
           className: cn(
             // Headline type: the consequence, in plain words (DESIGN.md: Typography)
-            "text-headline md:text-display md:in-data-[density=compact]:text-headline m-0",
+            "text-headline m-0 in-data-[density=compact]:text-[1.625rem]",
             // Outcome colour from the Panel's variant
             "text-txt-success group-data-[variant=info]/panel:text-txt-primary group-data-[variant=warning]/panel:text-txt-warning group-data-[variant=danger]/panel:text-txt-danger",
             className,
@@ -185,7 +185,7 @@ const PanelReference: ForwardRefExoticComponent<PanelReferenceProps> =
                 <span className="text-txt-black-700 text-content">{label}</span>
                 <span
                   className={cn(
-                    "text-txt-black-900 font-semibold tabular-nums lining-nums select-all [font-feature-settings:'tnum'_1,'cv11'_1]",
+                    "text-txt-black-900 font-semibold tabular-nums lining-nums select-all",
                     "text-[1.75rem] leading-[1.25] tracking-[-0.01em] break-all md:text-[2.25rem]",
                     "in-data-[density=compact]:text-[1.5rem]",
                   )}

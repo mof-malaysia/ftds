@@ -455,7 +455,7 @@ const WorkQueueInner = <T,>(
       )}
 
       <Table aria-label={labels.table} containerClassName="min-w-0">
-        <TableHeader className="bg-bg-white z-10">
+        <TableHeader className="bg-bg-field z-10">
           <TableRow>
             {selectable && (
               <TableHead className="w-8 pl-3">
@@ -521,12 +521,12 @@ const WorkQueueInner = <T,>(
                   data-active={isActive || undefined}
                   aria-selected={isSelected}
                   className={cn(
-                    "hover:bg-bg-washed transition-colors duration-100 motion-reduce:transition-none",
+                    "hover:bg-bg-gray-50 transition-colors duration-100 motion-reduce:transition-none",
                     // DESIGN.md: selection fills the row with the Blue Wash
                     "data-[selected]:bg-bg-primary-50",
                     // The keyboard highlight: an inset accent on the first cell
                     "data-[active]:*:first:shadow-[inset_2px_0_0_var(--color-primary-600)]",
-                    "data-[active]:not-data-[selected]:bg-bg-washed",
+                    "data-[active]:not-data-[selected]:bg-bg-gray-50",
                   )}
                   onClick={() => setActiveId(id)}
                 >

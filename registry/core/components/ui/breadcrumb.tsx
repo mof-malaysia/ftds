@@ -70,6 +70,7 @@ const BreadcrumbLink: ForwardRefExoticComponent<useRender.ComponentProps<"a">> =
           className: cn(
             "text-txt-black-700 hover:text-txt-black-900 truncate rounded-sm font-semibold",
             "underline-offset-4 decoration-from-font hover:underline",
+            "in-data-[surface=brand]:text-txt-on-brand in-data-[surface=brand]:hover:text-txt-on-brand",
             "transition-colors duration-150 motion-reduce:transition-none focus-ring",
             className,
           ),
@@ -88,7 +89,10 @@ const BreadcrumbPage: ForwardRefExoticComponent<ComponentProps<"span">> =
       ref={ref}
       aria-current="page"
       title={titleOf(title, props.children)}
-      className={cn("text-txt-black-900 truncate font-semibold", className)}
+      className={cn(
+        "text-txt-black-900 in-data-[surface=brand]:text-txt-on-brand truncate font-semibold",
+        className,
+      )}
       {...props}
     />
   ));
@@ -103,7 +107,7 @@ const BreadcrumbSeparator = ({
     role="presentation"
     aria-hidden="true"
     className={cn(
-      "text-txt-black-500 inline-flex shrink-0 items-center [&>svg]:size-4",
+      "text-txt-black-500 in-data-[surface=brand]:text-txt-on-brand/70 inline-flex shrink-0 items-center [&>svg]:size-4",
       className,
     )}
     {...props}

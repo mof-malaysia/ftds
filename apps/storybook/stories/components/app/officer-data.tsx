@@ -60,6 +60,25 @@ export const STATUSES: WorkQueueOption[] = [
   })),
 ];
 
+/** Each service's category key (placeholders until MOF maps its categories). */
+const SERVICE_KEYS: Record<string, string> = {
+  Refund: "bg-key-1",
+  "Grant claim": "bg-key-4",
+  "Duty exemption": "bg-key-3",
+  Allocation: "bg-key-6",
+};
+
+/** A 10px key square before the service name; the name carries the meaning. */
+export const ServiceCell = ({ service }: { service: string }) => (
+  <span className="inline-flex items-center gap-2">
+    <span
+      aria-hidden
+      className={`size-2.5 shrink-0 rounded-[2px] ${SERVICE_KEYS[service]}`}
+    />
+    {service}
+  </span>
+);
+
 const APPLICANTS = [
   ["Syarikat Maju Jaya Sdn Bhd", "Refund", "RM 12,480.00"],
   ["Koperasi Tani Sungai Besar", "Grant claim", "RM 85,000.00"],
@@ -124,7 +143,7 @@ export const CASE_COLUMNS: WorkQueueColumn<OfficerCase>[] = [
   {
     id: "type",
     header: "Type",
-    cell: (c) => c.type,
+    cell: (c) => <ServiceCell service={c.type} />,
     className: "hidden lg:table-cell",
   },
   {

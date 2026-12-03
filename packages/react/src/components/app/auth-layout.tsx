@@ -73,7 +73,7 @@ const AuthLayout = forwardRef<HTMLElement, AuthLayoutProps>(
         >
           <header className="flex flex-col gap-2">
             {eyebrow}
-            <h1 className="text-heading-2xs text-txt-black-900 font-semibold text-balance">
+            <h1 className="text-subtitle text-txt-black-900 text-balance">
               {title}
             </h1>
             {description && (

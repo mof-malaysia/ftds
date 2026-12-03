@@ -9,7 +9,7 @@ import React, {
   useImperativeHandle,
   useRef,
 } from "react";
-import { WarningCircleIcon } from "@/components/ui/icons/warning-circle";
+import { CrossCircleIcon } from "@/components/ui/icons/cross-circle";
 import { cn } from "@/lib/ftds/utils";
 import { Link } from "@/components/ui/link";
 
@@ -116,14 +116,14 @@ const ErrorSummary = forwardRef<HTMLDivElement, ErrorSummaryProps>(
         role="alert"
         tabIndex={-1}
         className={cn(
-          // Danger Wash, no border, no side stripe (DESIGN.md: Don'ts)
-          "bg-bg-danger-50 p-surface flex w-full items-start gap-3 rounded-lg",
+          // Ditolak Latar with a tinted edge, never a side stripe
+          "bg-bg-danger-50 border-otl-danger-200 p-surface flex w-full items-start gap-3 rounded-lg border",
           "focus-ring outline-none",
           className,
         )}
         {...props}
       >
-        <WarningCircleIcon
+        <CrossCircleIcon
           className="text-txt-danger mt-0.5 size-6 shrink-0 in-data-[density=compact]:size-5"
           aria-hidden
         />
@@ -156,7 +156,7 @@ const ErrorSummaryTitle = forwardRef<
 >(({ className, as: Tag = "h2", ...props }, ref) => (
   <Tag
     ref={ref}
-    className={cn("font-heading text-txt-black-900 text-subtitle", className)}
+    className={cn("text-txt-black-900 text-subtitle", className)}
     {...props}
   />
 ));

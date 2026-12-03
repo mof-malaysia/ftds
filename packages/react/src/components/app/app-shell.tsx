@@ -17,6 +17,11 @@ import { Collapsible as CollapsiblePrimitive } from "@base-ui/react/collapsible"
 import { useRender } from "@base-ui/react/use-render";
 import { mergeProps } from "@base-ui/react/merge-props";
 import { cva } from "class-variance-authority";
+import {
+  brand_bar_class,
+  brand_bar_microtext_class,
+} from "@mof-malaysia/ftds-style/variants/guilloche";
+import { Microtext } from "../core/microtext";
 import { Button, type ButtonProps } from "../core/button";
 import { Tooltip, TooltipContent, TooltipTrigger } from "../core/tooltip";
 import { Drawer, DrawerContent } from "./drawer";
@@ -283,29 +288,34 @@ const AppShell = forwardRef<HTMLDivElement, AppShellProps>(
 );
 AppShell.displayName = "AppShell";
 
-/** The top bar: Paper with a single Hairline rule beneath (DESIGN.md: Navigation). */
+/** The top bar: Biru Dalam, with a line of microtext beneath it (DESIGN.md, Header). */
 const AppShellHeader = forwardRef<HTMLElement, ComponentProps<"header">>(
-  ({ className, ...props }, ref) => (
+  ({ className, children, ...props }, ref) => (
     <header
       ref={ref}
+      data-surface="brand"
       className={cn(
-        "bg-bg-gray-50 border-otl-gray-200 col-start-2 row-start-1 flex h-14 shrink-0 items-center gap-2 border-b px-4",
-        "in-data-[density=compact]:h-12 in-data-[density=compact]:px-3",
+        brand_bar_class,
+        "col-start-2 row-start-1 flex shrink-0 items-center gap-2 px-4",
+        "in-data-[density=compact]:px-3",
         className,
       )}
       {...props}
-    />
+    >
+      {children}
+      <Microtext className={brand_bar_microtext_class} />
+    </header>
   ),
 );
 AppShellHeader.displayName = "AppShellHeader";
 
-/** The main content on Sheet. Scrolls on its own so the sidebar and top bar stay put. */
+/** The main content on white. Scrolls on its own so the sidebar and top bar stay put. */
 const AppShellMain = forwardRef<HTMLElement, ComponentProps<"main">>(
   ({ className, ...props }, ref) => (
     <main
       ref={ref}
       className={cn(
-        "bg-bg-white p-surface col-start-2 row-start-2 min-h-0 overflow-y-auto",
+        "bg-bg-field p-surface col-start-2 row-start-2 min-h-0 overflow-y-auto",
         className,
       )}
       {...props}
@@ -343,7 +353,7 @@ const Sidebar = forwardRef<HTMLElement, SidebarProps>(
             aria-label={label}
             handle={false}
             hideClose
-            className="bg-bg-washed w-[min(18rem,calc(100vw-3rem))]"
+            className="bg-bg-white w-[min(18rem,calc(100vw-3rem))]"
           >
             <aside
               ref={ref}
@@ -370,7 +380,7 @@ const Sidebar = forwardRef<HTMLElement, SidebarProps>(
         // Hidden off canvas: keep it out of the tab order and the accessibility tree
         inert={collapsed && collapsible === "offcanvas" ? true : undefined}
         className={cn(
-          "group/sidebar bg-bg-washed text-txt-black-900 col-start-1 row-span-2 row-start-1 flex h-full min-h-0 flex-col overflow-hidden",
+          "group/sidebar bg-bg-white text-txt-black-900 col-start-1 row-span-2 row-start-1 flex h-full min-h-0 flex-col overflow-hidden",
           "ease-standard transition-[width] duration-200 motion-reduce:transition-none",
           "w-[var(--sidebar-width,16rem)]",
           "data-[collapsible=icon]:w-[var(--sidebar-width-icon,calc(var(--ctl-h-sm)+1.5rem))]",
@@ -485,13 +495,12 @@ SidebarMenuItem.displayName = "SidebarMenuItem";
 
 const sidebar_menu_button_cva = cva([
   "flex w-full min-w-0 cursor-pointer select-none items-center gap-3 rounded-md text-left no-underline",
-  "h-[var(--ctl-h-sm)] px-3 font-body text-label-md font-semibold",
+  "h-[var(--ctl-h-sm)] px-3 font-body text-label-md",
   "text-txt-black-700 outline-none transition-colors duration-150 motion-reduce:transition-none",
-  // Hover lifts off the Well
-  "hover:bg-bg-raised hover:text-txt-black-900",
+  "hover:bg-bg-washed hover:text-txt-black-900",
   "focus-ring",
-  // Current page: Blue Wash with primary text (DESIGN.md: current selection)
-  "data-[active]:bg-bg-primary-50 data-[active]:text-txt-primary data-[active]:hover:bg-bg-primary-50",
+  // Current page: a Pilihan fill at 600, never a side stripe (DESIGN.md, Navigation)
+  "data-[active]:bg-bg-primary-50 data-[active]:text-txt-black-900 data-[active]:font-semibold data-[active]:hover:bg-bg-primary-50",
   "disabled:cursor-not-allowed disabled:text-txt-black-disabled aria-disabled:cursor-not-allowed aria-disabled:text-txt-black-disabled",
   "[&>svg]:size-5 [&>svg]:shrink-0 in-data-[density=compact]:[&>svg]:size-4",
   "[&>span]:min-w-0 [&>span]:truncate",

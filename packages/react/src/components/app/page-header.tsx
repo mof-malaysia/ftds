@@ -64,12 +64,13 @@ const PageHeaderContent = forwardRef<HTMLDivElement, ComponentProps<"div">>(
 PageHeaderContent.displayName = "PageHeaderContent";
 
 const page_header_title_cva = cva(
-  "text-txt-black-900 font-semibold text-balance",
+  // Compact screens set the page title at 26px
+  "text-txt-black-900 text-balance in-data-[density=compact]:text-[1.625rem]",
   {
     variants: {
       size: {
-        display: "text-display",
-        headline: "text-headline",
+        display: "text-headline",
+        headline: "text-title",
       },
     },
     defaultVariants: {
@@ -85,8 +86,8 @@ interface PageHeaderTitleProps
 }
 
 /**
- * The page's `h1`. `display` (32px) for service landing screens, `headline` (24px)
- * for working pages such as a record in an officer tool.
+ * The page's `h1`. `display` (48px, 32px on a phone) for service screens,
+ * `headline` (32px) for working pages. Both are 26px in compact density.
  */
 const PageHeaderTitle = forwardRef<HTMLHeadingElement, PageHeaderTitleProps>(
   ({ className, size, as: Comp = "h1", ...props }, ref) => (

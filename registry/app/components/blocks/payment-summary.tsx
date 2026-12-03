@@ -19,11 +19,12 @@ import {
   RadioLabel,
 } from "@/components/ui/radio";
 import { ErrorSummary } from "@/components/ui/error-summary";
-import { CheckCircleIcon } from "@/components/ui/icons/check-circle";
 import { DownloadIcon } from "@/components/ui/icons/download";
 import { LockFillIcon } from "@/components/ui/icons/lock-fill";
 import { PrinterIcon } from "@/components/ui/icons/printer";
 import { cn } from "@/lib/ftds/utils";
+import { Hem } from "@/components/ui/hem";
+import { SuccessSeal } from "@/components/ui/success-seal";
 
 /**
  * PaymentSummary is the review step before paying: who is being paid, each line
@@ -160,6 +161,34 @@ interface PaymentSummaryProps
   labels?: Partial<PaymentSummaryLabels>;
 }
 
+/** The bill's lines: each item, what it is beneath, and its amount. */
+const LineItems = ({
+  items,
+  currency,
+  locale,
+}: Required<MoneyOptions> & { items: PaymentLineItem[] }) => (
+  <ul className="border-otl-gray-200 m-0 flex list-none flex-col border-t p-0">
+    {items.map((item, i) => (
+      <li
+        key={i}
+        className="border-otl-gray-200 text-content flex items-start justify-between gap-4 border-b py-3 last:border-b-0"
+      >
+        <div className="flex min-w-0 flex-col">
+          <span>{item.label}</span>
+          {item.description && (
+            <span className="text-txt-black-700 text-sm">
+              {item.description}
+            </span>
+          )}
+        </div>
+        <span className="shrink-0 text-right lining-nums tabular-nums">
+          {formatAmount(item.amount, locale, currency)}
+        </span>
+      </li>
+    ))}
+  </ul>
+);
+
 const PaymentSummary = forwardRef<HTMLFormElement, PaymentSummaryProps>(
   (
     {
@@ -214,7 +243,7 @@ const PaymentSummary = forwardRef<HTMLFormElement, PaymentSummaryProps>(
           />
         )}
 
-        <div className="bg-bg-washed p-surface flex flex-col gap-4 rounded-lg">
+        <div className="bg-bg-white border-otl-gray-200 p-surface flex flex-col gap-4 rounded-lg border">
           <dl className="text-content m-0 grid gap-x-6 gap-y-1 sm:grid-cols-[auto_1fr]">
             <dt className="text-txt-black-700">{labels.payTo}</dt>
             <dd className="m-0 font-semibold">{payee}</dd>
@@ -228,30 +257,14 @@ const PaymentSummary = forwardRef<HTMLFormElement, PaymentSummaryProps>(
             )}
           </dl>
 
-          <ul className="border-otl-gray-200 m-0 flex list-none flex-col border-t p-0">
-            {items.map((item, i) => (
-              <li
-                key={i}
-                className="border-otl-gray-200 text-content flex items-start justify-between gap-4 border-b py-3"
-              >
-                <div className="flex min-w-0 flex-col">
-                  <span>{item.label}</span>
-                  {item.description && (
-                    <span className="text-txt-black-700">
-                      {item.description}
-                    </span>
-                  )}
-                </div>
-                <span className="shrink-0 lining-nums tabular-nums">
-                  {formatAmount(item.amount, locale, currency)}
-                </span>
-              </li>
-            ))}
-          </ul>
+          <LineItems items={items} currency={currency} locale={locale} />
 
-          <div className="flex items-baseline justify-between gap-4">
-            <span className="text-subtitle">{labels.total}</span>
-            <span className="text-headline lining-nums tabular-nums">
+          {/* The one hem of a transaction, above the total */}
+          <Hem height={10} className="text-brand-line" />
+
+          <div className="flex items-baseline justify-between gap-4 text-[19px] font-bold">
+            <span>{labels.total}</span>
+            <span className="text-right lining-nums tabular-nums">
               {totalText}
             </span>
           </div>
@@ -263,7 +276,10 @@ const PaymentSummary = forwardRef<HTMLFormElement, PaymentSummaryProps>(
           className="gap-3"
           render={<fieldset />}
         >
-          <legend id={methodTitleId} className="text-subtitle mb-3">
+          <legend
+            id={methodTitleId}
+            className="text-label-lg mb-3 font-semibold"
+          >
             {labels.methodTitle}
           </legend>
           <Radio
@@ -280,15 +296,13 @@ const PaymentSummary = forwardRef<HTMLFormElement, PaymentSummaryProps>(
                 // Field.Item scopes each option's label to its own radio; without it the
                 // Field gives every radio the same id and only the first gets a name
                 <FieldPrimitive.Item key={option.value}>
-                  <RadioItem className="bg-bg-washed has-[[data-checked]]:bg-bg-primary-50 items-start gap-3 rounded-lg p-4">
-                    <RadioButton
-                      value={option.value}
-                      id={optionId}
-                      className="mt-0.5"
-                    />
+                  <RadioItem className="bg-bg-field border-otl-control has-[[data-checked]]:border-bg-primary-600 has-[[data-checked]]:bg-bg-primary-100 min-h-14 items-center gap-3 rounded-[6px] border px-3.5 py-2.5 has-[[data-checked]]:border-2 has-[[data-checked]]:px-[13px] has-[[data-checked]]:py-[9px]">
+                    <RadioButton value={option.value} id={optionId} />
                     <div className="grid gap-0.5">
                       <FieldPrimitive.Label
-                        render={<RadioLabel className="cursor-pointer" />}
+                        render={
+                          <RadioLabel className="cursor-pointer font-semibold" />
+                        }
                       >
                         {option.label}
                       </FieldPrimitive.Label>
@@ -430,62 +444,44 @@ const PaymentReceipt = forwardRef<HTMLElement, PaymentReceiptProps>(
         )}
         {...props}
       >
-        <div className="bg-bg-success-50 p-surface flex flex-col gap-3 rounded-lg">
-          <div className="flex items-start gap-3">
-            <CheckCircleIcon
-              aria-hidden
-              className="text-txt-success mt-1 size-7 shrink-0"
-            />
-            <h1 className="text-headline text-balance">
-              {title ?? labels.title}
-            </h1>
-          </div>
-          <div className="flex flex-col gap-1 sm:pl-10">
+        <div className="flex flex-col items-center gap-3 text-center">
+          <SuccessSeal />
+          <h1 className="text-headline text-balance">
+            {title ?? labels.title}
+          </h1>
+        </div>
+
+        <div className="bg-bg-white border-otl-gray-200 p-surface flex flex-col gap-4 rounded-lg border">
+          <div className="flex flex-col items-center gap-1 text-center">
             <p className="text-txt-black-700 text-content">
               {labels.amountPaid}
             </p>
-            <p className="text-display lining-nums tabular-nums">
+            <p className="font-heading text-[3rem] leading-none font-medium tracking-[-0.02em] break-all lining-nums tabular-nums sm:text-[4rem]">
               {formatAmount(amount, locale, currency)}
             </p>
           </div>
-        </div>
 
-        <dl className="text-content m-0">
-          {rows.map(([term, value]) => (
-            <div
-              key={term}
-              className="border-otl-gray-200 grid gap-x-6 gap-y-0.5 border-b py-3 sm:grid-cols-[minmax(0,1fr)_minmax(0,2fr)]"
-            >
-              <dt className="text-txt-black-700 font-semibold">{term}</dt>
-              <dd className="m-0 break-words lining-nums tabular-nums">
-                {value}
-              </dd>
-            </div>
-          ))}
-        </dl>
-
-        {items && items.length > 0 && (
-          <ul className="m-0 flex list-none flex-col p-0">
-            {items.map((item, i) => (
-              <li
-                key={i}
-                className="border-otl-gray-200 text-content flex items-start justify-between gap-4 border-b py-3"
+          <dl className="text-content m-0">
+            {rows.map(([term, value]) => (
+              <div
+                key={term}
+                className="border-otl-gray-200 grid gap-x-6 gap-y-0.5 border-t py-3 sm:grid-cols-[minmax(0,1fr)_minmax(0,2fr)]"
               >
-                <div className="flex min-w-0 flex-col">
-                  <span>{item.label}</span>
-                  {item.description && (
-                    <span className="text-txt-black-700">
-                      {item.description}
-                    </span>
-                  )}
-                </div>
-                <span className="shrink-0 lining-nums tabular-nums">
-                  {formatAmount(item.amount, locale, currency)}
-                </span>
-              </li>
+                <dt className="text-txt-black-700">{term}</dt>
+                <dd className="m-0 font-semibold break-words lining-nums tabular-nums sm:text-right">
+                  {value}
+                </dd>
+              </div>
             ))}
-          </ul>
-        )}
+          </dl>
+
+          {items && items.length > 0 && (
+            <>
+              <Hem height={10} className="text-brand-line" />
+              <LineItems items={items} currency={currency} locale={locale} />
+            </>
+          )}
+        </div>
 
         {children}
 

@@ -78,7 +78,7 @@ const calendar_cell_size =
 
 /** A range's first and last day: FTDS Blue on the Blue Wash band. */
 const range_cap =
-  "bg-bg-primary-50 *:bg-bg-primary-600 *:text-txt-white *:hover:bg-bg-primary-600 *:hover:text-txt-white *:focus:bg-bg-primary-600 *:focus:text-txt-white";
+  "bg-bg-primary-50 *:bg-bg-primary-600 *:text-txt-on-brand *:hover:bg-bg-primary-600 *:hover:text-txt-on-brand *:focus:bg-bg-primary-600 *:focus:text-txt-on-brand";
 
 /** Day-grid styles shared by Calendar and the range picker's two-month calendar. */
 const calendar_day_classnames = {
@@ -95,8 +95,8 @@ const calendar_day_classnames = {
     "text-txt-black-900 text-label-sm inline-flex size-(--cal-cell) cursor-pointer items-center justify-center rounded-md",
     "hover:bg-bg-washed transition-colors duration-150 motion-reduce:transition-none focus-ring",
     "disabled:text-txt-black-disabled disabled:cursor-not-allowed disabled:bg-transparent",
-    "[.selected:not(.in-range)_&]:bg-bg-primary-600 [.selected:not(.in-range)_&]:text-txt-white",
-    "[.today:not(.selected)_&]:text-txt-primary [.today.selected_&]:text-txt-white",
+    "[.selected:not(.in-range)_&]:bg-bg-primary-600 [.selected:not(.in-range)_&]:text-txt-on-brand",
+    "[.today:not(.selected)_&]:text-txt-primary [.today:not(.selected)_&]:shadow-[inset_0_0_0_1px_rgb(var(--bg-primary-600))] [.today.selected_&]:text-txt-on-brand",
   ),
   today: "today",
   outside: "text-txt-black-900 opacity-50",
@@ -172,7 +172,7 @@ const Calendar: FC<CalendarProps> = ({
         selected: cn(
           "selected",
           props.mode === "single"
-            ? "*:bg-bg-primary-600 *:text-txt-white *:hover:bg-bg-primary-600 *:hover:text-txt-white *:focus:bg-bg-primary-600 *:focus:text-txt-white"
+            ? "*:bg-bg-primary-600 *:text-txt-on-brand *:hover:bg-bg-primary-600 *:hover:text-txt-on-brand *:focus:bg-bg-primary-600 *:focus:text-txt-on-brand"
             : "",
         ),
         ...classNames,
@@ -186,7 +186,7 @@ const Calendar: FC<CalendarProps> = ({
               className={cn(
                 "text-body-md px-1.5 py-1 font-semibold",
                 view === monthOrYear
-                  ? "text-txt-primary bg-bg-primary-50 ring-fr-primary focus-visible:ring"
+                  ? "text-txt-black-900 bg-bg-primary-50"
                   : "border-none",
               )}
               onClick={() =>

@@ -16,6 +16,17 @@ export const guilloche_class =
 export const microtext_class =
   "block overflow-hidden whitespace-nowrap border-y-[0.5px] border-current py-[1.5px] font-body text-[4.6px] leading-none font-semibold tracking-[0.28em] uppercase select-none";
 
+/**
+ * An officer header bar: Biru Dalam, 56px of controls with a microtext line
+ * beneath. Add `data-surface="brand"` and a Microtext with
+ * `brand_bar_microtext_class`.
+ */
+export const brand_bar_class =
+  "bg-bg-brand text-txt-on-brand relative h-[66px] pb-[10px]";
+
+export const brand_bar_microtext_class =
+  "text-txt-on-brand/60 pointer-events-none absolute inset-x-3 bottom-px";
+
 /** The solid mark's five bunga raya petals, on a 100 × 100 face. */
 export const mark_petals_path =
   "M50 50L47.9 47.4L41.5 37.6L39.2 32.0L37.9 27.0L38.2 23.7L39.5 22.2L40.6 19.9L41.8 16.7L43.6 14.8L45.8 15.3L47.9 15.6L50.0 14.0L52.3 12.6L54.4 13.7L56.3 15.7L58.3 16.2L60.5 16.2L62.0 18.3L62.4 22.4L62.5 26.1L62.4 29.4L60.4 34.9L52.4 47.0ZM50 50L51.9 47.2L59.1 38.1L63.7 34.1L68.2 31.4L71.3 30.7L73.2 31.4L75.7 31.8L79.2 31.9L81.5 33.0L81.7 35.3L82.1 37.4L84.2 38.9L86.2 40.6L85.9 43.0L84.6 45.4L84.7 47.5L85.4 49.6L83.8 51.6L80.1 53.3L76.6 54.5L73.4 55.4L67.6 55.2L53.6 51.3ZM50 50L53.2 50.9L64.2 55.0L69.3 58.2L73.3 61.5L75.0 64.3L74.9 66.3L75.3 68.8L76.2 72.2L75.9 74.7L73.8 75.6L71.9 76.6L71.2 79.1L70.1 81.6L67.8 82.0L65.1 81.4L63.1 82.2L61.4 83.5L58.9 82.7L56.2 79.7L53.9 76.7L52.1 73.9L50.5 68.3L49.9 53.8ZM50 50L50.1 53.3L49.6 65.0L48.2 70.9L46.2 75.7L44.1 78.2L42.2 78.7L39.9 79.8L37.0 81.8L34.5 82.2L33.0 80.6L31.4 79.1L28.8 79.1L26.2 78.9L25.1 76.8L24.8 74.1L23.4 72.4L21.6 71.2L21.7 68.6L23.7 65.1L25.8 62.0L27.9 59.3L32.7 56.1L46.3 51.1ZM50 50L46.9 51.1L35.6 54.3L29.6 54.8L24.4 54.4L21.4 53.1L20.3 51.4L18.5 49.6L15.8 47.5L14.6 45.2L15.7 43.3L16.6 41.3L15.8 38.9L15.2 36.3L16.8 34.6L19.3 33.4L20.4 31.7L21.1 29.6L23.6 28.8L27.6 29.7L31.1 30.7L34.3 31.9L38.9 35.5L47.8 46.8Z";

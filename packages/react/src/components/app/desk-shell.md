@@ -53,9 +53,7 @@ export function CaseDesk({
   return (
     <DeskShell>
       <DeskRail>
-        <DeskRailBrand render={<a href="/" aria-label="Case desk home" />}>
-          K
-        </DeskRailBrand>
+        <DeskRailBrand render={<a href="/" aria-label="Case desk home" />} />
         <DeskRailItem
           label="Dashboard"
           combo="g d"

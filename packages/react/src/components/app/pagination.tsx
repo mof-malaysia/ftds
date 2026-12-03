@@ -234,7 +234,8 @@ const PaginationNumber: ForwardRefExoticComponent<
       variant={"default-ghost"}
       size={"medium"}
       className={cn(
-        isActive && "bg-bg-washed-active",
+        isActive &&
+          "bg-bg-primary-600 text-txt-on-brand hover:bg-bg-primary-700 hover:text-txt-on-brand",
         "control-square-md w-(--ctl-h-md) items-center justify-center px-0",
       )}
       aria-label={labels.page.replace("{page}", String(number))}

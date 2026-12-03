@@ -1,3 +1,4 @@
+import { Mark } from "@mof-malaysia/ftds-react/mark";
 import React from "react";
 import type { Meta } from "@storybook/react-vite";
 import { createRender } from "../utils";
@@ -73,12 +74,7 @@ const Nav = () => (
   <Sidebar>
     <SidebarHeader>
       <div className="flex h-9 items-center gap-2 px-1">
-        <span
-          aria-hidden
-          className="bg-primary-600 grid size-7 shrink-0 place-content-center rounded-md text-sm font-semibold text-white"
-        >
-          F
-        </span>
+        <Mark size={28} />
         <span className="text-txt-black-900 truncate font-semibold group-data-[collapsible=icon]/sidebar:sr-only">
           Fiscal Portal
         </span>
@@ -174,14 +170,14 @@ const Frame = (props: AppShellProps) => (
     <Nav />
     <AppShellHeader>
       <SidebarTrigger />
-      <span className="text-txt-black-900 font-semibold">Cases</span>
+      <span className="font-semibold">Cases</span>
       <Button variant="default-ghost" className="ml-auto">
         <SearchIcon className="size-4" aria-hidden />
         Search
       </Button>
     </AppShellHeader>
     <AppShellMain>
-      <h1 className="text-txt-black-900 text-heading-2xs font-semibold">
+      <h1 className="text-txt-black-900 text-title in-data-[density=compact]:text-[1.625rem]">
         Cases
       </h1>
       <p className="text-txt-black-700 text-content mt-2 max-w-prose">

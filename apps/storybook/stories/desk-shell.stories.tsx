@@ -51,8 +51,9 @@ import {
 
 /**
  * ### Overview
- * The dense, keyboard-first frame of an officer workstation: a 48px icon rail, a 40px
- * top bar with breadcrumbs, section tabs and ⌘K search, the page, and a status bar.
+ * The dense, keyboard-first frame of an officer workstation: a 48px icon rail, a 56px Biru Dalam
+ * top bar with breadcrumbs, section tabs, ⌘K search and a microtext line, the page,
+ * and a status bar.
  * It always runs in the compact density and mounts the shortcut layer.
  *
  * Use `AppShell` when navigation needs labels, groups and nesting; use `DeskShell` for
@@ -73,7 +74,7 @@ import {
  * ```tsx
  * <DeskShell>
  *   <DeskRail>
- *     <DeskRailBrand>F</DeskRailBrand>
+ *     <DeskRailBrand />
  *     <DeskRailItem label="Cases" combo="g c" render={<Link to="/cases" />} isActive>
  *       <FolderIcon />
  *     </DeskRailItem>
@@ -322,7 +323,7 @@ const Demo = ({ initialSection = "overview", ...props }: DemoProps) => {
       {...props}
     >
       <DeskRail>
-        <DeskRailBrand>F</DeskRailBrand>
+        <DeskRailBrand />
         {SECTIONS.map((item) => (
           <DeskRailItem
             key={item.id}
@@ -466,7 +467,7 @@ const ClosableTabsDemo = () => {
   return (
     <DeskShell className="h-[560px]">
       <DeskRail>
-        <DeskRailBrand>F</DeskRailBrand>
+        <DeskRailBrand />
         <DeskRailItem label="Cases" isActive>
           <FolderIcon />
         </DeskRailItem>

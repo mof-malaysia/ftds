@@ -68,7 +68,7 @@ export const OfficerShell = ({
     }}
   >
     <DeskRail>
-      <DeskRailBrand>K</DeskRailBrand>
+      <DeskRailBrand />
       <DeskRailItem
         label="Dashboard"
         combo="g d"

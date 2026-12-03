@@ -51,8 +51,10 @@
         "mof-malaysia/ftds/hooks",
         "mof-malaysia/ftds/icon-chevron-down",
         "mof-malaysia/ftds/icon-hamburger-menu",
+        "mof-malaysia/ftds/microtext",
         "mof-malaysia/ftds/tooltip",
-        "mof-malaysia/ftds/utils"
+        "mof-malaysia/ftds/utils",
+        "mof-malaysia/ftds/variants-guilloche"
       ],
       "files": [
         {
@@ -291,10 +293,10 @@
         "mof-malaysia/ftds/button",
         "mof-malaysia/ftds/hooks",
         "mof-malaysia/ftds/icon-check",
-        "mof-malaysia/ftds/icon-check-circle",
         "mof-malaysia/ftds/icon-copy",
         "mof-malaysia/ftds/icon-printer",
         "mof-malaysia/ftds/link",
+        "mof-malaysia/ftds/success-seal",
         "mof-malaysia/ftds/utils"
       ],
       "files": [
@@ -489,9 +491,12 @@
         "mof-malaysia/ftds/icon-hamburger-menu",
         "mof-malaysia/ftds/icon-search",
         "mof-malaysia/ftds/kbd",
+        "mof-malaysia/ftds/mark",
+        "mof-malaysia/ftds/microtext",
         "mof-malaysia/ftds/shortcuts",
         "mof-malaysia/ftds/tooltip",
-        "mof-malaysia/ftds/utils"
+        "mof-malaysia/ftds/utils",
+        "mof-malaysia/ftds/variants-guilloche"
       ],
       "files": [
         {
@@ -577,7 +582,7 @@
       "type": "registry:ui",
       "dependencies": [],
       "registryDependencies": [
-        "mof-malaysia/ftds/icon-warning-circle",
+        "mof-malaysia/ftds/icon-cross-circle",
         "mof-malaysia/ftds/link",
         "mof-malaysia/ftds/utils"
       ],
@@ -932,11 +937,12 @@
         "mof-malaysia/ftds/button",
         "mof-malaysia/ftds/error-summary",
         "mof-malaysia/ftds/field",
-        "mof-malaysia/ftds/icon-check-circle",
+        "mof-malaysia/ftds/hem",
         "mof-malaysia/ftds/icon-download",
         "mof-malaysia/ftds/icon-lock-fill",
         "mof-malaysia/ftds/icon-printer",
         "mof-malaysia/ftds/radio",
+        "mof-malaysia/ftds/success-seal",
         "mof-malaysia/ftds/utils"
       ],
       "files": [
