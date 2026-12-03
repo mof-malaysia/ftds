@@ -52,6 +52,6 @@ The visual direction is **Ringgit** (see `DESIGN.md` and `docs/brand/`). A secon
 
 - **WCAG 2.2 AA minimum** across all components. Check each story in the Storybook a11y panel (axe). The Astro components also run automated axe and keyboard tests on every push (`apps/storybook-astro/tests`); the React components don't have them yet.
 - **Older citizens:** comfortable density uses 16px body text, generous touch targets (at least 44px for primary controls), high-contrast secondary text (no light-grey hint text), and plain-language copy.
-- **Officers in long sessions:** compact density stays readable at 14px, avoids low-contrast text and visual noise, and keeps dark mode a first-class theme for eye comfort.
+- **Officers in long sessions:** compact density stays readable at 14px, avoids low-contrast text and visual noise.
 - **Bilingual BM/EN:** Malay strings run longer than English; components must hold both without truncating key information.
 - Respect `prefers-reduced-motion`; never rely on colour alone to convey status.
