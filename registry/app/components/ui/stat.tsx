@@ -67,7 +67,10 @@ const StatLabel = forwardRef<HTMLParagraphElement, ComponentProps<"p">>(
   ({ className, ...props }, ref) => (
     <p
       ref={ref}
-      className={cn("text-label-md text-txt-black-700 font-medium", className)}
+      className={cn(
+        "text-label-md text-txt-black-700 font-semibold",
+        className,
+      )}
       {...props}
     />
   ),
@@ -93,13 +96,13 @@ const StatValue = forwardRef<HTMLParagraphElement, StatValueProps>(
       {...props}
     >
       {prefix != null && (
-        <span className="text-body-lg text-txt-black-700 font-medium tracking-normal">
+        <span className="text-body-lg text-txt-black-700 font-semibold tracking-normal">
           {prefix}
         </span>
       )}
       <span>{children}</span>
       {suffix != null && (
-        <span className="text-body-lg text-txt-black-700 font-medium tracking-normal">
+        <span className="text-body-lg text-txt-black-700 font-semibold tracking-normal">
           {suffix}
         </span>
       )}
@@ -109,7 +112,7 @@ const StatValue = forwardRef<HTMLParagraphElement, StatValueProps>(
 StatValue.displayName = "StatValue";
 
 const stat_delta_cva = cva(
-  "text-label-md inline-flex items-center gap-1 font-medium tabular-nums lining-nums",
+  "text-label-md inline-flex items-center gap-1 font-semibold tabular-nums lining-nums",
   {
     variants: {
       tone: {

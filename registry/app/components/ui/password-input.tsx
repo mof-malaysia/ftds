@@ -103,7 +103,7 @@ const PasswordInput = forwardRef<HTMLInputElement, PasswordInputProps>(
               // Trigger area matches the field height (password-input.mdx)
               "absolute inset-y-0 right-0 flex aspect-square h-full items-center justify-center rounded-r-md",
               "text-txt-black-700 hover:text-txt-black-900 cursor-pointer transition-colors duration-150 outline-none motion-reduce:transition-none",
-              "focus-visible:outline-fr-primary focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-solid",
+              "focus-ring-inset",
               "disabled:text-txt-black-disabled disabled:cursor-not-allowed",
             )}
           >

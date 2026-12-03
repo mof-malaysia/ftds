@@ -8,15 +8,17 @@ import { Input as InputPrimitive } from "@base-ui/react/input";
 import { useMergedRefs } from "../../hooks/use-merged-refs";
 import { CalendarIcon } from "../../icons/calendar";
 import { cva, VariantProps } from "class-variance-authority";
+import { field_box_class } from "@mof-malaysia/ftds-style/variants/input";
 
 const datefield_container_cva = cva(
   [
-    "flex items-center gap-2 border rounded-md text-txt-black-900 focus:outline-none font-body font-normal",
-    "focus-within:border-otl-primary-300 focus-within:ring focus-within:ring-fr-primary",
+    "flex items-center gap-2 text-txt-black-900 font-body font-normal",
+    field_box_class,
+    "focus-field",
     // Disabled through the Field, too
     "has-[input:disabled]:bg-bg-washed has-[input:disabled]:text-txt-black-500 has-[input:disabled]:cursor-not-allowed",
-    // Inside an invalid Field (DESIGN.md: error stroke turns Danger)
-    "has-[input[data-invalid]]:border-otl-danger-300 has-[input[data-invalid]]:ring has-[input[data-invalid]]:ring-fr-danger",
+    // Inside an invalid Field (DESIGN.md: error stroke turns Ditolak)
+    "has-[input[data-invalid]]:border-txt-danger",
   ],
   {
     variants: {
@@ -27,11 +29,11 @@ const datefield_container_cva = cva(
       },
       disabled: {
         true: "bg-bg-washed text-txt-black-500 cursor-not-allowed",
-        false: "bg-bg-white",
+        false: "",
       },
       invalid: {
-        true: "border-otl-danger-300 ring-fr-danger ring",
-        false: "border-otl-control",
+        true: "border-txt-danger",
+        false: "",
       },
     },
     defaultVariants: {
@@ -48,9 +50,9 @@ const datefield_cva = cva([
   "[&::-webkit-calendar-picker-indicator]:hidden",
   "[&::-webkit-datetime-edit]:max-w-fit",
   "[&::-webkit-datetime-edit-text]:mx-[2px]",
-  "[&::-webkit-datetime-edit-day-field:focus]:bg-bg-primary-600 [&::-webkit-datetime-edit-day-field:focus]:text-txt-white",
-  "[&::-webkit-datetime-edit-month-field:focus]:bg-bg-primary-600 [&::-webkit-datetime-edit-month-field:focus]:text-txt-white ",
-  "[&::-webkit-datetime-edit-year-field:focus]:bg-bg-primary-600 [&::-webkit-datetime-edit-year-field:focus]:text-txt-white",
+  "[&::-webkit-datetime-edit-day-field:focus]:bg-bg-primary-600 [&::-webkit-datetime-edit-day-field:focus]:text-txt-on-brand",
+  "[&::-webkit-datetime-edit-month-field:focus]:bg-bg-primary-600 [&::-webkit-datetime-edit-month-field:focus]:text-txt-on-brand ",
+  "[&::-webkit-datetime-edit-year-field:focus]:bg-bg-primary-600 [&::-webkit-datetime-edit-year-field:focus]:text-txt-on-brand",
 ]);
 
 const icon_cva = cva([], {

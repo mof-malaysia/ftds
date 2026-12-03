@@ -325,7 +325,7 @@ const ActivityTimeline = forwardRef<HTMLDivElement, ActivityTimelineProps>(
                   </span>
                   <div className="min-w-0 flex-1 pt-0.5">
                     <p className="text-txt-black-700 text-content m-0">
-                      <span className="text-txt-black-900 font-medium">
+                      <span className="text-txt-black-900 font-semibold">
                         {event.actor.name}
                       </span>
                       {event.actor.role && (

@@ -19,8 +19,8 @@ export const Warning = {
 export const Danger = {
   args: { variant: "danger", slots: { default: "Tertunggak" } },
 };
-export const WithDot = {
-  args: { variant: "success", dot: true, slots: { default: "Aktif" } },
+export const WithoutIcon = {
+  args: { variant: "success", icon: false, slots: { default: "Aktif" } },
 };
 export const Small = {
   args: { variant: "danger", size: "small", slots: { default: "Tertunggak" } },

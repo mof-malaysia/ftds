@@ -30,7 +30,7 @@ import { cn, type WithClassName } from "@/lib/ftds/utils";
 const avatar_cva = cva(
   [
     "relative inline-flex shrink-0 select-none items-center justify-center overflow-hidden rounded-full",
-    "bg-bg-primary-50 text-txt-primary font-body font-medium align-middle",
+    "bg-bg-primary-50 text-txt-primary font-body font-semibold align-middle",
   ],
   {
     variants: {

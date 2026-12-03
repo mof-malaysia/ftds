@@ -166,7 +166,7 @@ const Calendar: FC<CalendarProps> = ({
         months: "relative flex flex-col h-full",
         month: "flex flex-col h-full gap-y-1.5",
         month_caption: "",
-        caption_label: "text-label-sm font-medium",
+        caption_label: "text-label-sm font-semibold",
         nav: "absolute right-0 flex gap-2 items-center",
         ...calendar_day_classnames,
         selected: cn(

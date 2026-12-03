@@ -208,7 +208,7 @@ const ErrorSummaryItem = forwardRef<HTMLAnchorElement, ErrorSummaryItemProps>(
           href={`#${targetId}`}
           onClick={handleClick}
           className={cn(
-            "font-body text-content text-txt-danger font-medium",
+            "font-body text-content text-txt-danger font-semibold",
             className,
           )}
           {...props}

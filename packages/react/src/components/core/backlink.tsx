@@ -26,7 +26,7 @@ const Backlink: ForwardRefExoticComponent<BacklinkProps> = forwardRef(
       props: mergeProps<"a">(
         {
           className: cn(
-            "group font-body text-content text-txt-black-700 hover:text-txt-black-900 inline-flex w-fit items-center gap-1.5 rounded-xs font-medium",
+            "group font-body text-content text-txt-black-700 hover:text-txt-black-900 inline-flex w-fit items-center gap-1.5 rounded-xs font-semibold",
             "transition-colors duration-150 outline-none motion-reduce:transition-none",
             "focus-ring",
             className,

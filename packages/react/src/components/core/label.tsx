@@ -5,7 +5,7 @@ import React, { ForwardRefExoticComponent } from "react";
 
 const label_cva = cva(
   [
-    "inline-flex gap-1 text-txt-black-700",
+    "inline-flex gap-1 font-semibold text-txt-black-900",
     "group-disabled:text-txt-black-disabled group-disabled:cursor-not-allowed group-disabled:shadow-none",
     "peer-disabled:text-txt-black-disabled peer-disabled:cursor-not-allowed peer-disabled:shadow-none",
   ],

@@ -6,10 +6,28 @@ import { cva } from "class-variance-authority";
  * installs this file as components/ui/button.variants.ts.
  */
 
+/** Disabled, whatever the variant: a Kertas Tua fill with Dakwat Kedua text. */
+const disabled_fill =
+  "disabled:bg-bg-washed disabled:border-bg-washed disabled:text-txt-black-700 disabled:hover:bg-bg-washed";
+
+/** Secondary: transparent with a 2px Biru Nota edge and Biru Nota text. */
+const outlined = [
+  "bg-transparent border-2 border-bg-primary-600 text-bg-primary-600",
+  "hover:bg-bg-primary-100",
+  // In a brand bar (Biru Dalam): a 1px Kertas edge
+  "in-data-[surface=brand]:border in-data-[surface=brand]:border-txt-on-brand/60 in-data-[surface=brand]:text-txt-on-brand",
+  "in-data-[surface=brand]:hover:bg-txt-on-brand/10",
+];
+
+const danger_outlined = [
+  "border-2 text-txt-danger bg-transparent",
+  "hover:bg-bg-danger-50",
+];
+
 export const button_cva = cva(
   [
     "group flex select-none items-center gap-1.5 rounded-md w-fit",
-    "font-body font-medium outline-none transition disabled:cursor-not-allowed",
+    "font-body font-semibold outline-none transition disabled:cursor-not-allowed",
     "text-center active:translate-y-[0.5px]",
     // outline-solid is required: outline-2 alone keeps the base outline-none style
     "focus-ring",
@@ -17,48 +35,40 @@ export const button_cva = cva(
   {
     variants: {
       variant: {
-        "default-outline": [
-          // Tonal, not outlined (DESIGN.md: separate with tone, not lines)
-          "bg-bg-washed border border-transparent text-txt-black-900",
-          "hover:bg-bg-washed-active",
-          "disabled:bg-bg-white-disabled disabled:text-txt-black-disabled disabled:border-transparent",
-        ],
+        "default-outline": [...outlined, disabled_fill],
         "default-ghost": [
-          "bg-transparent border border-transparent text-txt-black-700",
+          "bg-transparent border-2 border-transparent text-txt-black-700",
           "hover:bg-bg-washed hover:text-txt-black-900",
-          "disabled:bg-bg-white-disabled disabled:text-txt-black-disabled disabled:border-transparent",
+          "in-data-[surface=brand]:text-txt-on-brand in-data-[surface=brand]:hover:bg-txt-on-brand/10 in-data-[surface=brand]:hover:text-txt-on-brand",
+          disabled_fill,
         ],
         "danger-fill": [
-          // Danger Fill with white text
-          "bg-bg-danger-600 border border-transparent text-txt-white",
-          "hover:bg-bg-danger-700",
-          "disabled:bg-bg-danger-disabled disabled:text-txt-white-disabled",
+          "bg-bg-danger-600 border-2 border-bg-danger-600 text-txt-white",
+          "hover:bg-bg-danger-700 hover:border-bg-danger-700",
+          disabled_fill,
         ],
         "danger-outline": [
-          "bg-bg-danger-50 border border-transparent text-txt-danger",
-          "hover:bg-bg-danger-100",
-          "disabled:bg-bg-white-disabled disabled:text-txt-danger-disabled disabled:border-transparent",
+          ...danger_outlined,
+          "border-txt-danger",
+          disabled_fill,
         ],
         "danger-ghost": [
-          "bg-transparent border border-transparent text-txt-danger",
-          "hover:bg-bg-danger-50",
-          "disabled:bg-bg-white-disabled disabled:text-txt-danger-disabled disabled:border-transparent",
+          ...danger_outlined,
+          "border-transparent",
+          disabled_fill,
         ],
         "primary-fill": [
-          // FTDS Blue with white text
-          "bg-bg-primary-600 border border-transparent text-txt-white",
-          "hover:bg-bg-primary-700",
-          "disabled:bg-bg-primary-disabled disabled:text-txt-white-disabled",
+          // Biru Nota with Kertas text, deepening to Biru Dalam
+          "bg-bg-primary-600 border-2 border-bg-primary-600 text-txt-on-brand",
+          "hover:bg-bg-primary-700 hover:border-bg-primary-700",
+          disabled_fill,
         ],
-        "primary-outline": [
-          "bg-bg-primary-50 border border-transparent text-txt-primary",
-          "hover:bg-bg-primary-100",
-          "disabled:bg-bg-white-disabled disabled:text-txt-primary-disabled disabled:border-transparent",
-        ],
+        // The same outlined secondary as default-outline, kept for existing screens
+        "primary-outline": [...outlined, disabled_fill],
         "primary-ghost": [
-          "bg-transparent border border-transparent text-txt-primary",
-          "hover:bg-bg-primary-50",
-          "disabled:bg-bg-white-disabled disabled:text-txt-primary-disabled disabled:border-transparent",
+          "bg-transparent border-2 border-transparent text-bg-primary-600",
+          "hover:bg-bg-primary-100",
+          disabled_fill,
         ],
         unset: null,
       },
@@ -103,14 +113,14 @@ export const button_cva = cva(
 export const button_counter_cva = cva(
   [
     "flex aspect-square shrink-0 items-center justify-center",
-    "rounded-full px-1 leading-none bg-bg-primary-600 text-txt-white",
-    "group-disabled:bg-bg-white-disabled group-disabled:text-inherit",
+    "rounded-full px-1 leading-none bg-bg-primary-600 text-txt-on-brand",
+    "group-disabled:bg-bg-white group-disabled:text-inherit",
   ],
   {
     variants: {
       variant: {
         // The counter inverts the fill: on-colour pill, coloured number
-        "primary-fill": ["bg-txt-white text-txt-primary"],
+        "primary-fill": ["bg-txt-on-brand text-bg-primary-600"],
         "danger-fill": ["bg-txt-white text-txt-danger"],
         "default-outline": "",
         "default-ghost": "",

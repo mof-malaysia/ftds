@@ -33,8 +33,8 @@ const Fieldset = forwardRef<
 Fieldset.displayName = "Fieldset";
 
 const fieldset_legend_sizes = {
-  // Title: form section headings
-  medium: "text-subtitle",
+  // A group of choices is labelled, like any field
+  medium: "font-body text-label-lg font-semibold",
   // Headline: a question that is the whole page ("What is your income?")
   large: "text-headline",
 };
@@ -50,7 +50,7 @@ const FieldsetLegend = forwardRef<
   <FieldsetPrimitive.Legend
     ref={ref}
     className={cn(
-      "font-heading text-txt-black-900",
+      "text-txt-black-900",
       "data-[disabled]:text-txt-black-disabled",
       fieldset_legend_sizes[size],
       className,

@@ -58,7 +58,7 @@ const SummaryListTerm: FunctionComponent<ComponentProps<"td">> = ({
     scope="row"
     className={cn(
       // Ink Secondary: people read the term (DESIGN.md, the Dark-Enough Rule)
-      "text-txt-black-700 min-w-[190px] py-3 pr-3 text-left align-top font-medium",
+      "text-txt-black-700 min-w-[190px] py-3 pr-3 text-left align-top font-semibold",
       className,
     )}
     {...props}

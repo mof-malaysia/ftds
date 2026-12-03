@@ -4,7 +4,7 @@ import { cn } from "@/lib/ftds/utils";
 
 /**
  * InsetText sets a passage apart from the text around it: a deadline, a
- * requirement, a quote. It sits in a Well with no side stripe. For a status
+ * requirement, a quote. It sits on Kertas Tua inside a Garis edge, never with a side stripe. For a status
  * or warning with an icon, use a Callout instead.
  *
  * `as` changes the element (default `<div>`). With `author` (or the `author`
@@ -35,7 +35,7 @@ const Tag = as ?? (isQuote ? "figure" : "div");
 
 <Tag
   class={cn(
-    "bg-bg-washed text-txt-black-900 font-body text-content gap-stack-sm p-surface flex max-w-[70ch] flex-col rounded-lg",
+    "bg-bg-washed text-txt-black-900 font-body text-content gap-stack-sm p-surface flex max-w-[70ch] flex-col rounded-lg border border-otl-gray-200",
     className,
   )}
   {...props}
@@ -46,7 +46,7 @@ const Tag = as ?? (isQuote ? "figure" : "div");
         <blockquote>
           <slot />
         </blockquote>
-        <figcaption class="text-txt-black-700 text-label-md font-medium">
+        <figcaption class="text-txt-black-700 text-label-md font-semibold">
           <slot name="author">{author}</slot>
         </figcaption>
       </>

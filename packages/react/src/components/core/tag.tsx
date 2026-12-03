@@ -1,31 +1,50 @@
-import { ComponentProps, forwardRef } from "react";
+import { ComponentProps, forwardRef, ReactNode } from "react";
+import { CheckIcon } from "../../icons/check";
+import { ClockIcon } from "../../icons/clock";
+import { CrossIcon } from "../../icons/cross";
+import { InfoIcon } from "../../icons/info";
 import { cn } from "../../utils";
 import { tag_cva } from "@mof-malaysia/ftds-style/variants/tag";
 
 /**
- * Tag labels the status or category of an item (DESIGN.md, Badges and Tags): a wash
- * background with matching coloured text, pill-shaped, Medium weight, no border. The
- * words carry the meaning, so status never rests on colour alone.
+ * Tag labels the status or category of an item (DESIGN.md, Tags): a pale tint
+ * with a 1px edge of its own hue, an icon and the word. The word and the icon
+ * carry the meaning, so status never rests on colour alone.
  *
- * Sizes follow `data-density`. `small` is the 13px badge for tables and dense lists in
- * either density. `medium` (the default) is 14px in comfortable and drops to the 13px
- * badge in compact. `large` is 16px for citizen-facing emphasis, 14px in compact.
+ * Sizes follow `data-density`. `small` is 24px for tables and dense lists.
+ * `medium` (the default) is 28px, 24px in compact. `large` is 32px, 28px in
+ * compact. Type is 13px Label Compact in all of them.
  *
  * For a tag people can remove, use `Pill`.
  *
  * @example
  * <Tag variant="success">Paid</Tag>
- * <Tag variant="warning" dot>Due in 3 days</Tag>
+ * <Tag variant="warning" icon={false}>Due in 3 days</Tag>
  */
 
+type TagVariant = "default" | "primary" | "success" | "danger" | "warning";
+
 interface TagProps extends ComponentProps<"span"> {
-  /** Shows a dot in the tag's colour before the label. */
-  dot?: boolean;
+  /**
+   * The icon before the word. By default each status variant shows its own (a
+   * tick, a clock, a cross, an info sign) and `default` shows none. `false`
+   * hides it; pass an element to replace it.
+   * @default true
+   */
+  icon?: boolean | ReactNode;
   /** @default "default" */
-  variant?: "default" | "primary" | "success" | "danger" | "warning";
+  variant?: TagVariant;
   /** @default "medium" */
   size?: "small" | "medium" | "large";
 }
+
+const STATUS_ICONS = {
+  default: null,
+  primary: InfoIcon,
+  success: CheckIcon,
+  warning: ClockIcon,
+  danger: CrossIcon,
+};
 
 const Tag = forwardRef<HTMLSpanElement, TagProps>(
   (
@@ -33,29 +52,26 @@ const Tag = forwardRef<HTMLSpanElement, TagProps>(
       children,
       variant = "default",
       size = "medium",
-      dot = false,
+      icon = true,
       className,
       ...props
     },
     ref,
-  ) => (
-    <span
-      ref={ref}
-      className={cn(tag_cva({ variant, size }), className)}
-      {...props}
-    >
-      {dot && (
-        <span
-          aria-hidden
-          className={cn(
-            "inline-block shrink-0 rounded-full bg-current",
-            size === "large" ? "size-2" : "size-1.5",
-          )}
-        />
-      )}
-      {children}
-    </span>
-  ),
+  ) => {
+    const StatusIcon = STATUS_ICONS[variant];
+    return (
+      <span
+        ref={ref}
+        className={cn(tag_cva({ variant, size }), className)}
+        {...props}
+      >
+        {icon === true
+          ? StatusIcon && <StatusIcon aria-hidden />
+          : icon || null}
+        {children}
+      </span>
+    );
+  },
 );
 Tag.displayName = "Tag";
 

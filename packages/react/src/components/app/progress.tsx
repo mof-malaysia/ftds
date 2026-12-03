@@ -92,9 +92,9 @@ const progress_indicator_base_class = cn(
   "transition-[width,background-color] duration-200 ease-standard motion-reduce:transition-none",
 );
 const progress_label_class =
-  "text-label-md text-txt-black-900 col-start-1 font-medium";
+  "text-label-md text-txt-black-900 col-start-1 font-semibold";
 const progress_value_class =
-  "text-label-md col-start-2 justify-self-end font-medium tabular-nums lining-nums";
+  "text-label-md col-start-2 justify-self-end font-semibold tabular-nums lining-nums";
 
 /** The unfilled rail.  Renders a ProgressIndicator when it has no children. */
 const ProgressTrack = forwardRef<

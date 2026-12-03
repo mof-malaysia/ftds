@@ -96,7 +96,7 @@ const Testimonial: ForwardRefExoticComponent<
         />
         {single && first ? (
           <figure className="mx-auto flex max-w-[860px] flex-col items-center gap-8 text-center">
-            <blockquote className="text-txt-black-900 text-heading-2xs md:text-heading-xs font-medium tracking-[-0.01em] text-balance">
+            <blockquote className="text-txt-black-900 text-heading-2xs md:text-heading-xs font-semibold tracking-[-0.01em] text-balance">
               <p>{first.quote}</p>
             </blockquote>
             <Person item={first} />

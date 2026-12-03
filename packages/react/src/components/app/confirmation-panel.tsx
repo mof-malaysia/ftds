@@ -197,7 +197,7 @@ const ConfirmationPanel = forwardRef<HTMLElement, ConfirmationPanelProps>(
                 href={dashboardHref}
                 render={dashboardRender}
                 primary
-                className="text-label-md font-medium"
+                className="text-label-md font-semibold"
               >
                 {labels.dashboard}
               </Link>

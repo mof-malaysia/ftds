@@ -3,6 +3,7 @@
 import * as React from "react";
 import { Select as SelectPrimitive } from "@base-ui/react/select";
 import { cva } from "class-variance-authority";
+import { field_box_class } from "@mof-malaysia/ftds-style/variants/input";
 import { cn, splitPositionerProps, type PositionerProps } from "../../utils";
 import {
   menu_group_label_class,
@@ -326,22 +327,21 @@ const select_trigger_cva = cva(
   [
     "group flex w-full min-w-0 cursor-pointer select-none items-center gap-2 rounded-md text-left outline-none",
     "font-body text-txt-black-900 transition-colors duration-150 motion-reduce:transition-none",
-    // Focus and open match Input: Blue stroke, Focus Blue ring on keyboard focus
-    "focus-visible:ring focus-visible:ring-fr-primary focus-visible:border-otl-primary-300",
-    "data-[popup-open]:border-otl-primary-300",
-    // Inside an invalid Field (DESIGN.md: error stroke turns Danger)
-    "data-[invalid]:border-bg-danger-600",
-    // Disabled: Well, Ink Tertiary, stroke removed
+    // Inside an invalid Field (DESIGN.md: error stroke turns Ditolak)
+    "data-[invalid]:border-txt-danger",
+    // Disabled: Kertas Tua, stroke removed
     "data-[disabled]:bg-bg-washed data-[disabled]:text-txt-black-disabled data-[disabled]:border-transparent data-[disabled]:cursor-not-allowed",
     "[&>svg]:shrink-0",
   ],
   {
     variants: {
       variant: {
-        outline:
-          "bg-bg-white border border-otl-control hover:border-otl-control-hover",
+        outline: [
+          field_box_class,
+          "focus-field hover:border-otl-control-hover data-[popup-open]:border-txt-black-900",
+        ],
         ghost:
-          "bg-transparent border border-transparent hover:bg-bg-washed data-[popup-open]:bg-bg-washed",
+          "focus-ring bg-transparent border border-transparent hover:bg-bg-washed data-[popup-open]:bg-bg-washed",
       },
       size: {
         // Follows data-density, like Input
@@ -572,7 +572,7 @@ const select_item_cva = cva(
   [
     // The Menu item; options read as content, so full Ink and regular weight until chosen
     menu_item_cva(),
-    "w-full font-normal text-txt-black-900 data-[selected]:font-medium",
+    "w-full font-normal text-txt-black-900 data-[selected]:font-semibold",
   ],
   {
     variants: {

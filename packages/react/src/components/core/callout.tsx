@@ -11,12 +11,8 @@ import React, {
 import { type VariantProps } from "class-variance-authority";
 import { cn } from "../../utils";
 import { CheckCircleIcon } from "../../icons/check-circle";
-import {
-  CrossIcon,
-  InfoIcon,
-  WarningCircleIcon,
-  WarningIcon,
-} from "../../icons";
+import { CrossCircleIcon } from "../../icons/cross-circle";
+import { CrossIcon, InfoIcon, WarningCircleIcon } from "../../icons";
 import { Button, ButtonIcon } from "./button";
 import { useRender } from "@base-ui/react/use-render";
 import { mergeProps } from "@base-ui/react/merge-props";
@@ -28,7 +24,7 @@ const iconMap: Record<CalloutVariant, ReactNode> = {
   success: <CheckCircleIcon className="size-5 shrink-0" />,
   warning: <WarningCircleIcon className="size-5 shrink-0" />,
   info: <InfoIcon className="size-5 shrink-0" />,
-  danger: <WarningIcon className="size-5 shrink-0" />,
+  danger: <CrossCircleIcon className="size-5 shrink-0" />,
 };
 
 interface CalloutProps

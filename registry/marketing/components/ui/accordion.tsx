@@ -124,7 +124,7 @@ const AccordionTrigger = React.forwardRef<
   <AccordionBase.Header className="flex">
     <AccordionBase.Trigger
       className={cn(
-        "text-txt-black-700 font-body bg-bg-white hover:text-txt-black-900 data-[panel-open]:text-txt-black-900 group flex flex-1 cursor-pointer items-center justify-between py-4 text-base leading-none font-medium hover:underline",
+        "text-txt-black-700 font-body bg-bg-white hover:text-txt-black-900 data-[panel-open]:text-txt-black-900 group flex flex-1 cursor-pointer items-center justify-between py-4 text-base leading-none font-semibold hover:underline",
         "focus-ring rounded-xs outline-none focus-visible:underline",
         "data-[disabled]:text-txt-black-disabled data-[disabled]:cursor-not-allowed data-[disabled]:hover:no-underline",
         className,

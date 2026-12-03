@@ -672,7 +672,7 @@ const ShortcutCheatSheet = ({
           <div className="grid gap-x-8 gap-y-5 sm:grid-cols-2">
             {groups.map(({ group, items }) => (
               <section key={group} aria-label={group} className="min-w-0">
-                <h3 className="text-txt-black-700 text-label-compact mb-1 font-medium">
+                <h3 className="text-txt-black-700 text-label-compact mb-1 font-semibold">
                   {group}
                 </h3>
                 <dl className="m-0">

@@ -79,7 +79,7 @@ const lang = resolveLang(langProp, Astro.currentLocale);
 >
   <label
     for={inputId}
-    class={cn("text-txt-black-900 text-label-sm font-medium", !showLabel && "sr-only")}
+    class={cn("text-txt-black-900 text-label-sm font-semibold", !showLabel && "sr-only")}
   >
     {labels.label ?? label(lang, "siteSearchLabel")}
   </label>

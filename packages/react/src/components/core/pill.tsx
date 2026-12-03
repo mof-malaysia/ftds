@@ -19,7 +19,7 @@ import { Button } from "./button";
  */
 
 const pill_cva = cva(
-  "font-body inline-flex shrink-0 items-center gap-1 whitespace-nowrap rounded-full font-medium",
+  "font-body inline-flex shrink-0 items-center gap-1 whitespace-nowrap rounded-full font-semibold",
   {
     variants: {
       size: {

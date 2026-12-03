@@ -113,7 +113,7 @@ const facts: Fact[] = [
             facts.map(({ label: factLabel, value, icon: Icon }) => (
               // A row is one dt/dd pair; the icon sits in the dt, the value indents under the label
               <div class="flex flex-col gap-0.5">
-                <dt class="text-txt-black-700 text-label-md flex items-center gap-3 font-medium">
+                <dt class="text-txt-black-700 text-label-md flex items-center gap-3 font-semibold">
                   {Icon ? (
                     <Icon aria-hidden="true" class="text-txt-black-500 size-5 shrink-0" />
                   ) : (
@@ -147,7 +147,7 @@ const facts: Fact[] = [
               newTab
               primary
               lang={lang}
-              class="text-label-md inline-flex items-center gap-1.5 font-medium"
+              class="text-label-md inline-flex items-center gap-1.5 font-semibold"
             >
               <DirectionIcon aria-hidden="true" class="size-4" />
               {label(lang, "directions")}
@@ -175,7 +175,7 @@ const facts: Fact[] = [
             <ol aria-labelledby={programmeId} class="bg-bg-white flex flex-col rounded-lg px-6">
               {programme.map((session) => (
                 <li class="border-otl-gray-200 flex flex-col gap-1 border-b py-4 last:border-b-0 sm:flex-row sm:gap-6">
-                  <span class="text-txt-black-700 text-body-md w-32 shrink-0 font-medium tabular-nums lining-nums">
+                  <span class="text-txt-black-700 text-body-md w-32 shrink-0 font-semibold tabular-nums lining-nums">
                     {session.time}
                   </span>
                   <div class="flex flex-col gap-0.5">

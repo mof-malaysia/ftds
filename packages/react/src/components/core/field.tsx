@@ -7,7 +7,7 @@ import React, {
   useContext,
 } from "react";
 import { Field as FieldPrimitive } from "@base-ui/react/field";
-import { WarningCircleIcon } from "../../icons/warning-circle";
+import { CrossCircleIcon } from "../../icons/cross-circle";
 import { cn, type WithClassName } from "../../utils";
 
 /**
@@ -49,7 +49,7 @@ const FieldLabel = forwardRef<
   <FieldPrimitive.Label
     ref={ref}
     className={cn(
-      "font-body text-label-md text-txt-black-900 inline-flex items-center gap-1 font-medium",
+      "font-body text-label-md text-txt-black-900 inline-flex items-center gap-1 font-semibold",
       "data-[disabled]:text-txt-black-disabled data-[disabled]:cursor-not-allowed",
       className,
     )}
@@ -58,14 +58,14 @@ const FieldLabel = forwardRef<
 ));
 FieldLabel.displayName = "FieldLabel";
 
-/** Hint text. Ink Secondary, never lighter (DESIGN.md: The Dark-Enough Rule). */
+/** Hint text in Dakwat Kedua, between the label and the control. */
 const FieldDescription = forwardRef<
   ComponentRef<typeof FieldPrimitive.Description>,
   WithClassName<FieldPrimitive.Description.Props>
 >(({ className, ...props }, ref) => (
   <FieldPrimitive.Description
     ref={ref}
-    className={cn("font-body text-content text-txt-black-700", className)}
+    className={cn("font-body text-sm text-txt-black-700", className)}
     {...props}
   />
 ));
@@ -86,12 +86,12 @@ const FieldError = forwardRef<
       ref={ref}
       match={match ?? (invalid || undefined)}
       className={cn(
-        "font-body text-content text-txt-danger flex items-start gap-1.5 font-medium",
+        "font-body text-content text-txt-danger flex items-start gap-1.5 font-semibold",
         className,
       )}
       {...props}
     >
-      <WarningCircleIcon className="mt-0.5 size-4 shrink-0" aria-hidden />
+      <CrossCircleIcon className="mt-0.5 size-4 shrink-0" aria-hidden />
       <span>
         {/* Without children, fall back to the message from `validate` or the browser */}
         {children ?? (

@@ -137,7 +137,7 @@ const FormStep = forwardRef<HTMLFormElement, FormStepProps>(
             render={backRender}
             onClick={onBack}
             underline="hover"
-            className="text-txt-black-700 text-label-md inline-flex w-fit items-center gap-1 font-medium"
+            className="text-txt-black-700 text-label-md inline-flex w-fit items-center gap-1 font-semibold"
           >
             <ChevronLeftIcon aria-hidden className="size-4" />
             {labels.back}
@@ -156,7 +156,7 @@ const FormStep = forwardRef<HTMLFormElement, FormStepProps>(
           {(caption || (step && !steps)) && (
             <p className="text-txt-black-700 text-content">
               {step && !steps && (
-                <span className="text-txt-black-900 font-medium">
+                <span className="text-txt-black-900 font-semibold">
                   {labels.progress
                     .replace("{current}", String(step.current))
                     .replace("{total}", String(step.total))}

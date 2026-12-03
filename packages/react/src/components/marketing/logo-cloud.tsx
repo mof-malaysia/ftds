@@ -59,7 +59,7 @@ const LogoCloud: ForwardRefExoticComponent<
         {title && (
           <h2
             id={titleId}
-            className="text-txt-black-700 text-body-md text-center font-medium"
+            className="text-txt-black-700 text-body-md text-center font-semibold"
           >
             {title}
           </h2>

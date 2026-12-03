@@ -92,15 +92,18 @@ Input.displayName = "Input";
 const input_addon_cva = cva(
   [
     "flex items-center",
-    "border border-transparent outline-none box-border ",
+    "border border-transparent outline-none box-border",
     "[&:not(:last-child)]:border-r-otl-gray-200 [&:not(:first-child)]:border-l-otl-gray-200",
   ],
   {
     variants: {
       size: {
-        small: "h-[calc(var(--ctl-h-sm)-2px)] px-3 text-label-sm",
-        medium: "h-[calc(var(--ctl-h-md)-2px)] px-3 text-label-md",
-        large: "h-[calc(var(--ctl-h-lg)-2px)] px-3.5 text-label-lg",
+        small:
+          "h-[calc(var(--ctl-h-sm)-4px)] in-data-[density=compact]:h-[calc(var(--ctl-h-sm)-2px)] px-3 text-label-sm",
+        medium:
+          "h-[calc(var(--ctl-h-md)-4px)] in-data-[density=compact]:h-[calc(var(--ctl-h-md)-2px)] px-3 text-label-md",
+        large:
+          "h-[calc(var(--ctl-h-lg)-4px)] in-data-[density=compact]:h-[calc(var(--ctl-h-lg)-2px)] px-3.5 text-label-lg",
       },
     },
   },

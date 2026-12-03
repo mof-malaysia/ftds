@@ -1,6 +1,6 @@
 ---
 title: Tag (Astro)
-description: A small wash label for the status or category of an item, such as Paid, Open or Closed. The words carry the meaning, never colour alone.
+description: A small tinted label with an icon for the status or category of an item, such as Paid, Open or Closed. The words carry the meaning, never colour alone.
 category: Data display
 ---
 
@@ -18,7 +18,7 @@ import Tag from "@/components/ui/tag.astro";
 
 <div class="flex flex-wrap gap-2">
   <Tag variant="success">Dibuka</Tag>
-  <Tag variant="warning" dot>Tutup dalam 3 hari</Tag>
+  <Tag variant="warning">Tutup dalam 3 hari</Tag>
   <Tag variant="danger">Ditutup</Tag>
   <Tag>Pengumuman</Tag>
 </div>
@@ -26,7 +26,7 @@ import Tag from "@/components/ui/tag.astro";
 
 ## Notes
 
-- `variant` is `default` (grey), `primary`, `success`, `danger` or `warning`; `size` is `small`, `medium` (default) or `large`.
+- `variant` is `default` (neutral), `primary`, `success`, `danger` or `warning`; `size` is `small`, `medium` (default) or `large`.
 - The text must say the status on its own; colour only reinforces it.
-- `dot` adds a dot in the tag's colour before the label, hidden from screen readers.
-- Tags are borderless washes. Don't add outlines or solid fills, and don't make a tag clickable; use a `Button` or `Link` for actions.
+- Each status variant shows its own icon, hidden from screen readers; `default` shows none. Pass `icon={false}` to hide it, or fill the `icon` slot to replace it.
+- Don't make a tag clickable; use a `Button` or `Link` for actions.

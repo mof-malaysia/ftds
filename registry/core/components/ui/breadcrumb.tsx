@@ -68,7 +68,7 @@ const BreadcrumbLink: ForwardRefExoticComponent<useRender.ComponentProps<"a">> =
       props: mergeProps<"a">(
         {
           className: cn(
-            "text-txt-black-700 hover:text-txt-black-900 truncate rounded-sm font-medium",
+            "text-txt-black-700 hover:text-txt-black-900 truncate rounded-sm font-semibold",
             "underline-offset-4 decoration-from-font hover:underline",
             "transition-colors duration-150 motion-reduce:transition-none focus-ring",
             className,
@@ -88,7 +88,7 @@ const BreadcrumbPage: ForwardRefExoticComponent<ComponentProps<"span">> =
       ref={ref}
       aria-current="page"
       title={titleOf(title, props.children)}
-      className={cn("text-txt-black-900 truncate font-medium", className)}
+      className={cn("text-txt-black-900 truncate font-semibold", className)}
       {...props}
     />
   ));

@@ -87,14 +87,15 @@ const RadioButton = React.forwardRef<
     <RadioPrimitive.Root
       ref={ref}
       className={cn(
-        // DESIGN.md, Inputs: 1.5px Control Edge stroke; checked fills FTDS Blue with an
-        // On FTDS Blue dot; disabled is a Well circle with a Hairline
-        "bg-bg-white border-otl-control hover:border-otl-control-hover inline-flex shrink-0 cursor-pointer items-center justify-center rounded-full border-[1.5px]",
+        // DESIGN.md, Inputs: a 2px Tepi Kawalan stroke; checked is a Biru Nota edge
+        // and dot; disabled is a Kertas Tua circle with a Garis edge
+        "bg-bg-field border-otl-control hover:border-otl-control-hover inline-flex shrink-0 cursor-pointer items-center justify-center rounded-full border-2",
         "focus-ring transition-colors duration-150 motion-reduce:transition-none",
-        "data-[invalid]:border-bg-danger-600",
-        "data-[checked]:bg-bg-primary-600 data-[checked]:hover:bg-bg-primary-700 data-[checked]:border-transparent",
+        "data-[invalid]:border-txt-danger",
+        "data-[checked]:border-bg-primary-600 data-[checked]:hover:border-bg-primary-700",
         "data-[disabled]:bg-bg-washed data-[disabled]:border-otl-gray-200 data-[disabled]:cursor-not-allowed",
-        "data-[checked]:data-[disabled]:bg-bg-primary-disabled",
+        "data-[checked]:data-[disabled]:border-bg-primary-disabled",
+        "[--radio-dot:rgb(var(--bg-primary-600))] data-[disabled]:[--radio-dot:rgb(var(--bg-primary-disabled))]",
         size === "small" && "size-4",
         size === "medium" && "size-5",
         size === "large" && "size-6",
@@ -105,7 +106,7 @@ const RadioButton = React.forwardRef<
     >
       <RadioPrimitive.Indicator className="flex size-full items-center justify-center">
         <div
-          className="bg-txt-white aspect-square w-2/5 rounded-full"
+          className="aspect-square w-1/2 rounded-full bg-(--radio-dot)"
           aria-hidden="true"
         />
       </RadioPrimitive.Indicator>

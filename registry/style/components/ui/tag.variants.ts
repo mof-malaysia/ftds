@@ -8,29 +8,24 @@ import { cva } from "class-variance-authority";
 
 export const tag_cva = cva(
   [
-    "font-body inline-flex shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-full font-medium",
-    "[&>svg]:size-3.5 [&>svg]:shrink-0",
+    "font-body inline-flex shrink-0 items-center justify-center gap-1.5 whitespace-nowrap",
+    // A rectangle with 3px corners and a 1px edge tinted from its own hue
+    "rounded-tag border text-label-compact",
+    "[&>svg]:size-[15px] [&>svg]:shrink-0",
   ],
   {
     variants: {
       variant: {
-        default: "bg-bg-washed-active text-txt-black-700",
-        primary: "bg-bg-primary-50 text-txt-primary",
-        success: "bg-bg-success-50 text-txt-success",
-        danger: "bg-bg-danger-50 text-txt-danger",
-        warning: "bg-bg-warning-50 text-txt-warning",
+        default: "bg-bg-washed border-otl-gray-200 text-txt-black-700",
+        primary: "bg-bg-primary-100 border-otl-primary-200 text-bg-primary-600",
+        success: "bg-bg-success-50 border-otl-success-200 text-txt-success",
+        danger: "bg-bg-danger-50 border-otl-danger-200 text-txt-danger",
+        warning: "bg-bg-warning-50 border-otl-warning-200 text-txt-warning",
       },
       size: {
-        // The DESIGN.md badge: Label Compact, 2px 10px
-        small: "text-label-compact h-[22px] px-2.5",
-        medium: [
-          "text-label-sm h-6 px-2.5",
-          "in-data-[density=compact]:text-label-compact in-data-[density=compact]:h-[22px]",
-        ],
-        large: [
-          "h-8 px-3 text-base leading-6",
-          "in-data-[density=compact]:text-label-sm in-data-[density=compact]:h-6 in-data-[density=compact]:px-2.5",
-        ],
+        small: "h-6 px-2",
+        medium: "h-7 pl-2 pr-2.5 in-data-[density=compact]:h-6",
+        large: "h-8 px-3 in-data-[density=compact]:h-7",
       },
     },
     defaultVariants: {

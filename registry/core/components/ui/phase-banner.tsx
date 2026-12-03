@@ -87,7 +87,7 @@ const PhaseBannerLink: ForwardRefExoticComponent<PhaseBannerLinkProps> =
       ref={ref}
       primary
       underline="always"
-      className={cn("font-medium", className)}
+      className={cn("font-semibold", className)}
       {...props}
     />
   ));

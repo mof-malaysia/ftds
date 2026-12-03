@@ -1,19 +1,29 @@
 ---
 import type { HTMLAttributes } from "astro/types";
+import Check from "@/components/ui/icons/check.astro";
+import Clock from "@/components/ui/icons/clock.astro";
+import Cross from "@/components/ui/icons/cross.astro";
+import Info from "@/components/ui/icons/info.astro";
 import { cn } from "@/lib/ftds/utils";
 import { tag_cva } from "@mof-malaysia/ftds-style/variants/tag";
 
 /**
- * Tag labels the status or category of an item: a wash background with
- * matching coloured text. The words carry the meaning, never colour alone.
+ * Tag labels the status or category of an item: a pale tint with a 1px edge of
+ * its own hue, an icon and the word. The words carry the meaning, never colour
+ * alone.
  *
  * @example
  * <Tag variant="success">Paid</Tag>
- * <Tag variant="warning" dot>Due in 3 days</Tag>
+ * <Tag variant="warning" icon={false}>Due in 3 days</Tag>
  */
 type Props = Omit<HTMLAttributes<"span">, "class"> & {
-  /** Shows a dot in the tag's colour before the label. */
-  dot?: boolean;
+  /**
+   * Show the icon before the word. Each status variant has its own (a tick, a
+   * clock, a cross, an info sign) and `default` has none. Replace it with the
+   * `icon` slot.
+   * @default true
+   */
+  icon?: boolean;
   variant?: "default" | "primary" | "success" | "danger" | "warning";
   size?: "small" | "medium" | "large";
   class?: string;
@@ -22,22 +32,26 @@ type Props = Omit<HTMLAttributes<"span">, "class"> & {
 const {
   variant = "default",
   size = "medium",
-  dot = false,
+  icon = true,
   class: className,
   ...props
 } = Astro.props;
+
+const StatusIcon = {
+  default: null,
+  primary: Info,
+  success: Check,
+  warning: Clock,
+  danger: Cross,
+}[variant];
 ---
 
 <span class={cn(tag_cva({ variant, size }), className)} {...props}>
   {
-    dot && (
-      <span
-        aria-hidden="true"
-        class={cn(
-          "inline-block shrink-0 rounded-full bg-current",
-          size === "large" ? "size-2" : "size-1.5",
-        )}
-      />
+    icon && (
+      <slot name="icon">
+        {StatusIcon && <StatusIcon aria-hidden="true" />}
+      </slot>
     )
   }
   <slot />

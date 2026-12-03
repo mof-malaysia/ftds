@@ -101,7 +101,7 @@ const NEEDS_REASON: CaseDecision[] = ["return", "reject"];
 
 // FieldError's look, for messages that don't belong to a single control
 const error_class =
-  "font-body text-content text-txt-danger flex items-start gap-1.5 font-medium";
+  "font-body text-content text-txt-danger flex items-start gap-1.5 font-semibold";
 
 interface DecisionPanelProps extends Omit<
   ComponentProps<"form">,
@@ -225,7 +225,7 @@ const DecisionPanel = forwardRef<HTMLFormElement, DecisionPanelProps>(
               >
                 <RadioButton value={option} className="mt-0.5" />
                 <span className="grid">
-                  <span className="text-txt-black-900 text-content font-medium">
+                  <span className="text-txt-black-900 text-content font-semibold">
                     {hints[option][0]}
                   </span>
                   <span className="text-txt-black-700 text-label-compact">

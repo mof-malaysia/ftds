@@ -31,7 +31,7 @@ export const tabs_list_cva = cva(
 
 export const tabs_trigger_cva = cva(
   [
-    "relative flex shrink-0 cursor-pointer select-none items-center gap-2 whitespace-nowrap rounded-md font-medium",
+    "relative flex shrink-0 cursor-pointer select-none items-center gap-2 whitespace-nowrap rounded-md font-semibold",
     "text-txt-black-700 hover:text-txt-black-900 data-[active]:text-txt-black-900 aria-selected:text-txt-black-900",
     "transition-colors duration-150 motion-reduce:transition-none",
     // Inset so the ring isn't clipped by the scrolling list

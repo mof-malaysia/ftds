@@ -397,7 +397,7 @@ const WorkQueueInner = <T,>(
           aria-label={fill(labels.selected, { count: selected.length })}
           className="bg-bg-primary-50 flex flex-wrap items-center gap-2 rounded-md px-3 py-1.5"
         >
-          <span className="text-txt-primary text-label-md font-medium">
+          <span className="text-txt-primary text-label-md font-semibold">
             {fill(labels.selected, { count: selected.length })}
           </span>
           <Button
@@ -553,7 +553,7 @@ const WorkQueueInner = <T,>(
                       {column.primary && onOpen ? (
                         <button
                           type="button"
-                          className="text-txt-primary focus-ring cursor-pointer rounded-sm text-left font-medium hover:underline"
+                          className="text-txt-primary focus-ring cursor-pointer rounded-sm text-left font-semibold hover:underline"
                           onClick={(event) => {
                             event.stopPropagation();
                             setActiveId(id);

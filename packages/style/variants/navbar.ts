@@ -57,7 +57,7 @@ export const navbar_menu_item_cva = cva(
     variants: {
       is_from_dropdown: {
         true: "text-label-sm font-normal ml-3 xl:ml-0 xl:w-full rounded-md xl:rounded-xs text-left",
-        false: "font-medium rounded-md",
+        false: "font-semibold rounded-md",
       },
     },
   },
@@ -82,7 +82,7 @@ export const navbar_menu_rich_text_class =
 
 /** A rich link's label. */
 export const navbar_menu_rich_label_class =
-  "text-txt-black-900 group-aria-[current=page]/item:text-txt-primary text-body-sm font-medium";
+  "text-txt-black-900 group-aria-[current=page]/item:text-txt-primary text-body-sm font-semibold";
 
 /** A rich link's one-line description. */
 export const navbar_menu_rich_description_class =
@@ -105,7 +105,7 @@ export const navbar_group_class = [
 
 /** A group's heading. */
 export const navbar_group_heading_class =
-  "text-txt-black-700 text-label-compact px-2.5 pt-1 font-medium max-xl:ml-3 max-xl:pt-2 max-xl:pb-0.5";
+  "text-txt-black-700 text-label-compact px-2.5 pt-1 font-semibold max-xl:ml-3 max-xl:pt-2 max-xl:pb-0.5";
 
 /** The one highlighted item in a dropdown: text on a Well. */
 export const navbar_feature_class = [
@@ -115,7 +115,7 @@ export const navbar_feature_class = [
 
 /** Small label above the feature's title, e.g. "New". */
 export const navbar_feature_eyebrow_class =
-  "text-txt-primary text-label-compact font-medium";
+  "text-txt-primary text-label-compact font-semibold";
 
 /** The feature's title. */
 export const navbar_feature_title_class =
@@ -127,7 +127,7 @@ export const navbar_feature_description_class =
 
 /** The feature's call to action, at the bottom. */
 export const navbar_feature_cta_class =
-  "text-txt-primary text-body-sm mt-auto inline-flex items-center gap-1 pt-2 font-medium";
+  "text-txt-primary text-body-sm mt-auto inline-flex items-center gap-1 pt-2 font-semibold";
 
 /** The arrow after the feature's call to action; nudges on hover. */
 export const navbar_feature_arrow_class =
@@ -135,7 +135,7 @@ export const navbar_feature_arrow_class =
 
 /** "All services →": a dropdown's way out to the full index. */
 export const navbar_footer_link_class =
-  "text-txt-primary text-body-sm group/footer inline-flex items-center gap-1 font-medium";
+  "text-txt-primary text-body-sm group/footer inline-flex items-center gap-1 font-semibold";
 
 /** The arrow after the footer link; nudges on hover. */
 export const navbar_footer_arrow_class =

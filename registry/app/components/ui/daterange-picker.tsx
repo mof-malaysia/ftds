@@ -32,6 +32,7 @@ import {
   subMonths,
 } from "date-fns";
 import { VariantProps } from "class-variance-authority";
+import { field_trigger_class } from "@/components/ui/input.variants";
 import { useControllableState, useMediaQuery } from "@/lib/ftds/hooks";
 import { Button, ButtonIcon, button_cva } from "@/components/ui/button";
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
@@ -447,7 +448,7 @@ const DateRangePicker = ({
         disabled={disabled === true}
         render={
           <Button
-            variant="default-outline"
+            variant="unset"
             size={size}
             id={id}
             aria-label={ariaLabel}
@@ -455,8 +456,9 @@ const DateRangePicker = ({
             aria-describedby={ariaDescribedby}
             aria-invalid={invalid || undefined}
             className={cn(
+              field_trigger_class,
               "whitespace-nowrap",
-              invalid && "ring-fr-danger ring",
+              invalid && "border-txt-danger",
               className,
             )}
           />

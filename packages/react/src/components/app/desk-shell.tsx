@@ -358,7 +358,7 @@ const ShortcutTooltip = ({
 const desk_rail_item_cva = cva(
   [
     "relative flex shrink-0 cursor-pointer select-none items-center rounded-md no-underline",
-    "text-txt-black-700 text-label-md font-medium outline-none transition-colors duration-150 motion-reduce:transition-none",
+    "text-txt-black-700 text-label-md font-semibold outline-none transition-colors duration-150 motion-reduce:transition-none",
     "hover:bg-bg-raised hover:text-txt-black-900 focus-ring",
     "data-[active]:bg-bg-primary-50 data-[active]:text-txt-primary",
     "[&>svg]:size-[1.125rem] [&>svg]:shrink-0",
@@ -622,7 +622,7 @@ const DeskTab = forwardRef<HTMLAnchorElement, DeskTabProps>(
         {
           className: cn(
             "flex shrink-0 items-center px-2 no-underline",
-            "text-txt-black-700 text-label-md font-medium whitespace-nowrap",
+            "text-txt-black-700 text-label-md font-semibold whitespace-nowrap",
             "hover:text-txt-black-900 transition-colors duration-150 motion-reduce:transition-none focus-ring",
             "data-[active]:text-txt-primary",
             // The wrapper carries the underline when there is a ✕

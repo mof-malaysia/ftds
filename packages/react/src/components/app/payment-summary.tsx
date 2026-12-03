@@ -217,11 +217,11 @@ const PaymentSummary = forwardRef<HTMLFormElement, PaymentSummaryProps>(
         <div className="bg-bg-washed p-surface flex flex-col gap-4 rounded-lg">
           <dl className="text-content m-0 grid gap-x-6 gap-y-1 sm:grid-cols-[auto_1fr]">
             <dt className="text-txt-black-700">{labels.payTo}</dt>
-            <dd className="m-0 font-medium">{payee}</dd>
+            <dd className="m-0 font-semibold">{payee}</dd>
             {reference && (
               <>
                 <dt className="text-txt-black-700">{labels.reference}</dt>
-                <dd className="m-0 font-medium lining-nums tabular-nums">
+                <dd className="m-0 font-semibold lining-nums tabular-nums">
                   {reference}
                 </dd>
               </>
@@ -456,7 +456,7 @@ const PaymentReceipt = forwardRef<HTMLElement, PaymentReceiptProps>(
               key={term}
               className="border-otl-gray-200 grid gap-x-6 gap-y-0.5 border-b py-3 sm:grid-cols-[minmax(0,1fr)_minmax(0,2fr)]"
             >
-              <dt className="text-txt-black-700 font-medium">{term}</dt>
+              <dt className="text-txt-black-700 font-semibold">{term}</dt>
               <dd className="m-0 break-words lining-nums tabular-nums">
                 {value}
               </dd>

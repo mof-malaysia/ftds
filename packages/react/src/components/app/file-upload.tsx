@@ -157,7 +157,7 @@ const FileUploadItem = forwardRef<HTMLLIElement, FileUploadItemProps>(
               // Keep the extension visible when a long name is truncated
               <span
                 className={cn(
-                  "text-content flex min-w-0 font-medium",
+                  "text-content flex min-w-0 font-semibold",
                   disabled ? "text-txt-black-500" : "text-txt-black-900",
                 )}
                 title={file.name}
@@ -196,7 +196,7 @@ const FileUploadItem = forwardRef<HTMLLIElement, FileUploadItemProps>(
           </Progress>
         )}
         {error && (
-          <p className="text-txt-danger text-content m-0 flex items-start gap-1.5 font-medium">
+          <p className="text-txt-danger text-content m-0 flex items-start gap-1.5 font-semibold">
             <WarningCircleIcon aria-hidden className="mt-0.5 size-4 shrink-0" />
             <span>{error}</span>
           </p>

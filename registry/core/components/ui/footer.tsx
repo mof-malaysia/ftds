@@ -80,7 +80,7 @@ const FooterCopyright: ForwardRefExoticComponent<
 > = forwardRef(({ className, ...props }, ref) => (
   <p
     ref={ref}
-    className={cn("text-txt-black-900 font-medium", className)}
+    className={cn("text-txt-black-900 font-semibold", className)}
     {...props}
   />
 ));

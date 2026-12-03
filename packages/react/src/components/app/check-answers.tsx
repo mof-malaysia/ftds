@@ -164,7 +164,7 @@ const CheckAnswers = forwardRef<HTMLFormElement, CheckAnswersProps>(
                     }
                     className="border-otl-gray-200 grid grid-cols-[minmax(0,1fr)_auto] gap-x-4 gap-y-1 border-b py-3 sm:grid-cols-[minmax(0,1fr)_minmax(0,2fr)_auto] sm:gap-x-6"
                   >
-                    <dt className="text-txt-black-700 font-medium">
+                    <dt className="text-txt-black-700 font-semibold">
                       {row.label}
                     </dt>
                     <dd className="col-span-2 col-start-1 row-start-2 m-0 sm:col-span-1 sm:col-start-2 sm:row-start-1">
@@ -177,7 +177,7 @@ const CheckAnswers = forwardRef<HTMLFormElement, CheckAnswersProps>(
                           render={row.changeRender}
                           primary
                           underline="hover"
-                          className="font-medium whitespace-nowrap"
+                          className="font-semibold whitespace-nowrap"
                         >
                           {labels.change}
                           {hint && <span className="sr-only"> {hint}</span>}
@@ -204,7 +204,7 @@ const CheckAnswers = forwardRef<HTMLFormElement, CheckAnswersProps>(
               invalid={!!declarationError}
               className="gap-2"
             >
-              <FieldLabel className="text-content cursor-pointer gap-3 font-medium">
+              <FieldLabel className="text-content cursor-pointer gap-3 font-semibold">
                 <Checkbox id={declarationId} required />
                 {labels.declarationAgree}
               </FieldLabel>

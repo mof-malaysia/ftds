@@ -121,7 +121,7 @@ const TaskListItemTitle: ForwardRefExoticComponent<TaskListItemTitleProps> =
           href,
           "aria-describedby": isLink ? describedBy : undefined,
           className: cn(
-            "col-start-1 row-start-1 text-content text-txt-black-900 font-medium",
+            "col-start-1 row-start-1 text-content text-txt-black-900 font-semibold",
             isLink && [
               "text-txt-primary rounded-xs underline decoration-1 underline-offset-[3px] outline-none",
               "hover:decoration-2 [li:hover_&]:decoration-2",

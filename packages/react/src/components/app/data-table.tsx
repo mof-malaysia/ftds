@@ -372,7 +372,7 @@ const DataTableHeader: FunctionComponent = () => {
                         onClick={header.column.getToggleSortingHandler()}
                         data-sorted={sorted || undefined}
                         className={cn(
-                          "-mx-1 inline-flex cursor-pointer items-center gap-1 rounded-sm px-1 font-medium",
+                          "-mx-1 inline-flex cursor-pointer items-center gap-1 rounded-sm px-1 font-semibold",
                           "hover:text-txt-black-900 data-[sorted]:text-txt-black-900 focus-ring transition-colors duration-150 motion-reduce:transition-none",
                           numeric && "flex-row-reverse",
                         )}

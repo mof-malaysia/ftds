@@ -1,16 +1,17 @@
 "use client";
 
 import { cva, VariantProps } from "class-variance-authority";
+import { field_box_class } from "@/components/ui/input.variants";
 import React, { forwardRef } from "react";
 import { Field as FieldPrimitive } from "@base-ui/react/field";
 
 const text_area_cva = cva(
   [
-    "w-full rounded-md border border-otl-control bg-bg-white resize-none",
-    "placeholder:text-txt-black-500 text-txt-black-700 transition-colors font-body placeholder:font-body",
-    "focus:outline-none focus-visible:ring focus-visible:ring-fr-primary focus-visible:border-otl-primary-300",
+    "w-full resize-none",
+    field_box_class,
+    "focus-field placeholder:text-txt-black-500 text-txt-black-900 font-body placeholder:font-body",
     "disabled:bg-bg-washed disabled:cursor-not-allowed disabled:text-txt-black-disabled",
-    "data-[invalid]:border-bg-danger-600",
+    "data-[invalid]:border-txt-danger",
   ],
   {
     variants: {

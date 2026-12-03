@@ -5,16 +5,15 @@ import { CheckCircleIcon, ClockIcon } from "@mof-malaysia/ftds-react/icon";
 
 /**
  * ### Overview
- * Tag labels the status or category of an item: a wash background with matching
- * coloured text, pill-shaped, Medium weight and no border (DESIGN.md, Badges and Tags).
+ * Tag labels the status or category of an item: a pale tint with a 1px edge of
+ * its own hue, 3px corners, an icon and the word (DESIGN.md, Tags).
  * The words carry the meaning, so status never rests on colour alone.
  *
  * - Variants: `default` (neutral), `primary` (in progress, information), `success`,
  *   `warning` (due soon, incomplete) and `danger` (overdue, rejected).
- * - Sizes follow the density toolbar. `small` is the 13px badge for tables and dense
- *   lists. `medium` (the default) is 14px in comfortable and drops to the 13px badge in
- *   compact. `large` is 16px for citizen-facing emphasis, 14px in compact.
- * - `dot` adds a dot in the tag's colour; icons take the tag's colour at 14px.
+ * - Sizes follow the density toolbar. `small` is 24px for tables and dense lists.
+ *   `medium` (the default) is 28px, 24px in compact. `large` is 32px, 28px in compact.
+ * - Each status shows its own 15px icon; `icon={false}` hides it, an element replaces it.
  * - Tag renders a `<span>`, so it sits inside a sentence.
  * - For a tag people can remove, use `Pill`.
  *
@@ -23,7 +22,7 @@ import { CheckCircleIcon, ClockIcon } from "@mof-malaysia/ftds-react/icon";
  * import { Tag } from "@mof-malaysia/ftds-react/tag";
  *
  * <Tag variant="success">Paid</Tag>
- * <Tag variant="warning" dot>Due in 3 days</Tag>
+ * <Tag variant="warning">Due in 3 days</Tag>
  * <Tag variant="danger" size="small">Overdue</Tag>
  * ```
  */
@@ -45,7 +44,7 @@ const meta = {
       control: "inline-radio",
       options: ["small", "medium", "large"],
     },
-    dot: {
+    icon: {
       control: "boolean",
     },
   },
@@ -53,7 +52,7 @@ const meta = {
     children: "In review",
     variant: "primary",
     size: "medium",
-    dot: false,
+    icon: true,
   },
 } satisfies Meta<typeof Tag>;
 
@@ -99,21 +98,17 @@ export const Sizes: Story = createRender(() => (
   </div>
 ));
 
-/** A dot or an icon adds a second signal beside the colour. */
-export const DotAndIcon: Story = createRender(() => (
+/** Hide a status icon, or replace it with one that says more. */
+export const Icons: Story = createRender(() => (
   <div className="flex flex-wrap items-center gap-2">
-    <Tag variant="warning" dot>
+    <Tag variant="warning">Due in 3 days</Tag>
+    <Tag variant="warning" icon={false}>
       Due in 3 days
     </Tag>
-    <Tag variant="danger" dot>
-      Overdue
-    </Tag>
-    <Tag variant="success">
-      <CheckCircleIcon aria-hidden />
+    <Tag variant="success" icon={<CheckCircleIcon aria-hidden />}>
       Paid
     </Tag>
-    <Tag variant="primary">
-      <ClockIcon aria-hidden />
+    <Tag variant="primary" icon={<ClockIcon aria-hidden />}>
       Processing
     </Tag>
   </div>

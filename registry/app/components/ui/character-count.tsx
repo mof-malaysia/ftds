@@ -195,8 +195,8 @@ const CharacterCount = forwardRef<HTMLTextAreaElement, CharacterCountProps>(
           className={cn(
             "font-body text-content flex items-start gap-1.5",
             status === "default" && "text-txt-black-700",
-            status === "warning" && "text-txt-warning font-medium",
-            status === "over" && "text-txt-danger font-medium",
+            status === "warning" && "text-txt-warning font-semibold",
+            status === "over" && "text-txt-danger font-semibold",
           )}
         >
           {status === "over" && (

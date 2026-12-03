@@ -7,12 +7,12 @@ import { cva } from "class-variance-authority";
  */
 
 export const link_cva = cva(
-  "decoration-1 underline-offset-[3px] transition-colors rounded-xs outline-none focus-ring",
+  "decoration-1 underline-offset-[0.22em] transition-colors rounded-xs outline-none focus-ring",
   {
     variants: {
       underline: {
         always: "underline hover:decoration-2",
-        hover: "no-underline hover:underline",
+        hover: "no-underline hover:underline hover:decoration-2",
         none: "no-underline",
       },
       primary: {

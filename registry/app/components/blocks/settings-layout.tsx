@@ -123,7 +123,7 @@ const SettingsLayout = forwardRef<HTMLDivElement, SettingsLayoutProps>(
                       onClick={(event) => onNavigate?.(item.id, event)}
                       className={cn(
                         "flex h-[var(--ctl-h-sm)] items-center gap-3 rounded-md px-3 whitespace-nowrap no-underline",
-                        "text-label-md text-txt-black-700 font-medium outline-none",
+                        "text-label-md text-txt-black-700 font-semibold outline-none",
                         "hover:bg-bg-washed hover:text-txt-black-900 focus-ring transition-colors duration-150 motion-reduce:transition-none",
                         "aria-[current=page]:bg-bg-primary-50 aria-[current=page]:text-txt-primary",
                         "[&>svg]:hidden [&>svg]:size-5 [&>svg]:shrink-0 in-data-[density=compact]:[&>svg]:size-4 md:[&>svg]:block",
@@ -324,7 +324,7 @@ const SettingsRow = forwardRef<HTMLLabelElement, SettingsRowProps>(
     const content = (
       <>
         <span className="flex min-w-48 flex-1 flex-col gap-0.5">
-          <span className="text-content text-txt-black-900 font-medium">
+          <span className="text-content text-txt-black-900 font-semibold">
             {title}
           </span>
           {description && (

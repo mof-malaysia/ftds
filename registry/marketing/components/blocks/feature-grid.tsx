@@ -110,7 +110,7 @@ const FeatureGrid: ForwardRefExoticComponent<
                     href={feature.href}
                     primary
                     underline="hover"
-                    className="text-label-md inline-flex items-center gap-1.5 font-medium"
+                    className="text-label-md inline-flex items-center gap-1.5 font-semibold"
                   >
                     {feature.linkLabel ?? linkLabel}
                     {typeof feature.title === "string" && (

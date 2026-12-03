@@ -11,10 +11,10 @@ import React, {
 import { type VariantProps } from "class-variance-authority";
 import { cn } from "@/lib/ftds/utils";
 import { CheckCircleIcon } from "@/components/ui/icons/check-circle";
+import { CrossCircleIcon } from "@/components/ui/icons/cross-circle";
 import { CrossIcon } from "@/components/ui/icons/cross";
 import { InfoIcon } from "@/components/ui/icons/info";
 import { WarningCircleIcon } from "@/components/ui/icons/warning-circle";
-import { WarningIcon } from "@/components/ui/icons/warning";
 import { Button, ButtonIcon } from "@/components/ui/button";
 import { useRender } from "@base-ui/react/use-render";
 import { mergeProps } from "@base-ui/react/merge-props";
@@ -26,7 +26,7 @@ const iconMap: Record<CalloutVariant, ReactNode> = {
   success: <CheckCircleIcon className="size-5 shrink-0" />,
   warning: <WarningCircleIcon className="size-5 shrink-0" />,
   info: <InfoIcon className="size-5 shrink-0" />,
-  danger: <WarningIcon className="size-5 shrink-0" />,
+  danger: <CrossCircleIcon className="size-5 shrink-0" />,
 };
 
 interface CalloutProps

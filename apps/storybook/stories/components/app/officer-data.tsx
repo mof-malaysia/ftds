@@ -47,7 +47,7 @@ const STATUS_VARIANT = {
 } as const;
 
 export const StatusTag = ({ status }: { status: CaseStatus }) => (
-  <Tag size="small" variant={STATUS_VARIANT[status]} dot>
+  <Tag size="small" variant={STATUS_VARIANT[status]}>
     {STATUS_LABEL[status]}
   </Tag>
 );

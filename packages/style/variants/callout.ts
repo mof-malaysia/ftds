@@ -9,16 +9,16 @@ import { cva } from "class-variance-authority";
 export const calloutVariants = cva(
   [
     "flex justify-between items-center gap-2",
-    "p-3 rounded-md w-full",
+    "p-3 rounded-md border w-full",
     "[&:has([role=definition])]:items-start",
   ],
   {
     variants: {
       variant: {
-        success: "bg-bg-success-50 text-txt-success",
-        warning: "bg-bg-warning-50 text-txt-warning",
-        info: "bg-bg-primary-50 text-txt-primary",
-        danger: "bg-bg-danger-50 text-txt-danger",
+        success: "bg-bg-success-50 border-otl-success-200 text-txt-success",
+        warning: "bg-bg-warning-50 border-otl-warning-200 text-txt-warning",
+        info: "bg-bg-primary-100 border-otl-primary-200 text-bg-primary-600",
+        danger: "bg-bg-danger-50 border-otl-danger-200 text-txt-danger",
       },
     },
     defaultVariants: {

@@ -39,7 +39,7 @@ const PreviewCardTrigger = forwardRef<
   <PreviewCardPrimitive.Trigger
     ref={ref}
     className={cn(
-      "text-txt-primary rounded-xs font-medium underline decoration-1 underline-offset-2",
+      "text-txt-primary rounded-xs font-semibold underline decoration-1 underline-offset-2",
       "hover:text-bg-primary-700 data-[popup-open]:text-bg-primary-700",
       "focus-ring outline-none",
       className,

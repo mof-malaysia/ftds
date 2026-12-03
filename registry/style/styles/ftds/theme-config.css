@@ -534,9 +534,12 @@
 /* Fields (inputs, selects): the stroke turns Dakwat inside an Emas outline */
 @utility focus-field {
   outline-color: rgb(var(--fr-primary));
-  &:focus-visible {
+  /* The field itself, or a box around a text field */
+  &:focus-visible,
+  &:has(input:focus-visible, textarea:focus-visible) {
     border-color: rgb(var(--txt-black-900));
     outline: 3px solid rgb(var(--fr-primary));
     outline-offset: 0;
+    box-shadow: none;
   }
 }

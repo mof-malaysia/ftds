@@ -244,7 +244,8 @@
         "mof-malaysia/ftds/icon-chevron-down",
         "mof-malaysia/ftds/icon-cross",
         "mof-malaysia/ftds/menu",
-        "mof-malaysia/ftds/utils"
+        "mof-malaysia/ftds/utils",
+        "mof-malaysia/ftds/variants-input"
       ],
       "files": [
         {
@@ -369,7 +370,8 @@
       ],
       "registryDependencies": [
         "mof-malaysia/ftds/hooks",
-        "mof-malaysia/ftds/icon-calendar"
+        "mof-malaysia/ftds/icon-calendar",
+        "mof-malaysia/ftds/variants-input"
       ],
       "files": [
         {
@@ -398,7 +400,8 @@
         "mof-malaysia/ftds/hooks",
         "mof-malaysia/ftds/icon-calendar",
         "mof-malaysia/ftds/popover",
-        "mof-malaysia/ftds/utils"
+        "mof-malaysia/ftds/utils",
+        "mof-malaysia/ftds/variants-input"
       ],
       "files": [
         {
@@ -428,7 +431,8 @@
         "mof-malaysia/ftds/icon-chevron-left",
         "mof-malaysia/ftds/icon-chevron-right",
         "mof-malaysia/ftds/popover",
-        "mof-malaysia/ftds/utils"
+        "mof-malaysia/ftds/utils",
+        "mof-malaysia/ftds/variants-input"
       ],
       "files": [
         {

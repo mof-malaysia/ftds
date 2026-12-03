@@ -81,7 +81,7 @@ const hasActions = Boolean(homeHref || supportHref) || slots.has("actions");
       {slots.has("media") && <div class="mb-8"><slot name="media" /></div>}
       {
         code && (
-          <p class="text-txt-black-700 text-label-md font-medium tracking-wide">
+          <p class="text-txt-black-700 text-label-md font-semibold tracking-wide">
             {format(label(lang, "errorCode"), { code })}
           </p>
         )
@@ -97,7 +97,7 @@ const hasActions = Boolean(homeHref || supportHref) || slots.has("actions");
       </p>
       {
         kind === "maintenance" && backAt && (
-          <p class="text-txt-black-900 text-body-lg mt-3 font-medium">
+          <p class="text-txt-black-900 text-body-lg mt-3 font-semibold">
             {format(label(lang, "backAt"), { time: backAt })}
           </p>
         )

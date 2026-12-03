@@ -8,6 +8,7 @@ import React, {
 } from "react";
 import { Combobox as ComboboxPrimitive } from "@base-ui/react/combobox";
 import { cva, VariantProps } from "class-variance-authority";
+import { field_box_class } from "@mof-malaysia/ftds-style/variants/input";
 import { CheckIcon } from "../../icons/check";
 import { ChevronDownIcon } from "../../icons/chevron-down";
 import { CrossIcon } from "../../icons/cross";
@@ -80,21 +81,21 @@ const useComboboxFilter = ComboboxPrimitive.useFilter;
 
 /** Stroke, fill and states of a single-element field (toolbar input, OTP slot). */
 const combobox_field_box_class = cn(
-  "bg-bg-white border-otl-control text-txt-black-900 rounded-md border outline-none",
-  "transition-colors duration-150 motion-reduce:transition-none",
-  "focus-visible:border-otl-primary-300 focus-visible:ring focus-visible:ring-fr-primary",
-  // Inside an invalid Field (DESIGN.md: error stroke turns Danger)
-  "data-[invalid]:border-bg-danger-600",
+  field_box_class,
+  "focus-field text-txt-black-900 outline-none",
+  // Inside an invalid Field (DESIGN.md: error stroke turns Ditolak)
+  "data-[invalid]:border-txt-danger",
   "data-[disabled]:bg-bg-washed data-[disabled]:text-txt-black-disabled data-[disabled]:cursor-not-allowed",
 );
 
 /** The bordered box around the text input and its buttons; shared with Autocomplete and NumberField. */
 const combobox_input_group_cva = cva(
   [
-    "relative flex w-full items-center rounded-md border border-otl-control bg-bg-white transition-colors",
-    "has-[input:focus-visible]:border-otl-primary-300 has-[input:focus-visible]:ring has-[input:focus-visible]:ring-fr-primary",
-    // Inside an invalid Field (DESIGN.md: error stroke turns Danger)
-    "data-[invalid]:border-bg-danger-600 has-[input[data-invalid]]:border-bg-danger-600",
+    "relative flex w-full items-center",
+    field_box_class,
+    "focus-field",
+    // Inside an invalid Field (DESIGN.md: error stroke turns Ditolak)
+    "data-[invalid]:border-txt-danger has-[input[data-invalid]]:border-txt-danger",
     "data-[disabled]:bg-bg-washed data-[disabled]:border-transparent data-[disabled]:cursor-not-allowed",
   ],
   {
@@ -162,7 +163,7 @@ const combobox_icon_button_cva = cva(
     "inline-flex shrink-0 cursor-pointer items-center justify-center rounded-sm text-txt-black-700 outline-none",
     "transition-colors duration-150 ease-standard motion-reduce:transition-none",
     "hover:bg-bg-washed hover:text-txt-black-900",
-    "focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-fr-primary",
+    "focus-ring",
     "disabled:cursor-not-allowed disabled:text-txt-black-disabled disabled:hover:bg-transparent",
     "data-[disabled]:cursor-not-allowed data-[disabled]:text-txt-black-disabled data-[disabled]:hover:bg-transparent",
     "[&>svg]:size-4",
@@ -528,7 +529,7 @@ const ComboboxChip = forwardRef<
     ref={ref}
     className={cn(
       "bg-bg-washed-active text-txt-black-900 inline-flex max-w-full items-center gap-0.5 rounded-full py-0.5 pr-0.5 pl-2.5",
-      "font-body text-body-sm in-data-[density=compact]:text-label-compact font-medium",
+      "font-body text-body-sm in-data-[density=compact]:text-label-compact font-semibold",
       "focus-visible:outline-fr-primary outline-none focus-visible:outline-2 focus-visible:outline-solid",
       "data-[disabled]:text-txt-black-disabled",
       className,

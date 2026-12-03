@@ -1,7 +1,7 @@
 import { clsx, type ClassValue } from "clsx";
 import { extendTailwindMerge } from "tailwind-merge";
 
-const twMergeConfig = extendTailwindMerge<"control">({
+const twMergeConfig = extendTailwindMerge<"control" | "focus">({
   extend: {
     // Density-aware spacing and the standard easing (packages/style tailwind.config.css)
     theme: {
@@ -37,6 +37,8 @@ const twMergeConfig = extendTailwindMerge<"control">({
         "text-subtitle",
         "text-label-compact",
       ],
+      // The focus treatments replace one another
+      focus: ["focus-ring", "focus-ring-inset", "focus-field"],
       // Density-aware control box (height + horizontal padding)
       control: [
         "control-sm",

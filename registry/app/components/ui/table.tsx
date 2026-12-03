@@ -72,7 +72,10 @@ const TableFooter: ForwardRefExoticComponent<ComponentProps<"tfoot">> =
   forwardRef(({ className, ...props }, ref) => (
     <tfoot
       ref={ref}
-      className={cn("[&_td]:text-txt-black-900 [&_td]:font-medium", className)}
+      className={cn(
+        "[&_td]:text-txt-black-900 [&_td]:font-semibold",
+        className,
+      )}
       {...props}
     />
   ));
@@ -109,7 +112,7 @@ const TableHead: ForwardRefExoticComponent<
   <th
     ref={ref}
     className={cn(
-      "bg-bg-gray-50 text-txt-black-700 text-label-compact h-10 px-3 py-1.5 text-left align-middle font-medium",
+      "bg-bg-gray-50 text-txt-black-700 text-label-compact h-10 px-3 py-1.5 text-left align-middle font-semibold",
       numeric && "text-right tabular-nums lining-nums",
       selection_cell,
       className,

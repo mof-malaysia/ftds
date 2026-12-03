@@ -121,7 +121,7 @@ const SiteSearch = forwardRef<HTMLFormElement, SiteSearchProps>(
         <label
           htmlFor={id}
           className={cn(
-            "text-txt-black-900 text-label-sm font-medium",
+            "text-txt-black-900 text-label-sm font-semibold",
             !showLabel && "sr-only",
           )}
         >

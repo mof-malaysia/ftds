@@ -450,7 +450,7 @@ const SidebarGroupLabel = forwardRef<HTMLDivElement, ComponentProps<"div">>(
     <div
       ref={ref}
       className={cn(
-        "text-txt-black-700 text-label-compact flex h-8 shrink-0 items-center truncate px-3 font-medium",
+        "text-txt-black-700 text-label-compact flex h-8 shrink-0 items-center truncate px-3 font-semibold",
         "group-data-[collapsible=icon]/sidebar:sr-only",
         className,
       )}
@@ -485,7 +485,7 @@ SidebarMenuItem.displayName = "SidebarMenuItem";
 
 const sidebar_menu_button_cva = cva([
   "flex w-full min-w-0 cursor-pointer select-none items-center gap-3 rounded-md text-left no-underline",
-  "h-[var(--ctl-h-sm)] px-3 font-body text-label-md font-medium",
+  "h-[var(--ctl-h-sm)] px-3 font-body text-label-md font-semibold",
   "text-txt-black-700 outline-none transition-colors duration-150 motion-reduce:transition-none",
   // Hover lifts off the Well
   "hover:bg-bg-raised hover:text-txt-black-900",

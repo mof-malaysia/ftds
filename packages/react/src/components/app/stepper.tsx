@@ -95,7 +95,7 @@ const Stepper = forwardRef<HTMLElement, StepperProps>(
         {/* Narrow: "Step 2 of 4: Your income" and a progress line */}
         <div className="flex flex-col gap-2 @xl:hidden">
           <p className="font-body text-content text-txt-black-700">
-            <span className="text-txt-black-900 font-medium">
+            <span className="text-txt-black-900 font-semibold">
               {formatStep(summaryIndex + 1, total)}
             </span>
             {currentItem?.props.children ? (
@@ -184,7 +184,7 @@ const StepperItem = forwardRef<HTMLLIElement, StepperItemProps>(
           className={cn(
             "font-body text-label-md min-w-0",
             state === "current"
-              ? "text-txt-black-900 font-medium"
+              ? "text-txt-black-900 font-semibold"
               : "text-txt-black-700 font-normal",
           )}
         >

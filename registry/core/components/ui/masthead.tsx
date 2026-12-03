@@ -176,7 +176,7 @@ const MastheadSection: FunctionComponent<MastheadSectionProps> = ({
     <div className={cn("flex w-full gap-3", className)} {...props}>
       {iconElement}
       <div className="space-y-1.5">
-        <p className="text-txt-black-900 text-body-sm sm:text-body-md font-medium">
+        <p className="text-txt-black-900 text-body-sm sm:text-body-md font-semibold">
           {title}
         </p>
         <p className="text-txt-black-700 text-body-sm max-w-[50ch] text-balance">

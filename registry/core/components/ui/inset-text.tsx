@@ -5,8 +5,7 @@ import { cn } from "@/lib/ftds/utils";
 
 /**
  * InsetText sets a passage apart from the text around it: a deadline, a
- * requirement, a quote. It sits in a Well with no side stripe (DESIGN.md: tone,
- * not lines). For a status or warning with an icon, use a Callout instead.
+ * requirement, a quote. It sits on Kertas Tua inside a Garis edge, never with a side stripe. For a status or warning with an icon, use a Callout instead.
  * Render it as a `<blockquote>` for quotes and add an `InsetTextAuthor`.
  *
  * @example
@@ -31,7 +30,7 @@ const InsetText: ForwardRefExoticComponent<InsetTextProps> = forwardRef(
       props: mergeProps<"div">(
         {
           className: cn(
-            "bg-bg-washed text-txt-black-900 font-body text-content flex max-w-[70ch] flex-col gap-stack-sm rounded-lg p-surface",
+            "bg-bg-washed text-txt-black-900 font-body text-content flex max-w-[70ch] flex-col gap-stack-sm rounded-lg border border-otl-gray-200 p-surface",
             className,
           ),
         },
@@ -53,7 +52,7 @@ const InsetTextAuthor: ForwardRefExoticComponent<InsetTextAuthorProps> =
       props: mergeProps<"figcaption">(
         {
           className: cn(
-            "text-txt-black-700 text-label-md font-medium",
+            "text-txt-black-700 text-label-md font-semibold",
             className,
           ),
         },

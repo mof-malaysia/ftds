@@ -101,8 +101,8 @@
         "mof-malaysia/ftds/astro-i18n",
         "mof-malaysia/ftds/astro-icon-check-circle",
         "mof-malaysia/ftds/astro-icon-cross",
+        "mof-malaysia/ftds/astro-icon-cross-circle",
         "mof-malaysia/ftds/astro-icon-info",
-        "mof-malaysia/ftds/astro-icon-warning",
         "mof-malaysia/ftds/astro-icon-warning-circle",
         "mof-malaysia/ftds/astro-scripts",
         "mof-malaysia/ftds/utils",
@@ -390,7 +390,7 @@
     {
       "name": "astro-tag",
       "title": "Tag (Astro)",
-      "description": "A small wash label for the status or category of an item, such as Paid, In review or Overdue. The words carry the meaning, never colour alone.",
+      "description": "A small tinted label with an icon for the status or category of an item, such as Paid, In review or Overdue. The words carry the meaning, never colour alone.",
       "categories": [
         "astro",
         "core"
@@ -398,6 +398,10 @@
       "type": "registry:ui",
       "dependencies": [],
       "registryDependencies": [
+        "mof-malaysia/ftds/astro-icon-check",
+        "mof-malaysia/ftds/astro-icon-clock",
+        "mof-malaysia/ftds/astro-icon-cross",
+        "mof-malaysia/ftds/astro-icon-info",
         "mof-malaysia/ftds/utils",
         "mof-malaysia/ftds/variants-tag"
       ],

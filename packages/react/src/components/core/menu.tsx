@@ -98,7 +98,7 @@ MenuContent.displayName = "MenuContent";
 /** Item box and type without state styles; shared with CommandItem (cmdk's data attributes differ). */
 const menu_item_layout_class = cn(
   "relative flex cursor-pointer select-none items-center gap-2 rounded-sm px-2.5 py-2 outline-none",
-  "font-body text-label-md font-medium transition-colors duration-150",
+  "font-body text-label-md font-semibold transition-colors duration-150",
   "[&>svg]:size-4 [&>svg]:shrink-0",
 );
 
@@ -222,7 +222,7 @@ MenuSubmenuTrigger.displayName = "MenuSubmenuTrigger";
 /*========================================================================================================================*/
 
 const menu_group_label_class =
-  "font-body text-txt-black-700 px-2.5 pt-2 pb-1 text-label-compact font-medium";
+  "font-body text-txt-black-700 px-2.5 pt-2 pb-1 text-label-compact font-semibold";
 
 const MenuGroupLabel = forwardRef<
   ComponentRef<typeof MenuPrimitive.GroupLabel>,

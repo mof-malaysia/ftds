@@ -176,7 +176,7 @@ const ErrorPage = forwardRef<HTMLElement, ErrorPageProps>(
       >
         {media && <div className="mb-stack-lg">{media}</div>}
         {shownCode && (
-          <p className="text-label-compact text-txt-black-700 m-0 font-medium tracking-wide">
+          <p className="text-label-compact text-txt-black-700 m-0 font-semibold tracking-wide">
             {labels.code.replace("{code}", shownCode)}
           </p>
         )}
@@ -187,7 +187,7 @@ const ErrorPage = forwardRef<HTMLElement, ErrorPageProps>(
           {description ?? defaults.description}
         </p>
         {kind === "maintenance" && backAt && (
-          <p className="text-content text-txt-black-900 mt-3 font-medium">
+          <p className="text-content text-txt-black-900 mt-3 font-semibold">
             {labels.backAt.split("{time}").map((part, i) => (
               <React.Fragment key={i}>
                 {i > 0 && backAt}
@@ -223,7 +223,7 @@ const ReferenceBox = ({
     <div className="bg-bg-washed mt-stack-lg rounded-lg p-4">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="min-w-0">
-          <p className="text-label-compact text-txt-black-700 m-0 font-medium">
+          <p className="text-label-compact text-txt-black-700 m-0 font-semibold">
             {labels.reference}
           </p>
           <p className="text-content text-txt-black-900 m-0 font-mono break-all select-all">

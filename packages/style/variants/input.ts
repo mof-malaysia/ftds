@@ -6,29 +6,50 @@ import { cva } from "class-variance-authority";
  * installs this file as components/ui/input.variants.ts.
  */
 
-/** The box around the field and its add-ons: it carries the border. */
+/**
+ * A field's surface (DESIGN.md, Inputs): white, a Tepi Kawalan stroke (2px
+ * comfortable, 1px compact) and 4px corners. Add `focus-field` for focus.
+ */
+export const field_box_class = [
+  "bg-bg-field border-2 in-data-[density=compact]:border border-otl-control rounded-md",
+  "transition-colors duration-150 motion-reduce:transition-none",
+];
+
+/** A field that is a button (Select-like triggers): the surface, focus and states. */
+export const field_trigger_class = [
+  ...field_box_class,
+  "focus-field font-normal text-txt-black-900 hover:border-otl-control-hover",
+  "data-[invalid]:border-txt-danger aria-invalid:border-txt-danger",
+  "disabled:bg-bg-washed disabled:text-txt-black-disabled disabled:cursor-not-allowed disabled:hover:border-otl-control",
+];
+
+/** The box around the field and its add-ons: it carries the stroke. */
 export const input_box_class = [
-  "border-otl-control relative rounded-md border outline-none",
-  // Inside an invalid Field (DESIGN.md: error stroke turns Danger)
-  "has-[input[data-invalid]]:border-bg-danger-600",
+  ...field_box_class,
+  "focus-field relative outline-none",
+  // Inside an invalid Field (DESIGN.md: error stroke turns Ditolak)
+  "has-[input[data-invalid]]:border-txt-danger",
+  "has-[input:disabled]:bg-bg-washed",
 ];
 
 export const input_cva = cva(
   [
-    "bg-bg-white border border-transparent outline-none box-border rounded-md",
-    "placeholder:text-txt-black-500 text-txt-black-700 transition-colors w-full",
-    "focus-visible:ring focus-visible:ring-fr-primary focus-visible:border-otl-primary-300",
-    "disabled:bg-bg-washed disabled:cursor-not-allowed disabled:text-txt-black-disabled",
+    "bg-transparent outline-none box-border rounded-[2px]",
+    "placeholder:text-txt-black-500 text-txt-black-900 w-full",
+    "disabled:cursor-not-allowed disabled:text-txt-black-disabled",
     "data-[has-prepend=true]:rounded-l-none data-[has-append=true]:rounded-r-none",
     "data-[has-left-icon=true]:pl-10 data-[has-right-icon=true]:pr-10",
   ],
   {
     variants: {
       size: {
-        // Height excludes the wrapper's 1px border; follows data-density
-        small: "h-[calc(var(--ctl-h-sm)-2px)] px-3 text-field-sm",
-        medium: "h-[calc(var(--ctl-h-md)-2px)] px-3 text-field-md",
-        large: "h-[calc(var(--ctl-h-lg)-2px)] px-3.5 text-field-lg",
+        // Height excludes the box's stroke (2px comfortable, 1px compact); follows data-density
+        small:
+          "h-[calc(var(--ctl-h-sm)-4px)] in-data-[density=compact]:h-[calc(var(--ctl-h-sm)-2px)] px-3 text-field-sm",
+        medium:
+          "h-[calc(var(--ctl-h-md)-4px)] in-data-[density=compact]:h-[calc(var(--ctl-h-md)-2px)] px-3 text-field-md",
+        large:
+          "h-[calc(var(--ctl-h-lg)-4px)] in-data-[density=compact]:h-[calc(var(--ctl-h-lg)-2px)] px-3.5 text-field-lg",
       },
     },
     defaultVariants: {

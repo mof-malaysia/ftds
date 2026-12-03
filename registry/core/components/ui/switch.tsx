@@ -46,7 +46,7 @@ const switch_cva = cva(
 
 const switch_thumb_cva = cva(
   [
-    "block rounded-full bg-white transition-transform duration-200 ease-standard",
+    "block rounded-full bg-bg-field transition-transform duration-200 ease-standard",
     "motion-reduce:transition-none",
   ],
   {

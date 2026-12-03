@@ -11,11 +11,11 @@ import Tag from "@/components/ui/tag.astro";
  *
  * The default slot is the message, wrapped in a `<p>` (inline content only);
  * without it the dictionary's `phaseBannerText` is shown. For the feedback
- * link use `<Link primary class="font-medium">`, as PhaseBannerLink does in React.
+ * link use `<Link primary class="font-semibold">`, as PhaseBannerLink does in React.
  *
  * @example
  * <PhaseBanner phase="Beta">
- *   This is a new service. Your <Link href="/feedback" primary class="font-medium">feedback</Link> will help us improve it.
+ *   This is a new service. Your <Link href="/feedback" primary class="font-semibold">feedback</Link> will help us improve it.
  * </PhaseBanner>
  */
 type Props = Omit<HTMLAttributes<"div">, "class" | "lang"> & {

@@ -49,12 +49,12 @@ interface SliderProps<
 
 const thumb_class = cn(
   // 20px visual, 28px hit area via the pseudo-element (≥ 24px target)
-  "relative block size-5 rounded-full border border-otl-control bg-bg-white outline-none",
+  "relative block size-5 rounded-full border-2 border-otl-control bg-bg-field outline-none",
   "after:absolute after:-inset-1 after:rounded-full after:content-['']",
   "cursor-grab data-[dragging]:cursor-grabbing",
   "transition-[border-color] duration-150 ease-standard motion-reduce:transition-none",
   "hover:border-otl-control-hover",
-  "has-[:focus-visible]:outline-solid has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-fr-primary",
+  "has-[:focus-visible]:outline-solid has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-fr-primary has-[:focus-visible]:shadow-[0_0_0_2px_rgb(var(--txt-black-900))]",
   "data-[invalid]:border-bg-danger-600",
   "data-[disabled]:cursor-not-allowed data-[disabled]:border-otl-gray-300",
 );
@@ -117,7 +117,7 @@ const SliderValue = forwardRef<
   <SliderPrimitive.Value
     ref={ref}
     className={cn(
-      "font-body text-content text-txt-black-900 font-medium tabular-nums lining-nums",
+      "font-body text-content text-txt-black-900 font-semibold tabular-nums lining-nums",
       className,
     )}
     {...props}

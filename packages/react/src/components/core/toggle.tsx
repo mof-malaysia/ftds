@@ -19,7 +19,7 @@ import { cn } from "../../utils";
 const toggle_cva = cva(
   [
     "inline-flex select-none items-center justify-center gap-1.5 rounded-md",
-    "font-body font-medium outline-none transition-colors duration-150 cursor-pointer",
+    "font-body font-semibold outline-none transition-colors duration-150 cursor-pointer",
     "focus-ring",
     "data-[disabled]:cursor-not-allowed data-[disabled]:text-txt-black-disabled",
     "[&_svg]:size-4 [&_svg]:shrink-0",

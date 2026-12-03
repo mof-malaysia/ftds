@@ -40,7 +40,7 @@ const DetailsTrigger = forwardRef<
   <CollapsiblePrimitive.Trigger
     ref={ref}
     className={cn(
-      "group text-txt-primary inline-flex w-fit cursor-pointer items-start gap-1.5 rounded-xs text-left font-medium",
+      "group text-txt-primary inline-flex w-fit cursor-pointer items-start gap-1.5 rounded-xs text-left font-semibold",
       "text-content outline-none",
       "focus-ring",
       "data-[disabled]:text-txt-black-disabled data-[disabled]:cursor-not-allowed",

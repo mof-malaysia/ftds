@@ -211,8 +211,8 @@
         "mof-malaysia/ftds/button",
         "mof-malaysia/ftds/icon-check-circle",
         "mof-malaysia/ftds/icon-cross",
+        "mof-malaysia/ftds/icon-cross-circle",
         "mof-malaysia/ftds/icon-info",
-        "mof-malaysia/ftds/icon-warning",
         "mof-malaysia/ftds/icon-warning-circle",
         "mof-malaysia/ftds/utils",
         "mof-malaysia/ftds/variants-callout"
@@ -354,7 +354,7 @@
         "@base-ui/react@^1.9.0"
       ],
       "registryDependencies": [
-        "mof-malaysia/ftds/icon-warning-circle",
+        "mof-malaysia/ftds/icon-cross-circle",
         "mof-malaysia/ftds/utils"
       ],
       "files": [
@@ -712,7 +712,8 @@
         "mof-malaysia/ftds/icon-chevron-down",
         "mof-malaysia/ftds/icon-cross",
         "mof-malaysia/ftds/menu",
-        "mof-malaysia/ftds/utils"
+        "mof-malaysia/ftds/utils",
+        "mof-malaysia/ftds/variants-input"
       ],
       "files": [
         {
@@ -850,13 +851,17 @@
     {
       "name": "tag",
       "title": "Tag",
-      "description": "A small wash label for the status or category of an item, such as Paid, In review or Overdue. The words carry the meaning, never colour alone.",
+      "description": "A small tinted label with an icon for the status or category of an item, such as Paid, In review or Overdue. The words carry the meaning, never colour alone.",
       "categories": [
         "data-display"
       ],
       "type": "registry:ui",
       "dependencies": [],
       "registryDependencies": [
+        "mof-malaysia/ftds/icon-check",
+        "mof-malaysia/ftds/icon-clock",
+        "mof-malaysia/ftds/icon-cross",
+        "mof-malaysia/ftds/icon-info",
         "mof-malaysia/ftds/utils",
         "mof-malaysia/ftds/variants-tag"
       ],
@@ -879,7 +884,9 @@
         "@base-ui/react@^1.9.0",
         "class-variance-authority@^0.7.1"
       ],
-      "registryDependencies": [],
+      "registryDependencies": [
+        "mof-malaysia/ftds/variants-input"
+      ],
       "files": [
         {
           "path": "components/ui/textarea.tsx",

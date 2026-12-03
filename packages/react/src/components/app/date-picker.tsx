@@ -15,6 +15,7 @@ import {
 } from "../core/dialog";
 import { Popover, PopoverContent, PopoverTrigger } from "../core/popover";
 import { VariantProps } from "class-variance-authority";
+import { field_trigger_class } from "@mof-malaysia/ftds-style/variants/input";
 
 type DatePickerProps = {
   defaultValue?: Date;
@@ -91,14 +92,18 @@ const DatePicker: FC<DatePickerProps> = ({
   // One trigger at a time, so `id` is unique and focus lands on a visible button
   const trigger = (
     <Button
-      variant="default-outline"
+      variant="unset"
       size={size}
       id={id}
       aria-label={ariaLabel}
       aria-labelledby={ariaLabelledby}
       aria-describedby={ariaDescribedby}
       aria-invalid={invalid || undefined}
-      className={cn(invalid && "ring-fr-danger ring", className)}
+      className={cn(
+        field_trigger_class,
+        invalid && "border-txt-danger",
+        className,
+      )}
     />
   );
   const triggerContent = (

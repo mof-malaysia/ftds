@@ -10,6 +10,7 @@
 
 @source "../stories";
 @source "../../../packages/react/src";
+@source "../../../packages/style/variants";
 
 @layer base {
   html {
@@ -51,6 +52,12 @@
     outline: 3px solid rgb(var(--fr-primary));
     outline-offset: 2px;
     box-shadow: 0 0 0 2px rgb(var(--txt-black-900));
+  }
+  /* Text fields take the gold ring on their stroke, without the inner edge */
+  input:not([type="checkbox"], [type="radio"]):focus-visible,
+  textarea:focus-visible {
+    outline-offset: 0;
+    box-shadow: none;
   }
 }
 

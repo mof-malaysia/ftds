@@ -6,7 +6,7 @@ import { calloutVariants } from "@mof-malaysia/ftds-style/variants/callout";
 import CheckCircle from "@/components/ui/icons/check-circle.astro";
 import WarningCircle from "@/components/ui/icons/warning-circle.astro";
 import Info from "@/components/ui/icons/info.astro";
-import Warning from "@/components/ui/icons/warning.astro";
+import CrossCircle from "@/components/ui/icons/cross-circle.astro";
 import Cross from "@/components/ui/icons/cross.astro";
 import { label, resolveLang, type Lang } from "@/lib/ftds/i18n";
 import Button from "@/components/ui/button.astro";
@@ -55,7 +55,7 @@ const icons = {
   success: CheckCircle,
   warning: WarningCircle,
   info: Info,
-  danger: Warning,
+  danger: CrossCircle,
 };
 const Icon = icons[variant ?? "info"];
 const slots = Astro.slots;
