@@ -10,7 +10,7 @@ A design system for Malaysian government services. It ships as a shadcn registry
 - `apps/docs` (Astro docs site), `apps/storybook` (React), `apps/storybook-astro` (Astro, with Playwright axe and keyboard tests in `tests/`), `apps/mcp` (Cloudflare Worker).
 - `scripts/`: registry, llms, icons and deploy generators.
 
-Read before design or component work: `DESIGN.md` (visual rules), `PRODUCT.md`, `docs/guides/conventions.md`, `docs/guides/styling.md`.
+Read before design or component work: `DESIGN.md` (visual rules), `PRODUCT.md`, `docs/guides/conventions.md`, `docs/guides/styling.md`. `DESIGN.md` describes the Ringgit look that FTDS is moving to; until a component is migrated it still renders the previous look (Inter, FTDS Blue), and `styling.md` still documents that previous look. Build new work to `DESIGN.md`. `docs/brand/` holds the brand stylescapes and marks; `docs/brand/jubin/` is a parked direction for a national system, not FTDS: never build from it.
 
 ## Commands
 
@@ -39,7 +39,7 @@ Dev servers are in `.claude/launch.json`: `astro-preview` (4330), `storybook-ast
 - New or changed Astro components need a story in `apps/storybook-astro/stories/`. Add a Playwright spec when there is interaction (keyboard, disclosure, search).
 - Astro: native platform features first (`<details>`, `<dialog>`, the Popover API). Use small vanilla scripts only where the platform has no answer. Built-in text comes from the BM/EN dictionary in `src/i18n`, and BM is the default.
 - React: compose with `render`, never `asChild`. Use `cn` from `@/lib/ftds/utils` (FTDS-aware), not shadcn's `@/lib/utils`. Controlled/uncontrolled props use Base UI names.
-- Styling: tokens only, no raw Tailwind palette colours. No added borders, shadows or bordered boxes; use spacing and `bg-bg-washed`. Never remove focus rings.
+- Styling: tokens only, no raw Tailwind palette colours. Fine 1px rules and edges are part of the look (cards, bills, tags, inputs), but never a coloured side stripe and never boxes inside boxes. Shadows only on layers that float (menus, popovers, toasts, dialogs). Guilloché and other brand ornament never sit behind body text, forms or tables, and officer (compact) screens carry none beyond the header. Flag red and yellow are never a status colour. Never remove focus rings.
 - If a turbo package reads files outside its folder, list them as `inputs` in its `turbo.json`, or the cache replays stale results.
 
 ## Verifying UI changes
