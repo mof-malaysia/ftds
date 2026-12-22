@@ -64,15 +64,14 @@ export const AccountChrome = ({
               </Button>
               <Menu>
                 <MenuTrigger
-                  aria-label="Account menu for Nur Aisyah"
                   render={
                     <Button variant="default-ghost" className="gap-2 px-2" />
                   }
                 >
-                  <Avatar size="small">
+                  <Avatar size="small" aria-hidden>
                     <AvatarFallback>NA</AvatarFallback>
                   </Avatar>
-                  <span className="hidden sm:inline">Nur Aisyah</span>
+                  <span className="sr-only sm:not-sr-only">Nur Aisyah</span>
                 </MenuTrigger>
                 <MenuContent align="end">
                   <MenuItem>My applications</MenuItem>
