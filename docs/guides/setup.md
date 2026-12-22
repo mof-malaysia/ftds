@@ -88,7 +88,7 @@ The provider reads the saved theme after the page has rendered, so a returning d
 </script>
 ```
 
-In a server-rendered app, render the provider in a client component (`"use client"` in Next.js).
+In a server-rendered app, render the provider in a client component (see [Using FTDS in Next.js](#8-using-ftds-in-nextjs)).
 
 ## 6. Density
 
@@ -105,3 +105,29 @@ export function OfficerArea({ children }: { children: ReactNode }) {
 ## 7. Check the install
 
 Install `@ftds/button`, render `<Button>Continue</Button>`, and check it is a blue, 44px tall button with rounded corners in the Inter font. If it is unstyled, the CSS imports are missing or out of order; if imports fail, check the `@/` alias in `tsconfig.json` and `components.json`.
+
+## 8. Using FTDS in Next.js
+
+FTDS components are plain React. They ship without `"use client"`, so the Next.js App Router treats them as server components until your project says otherwise. Components that use state, effects or event handlers fail to build when a server component imports them directly.
+
+Mark the boundary in your own code. Either put `"use client"` at the top of the client component that imports FTDS:
+
+```tsx
+"use client";
+
+import { Button } from "@/components/ui/button";
+
+export function ContinueButton() {
+  return <Button onClick={() => console.log("continue")}>Continue</Button>;
+}
+```
+
+Or re-export the components you need from one file marked `"use client"`, and import from that file in server components:
+
+```tsx
+"use client";
+
+export { Button } from "@/components/ui/button";
+```
+
+A server component still cannot pass functions (event handlers, render functions) as props to a re-exported component; those need a client component (the first option).

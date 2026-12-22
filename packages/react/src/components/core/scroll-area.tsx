@@ -1,5 +1,3 @@
-"use client";
-
 import React, { ComponentRef, forwardRef } from "react";
 import { ScrollArea as ScrollAreaPrimitive } from "@base-ui/react/scroll-area";
 import { cn, type WithClassName } from "../../utils";

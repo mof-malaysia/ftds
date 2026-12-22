@@ -1,5 +1,3 @@
-"use client";
-
 import React, { ComponentRef, forwardRef } from "react";
 import { Separator as SeparatorPrimitive } from "@base-ui/react/separator";
 import { cn } from "../../utils";

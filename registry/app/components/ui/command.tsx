@@ -1,5 +1,3 @@
-"use client";
-
 import React, { ComponentProps, ComponentRef, forwardRef } from "react";
 import {
   CommandRoot as CommandPrimitive,

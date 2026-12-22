@@ -1,5 +1,3 @@
-"use client";
-
 import { isEditable } from "../../utils";
 
 import React, {

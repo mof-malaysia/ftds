@@ -1,5 +1,3 @@
-"use client";
-
 import React, { forwardRef } from "react";
 import { OTPField as OTPFieldPrimitive } from "@base-ui/react/otp-field";
 import { combobox_field_box_class } from "./combobox";

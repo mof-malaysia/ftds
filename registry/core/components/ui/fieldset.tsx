@@ -1,5 +1,3 @@
-"use client";
-
 import React, { ComponentRef, forwardRef } from "react";
 import { Fieldset as FieldsetPrimitive } from "@base-ui/react/fieldset";
 import { cn, type WithClassName } from "@/lib/ftds/utils";

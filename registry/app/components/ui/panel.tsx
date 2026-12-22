@@ -1,5 +1,3 @@
-"use client";
-
 import React, { forwardRef, ForwardRefExoticComponent, ReactNode } from "react";
 import { useRender } from "@base-ui/react/use-render";
 import { mergeProps } from "@base-ui/react/merge-props";

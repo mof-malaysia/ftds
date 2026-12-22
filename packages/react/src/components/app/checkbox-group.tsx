@@ -1,5 +1,3 @@
-"use client";
-
 import React, { ReactNode, forwardRef } from "react";
 import { CheckboxGroup as CheckboxGroupPrimitive } from "@base-ui/react/checkbox-group";
 import { cva, type VariantProps } from "class-variance-authority";

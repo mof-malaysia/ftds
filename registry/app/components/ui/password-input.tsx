@@ -1,5 +1,3 @@
-"use client";
-
 import React, { forwardRef, ReactNode, useState } from "react";
 import { Input } from "@/components/ui/input";
 import { EyeShowIcon } from "@/components/ui/icons/eye-show";

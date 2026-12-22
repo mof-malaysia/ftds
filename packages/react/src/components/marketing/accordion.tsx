@@ -1,5 +1,3 @@
-"use client";
-
 import React from "react";
 import { Accordion as AccordionBase } from "@base-ui/react/accordion";
 import { cn } from "../../utils";

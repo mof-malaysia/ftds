@@ -1,5 +1,3 @@
-"use client";
-
 import React, { forwardRef } from "react";
 import { NumberField as NumberFieldPrimitive } from "@base-ui/react/number-field";
 import { MinusIcon } from "../../icons/minus";
