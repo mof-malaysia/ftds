@@ -1,5 +1,3 @@
-"use client";
-
 import React, { forwardRef } from "react";
 import { PreviewCard as PreviewCardPrimitive } from "@base-ui/react/preview-card";
 import { floating_popup_class } from "../core/popover";

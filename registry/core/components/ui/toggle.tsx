@@ -1,5 +1,3 @@
-"use client";
-
 import React, { createContext, forwardRef, useContext } from "react";
 import { Toggle as TogglePrimitive } from "@base-ui/react/toggle";
 import { cva, type VariantProps } from "class-variance-authority";

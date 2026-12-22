@@ -1,5 +1,3 @@
-"use client";
-
 import React, { forwardRef } from "react";
 import { Collapsible as CollapsiblePrimitive } from "@base-ui/react/collapsible";
 import { ChevronRightIcon } from "../../icons/chevron-right";

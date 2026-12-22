@@ -39,7 +39,7 @@ const HOOKS_DIR = path.join(SRC_DIR, "hooks");
 const ICONS_DIR = path.join(SRC_DIR, "icons");
 
 /** An app or marketing file that starts with this comment is a composed page section (`registry:block`). */
-const BLOCK_MARKER = /^(?:"use client";\s*)?\/\/ registry:block\b/;
+const BLOCK_MARKER = /^\/\/ registry:block\b/;
 
 const iconMap = getIconExportMap(ICONS_DIR);
 

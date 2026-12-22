@@ -1,5 +1,3 @@
-"use client";
-
 import React, { ComponentRef, ReactNode, forwardRef } from "react";
 import { Meter as MeterPrimitive } from "@base-ui/react/meter";
 import { cva, type VariantProps } from "class-variance-authority";

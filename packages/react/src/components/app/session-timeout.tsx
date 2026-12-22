@@ -1,4 +1,3 @@
-"use client";
 // registry:block — composed page section, installs to components/blocks
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import {

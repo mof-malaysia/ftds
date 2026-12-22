@@ -1,5 +1,3 @@
-"use client";
-
 import React, { forwardRef } from "react";
 import { ToggleGroup as ToggleGroupPrimitive } from "@base-ui/react/toggle-group";
 import { ToggleGroupContext, type ToggleSize } from "@/components/ui/toggle";

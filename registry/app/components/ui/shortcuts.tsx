@@ -1,5 +1,3 @@
-"use client";
-
 import { isEditable } from "@/lib/ftds/utils";
 
 import React, {

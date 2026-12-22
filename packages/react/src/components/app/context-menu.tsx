@@ -1,5 +1,3 @@
-"use client";
-
 import React, { forwardRef } from "react";
 import { ContextMenu as ContextMenuPrimitive } from "@base-ui/react/context-menu";
 import {

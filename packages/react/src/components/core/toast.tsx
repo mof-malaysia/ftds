@@ -1,5 +1,3 @@
-"use client";
-
 import * as React from "react";
 import { Toast as ToastPrimitives } from "@base-ui/react/toast";
 import { cn } from "../../utils";
