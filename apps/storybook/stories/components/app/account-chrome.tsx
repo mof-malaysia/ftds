@@ -72,6 +72,7 @@ export const AccountChrome = ({
                     <AvatarFallback>NA</AvatarFallback>
                   </Avatar>
                   <span className="sr-only sm:not-sr-only">Nur Aisyah</span>
+                  <span className="sr-only">, account menu</span>
                 </MenuTrigger>
                 <MenuContent align="end">
                   <MenuItem>My applications</MenuItem>
