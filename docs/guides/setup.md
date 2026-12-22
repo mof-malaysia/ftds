@@ -129,3 +129,5 @@ Or re-export the components you need from one file marked `"use client"`, and im
 
 export { Button } from "@/components/ui/button";
 ```
+
+A server component still cannot pass functions (event handlers, render functions) as props to a re-exported component; those need a client component (the first option).
